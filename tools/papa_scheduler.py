@@ -89,8 +89,20 @@ def check_urls(urls):
                 raise RuntimeError("slide not reachable: %s" % u)
 
 
+EXPECTED_USERNAME = "matthew__goldman_md"
+
+
+def check_account(conf, token):
+    ig = str(conf["ig_user_id"])
+    name = pp.graph(conf, token, ig, {"fields": "username"}).get("username", "")
+    if name.lower() != conf.get("expected_username", EXPECTED_USERNAME).lower():
+        raise RuntimeError("token/account is @%s, expected @%s; refusing to post" % (name, EXPECTED_USERNAME))
+    return name
+
+
 def publish(conf, token, urls, caption):
     ig = str(conf["ig_user_id"])
+    check_account(conf, token)
     kids = []
     for i, u in enumerate(urls, 1):
         r = pp.graph(conf, token, "%s/media" % ig, {"image_url": u, "is_carousel_item": "true"}, method="POST")
@@ -124,13 +136,15 @@ def main():
     print("\n  Next:     %s (%d slides)\n  Caption:  %s ...\n" % (name, len(urls), caption.split("\n")[0][:80]))
     check_urls(urls)
     if mode == "--dry-run":
+        log("account check: @%s" % check_account(conf, token))
         log("dry run OK: next is %s, %d slides reachable" % (name, len(urls))); return
     if mode == "--now" and "--yes" not in sys.argv:
         if input("  Publish this now? [y/N] ").strip().lower() != "y":
             print("  Nothing posted."); return
     try:
         link = publish(conf, token, urls, caption)
-    except SystemExit:
+    except (SystemExit, RuntimeError) as e:
+        if isinstance(e, RuntimeError): log(str(e))
         log("FAILED posting %s (see output above)" % name); notify("Posting failed: %s" % name); raise
     posted[name] = {"date": time.strftime("%Y-%m-%d %H:%M"), "permalink": link}
     json.dump(posted, open(POSTED, "w"), indent=2)
