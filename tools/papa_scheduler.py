@@ -1,0 +1,141 @@
+#!/usr/bin/env python3
+"""
+Papa Pituitary auto-poster. Runs on the Mac mini.
+
+Approved posts live in the public media repo under queue/<NNN-slug>/
+(numbered JPEG slides + caption.txt), pushed there by Claude after approval.
+At each slot (launchd: Tue/Wed/Fri 12:00 local) this script pulls the repo and
+publishes the oldest queued post that has not been posted yet. The mini needs
+no GitHub push access: slides are already public on raw.githubusercontent.com.
+
+  python3 papa_scheduler.py --scheduled   # what launchd runs (time-window guarded)
+  python3 papa_scheduler.py --dry-run     # show what would post next, check slide URLs
+  python3 papa_scheduler.py --now         # post the next one right now (asks first)
+
+Pause all automatic posting: create ~/Downloads/papa-pituitary/PAUSE
+Posted history: ~/Downloads/papa-pituitary/posted.json   Log: scheduler.log
+"""
+import datetime, json, os, re, subprocess, sys, time, urllib.parse, urllib.request
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import papa_post as pp  # graph(), wait_ready(), load_config(), CONF_DIR, CLONE_PATH
+
+POSTED = os.path.join(pp.CONF_DIR, "posted.json")
+LOG = os.path.join(pp.CONF_DIR, "scheduler.log")
+PAUSE = os.path.join(pp.CONF_DIR, "PAUSE")
+WINDOW = (11, 15)  # only auto-post between 11:00 and 14:59 local (covers a late wake)
+
+
+def log(msg):
+    line = "%s  %s" % (time.strftime("%Y-%m-%d %H:%M:%S"), msg)
+    print(line)
+    with open(LOG, "a") as f:
+        f.write(line + "\n")
+
+
+def notify(msg):
+    try:
+        subprocess.run(["osascript", "-e", 'display notification %s with title "Papa Pituitary"' % json.dumps(msg)],
+                       capture_output=True, timeout=10)
+    except Exception:
+        pass
+
+
+def load_posted():
+    return json.load(open(POSTED)) if os.path.exists(POSTED) else {}
+
+
+def pull(conf):
+    url = "https://github.com/%s.git" % conf["media_repo"]
+    if not os.path.isdir(os.path.join(pp.CLONE_PATH, ".git")):
+        pp.run(["git", "clone", "--depth", "1", url, pp.CLONE_PATH])
+    else:
+        pp.run(["git", "-C", pp.CLONE_PATH, "fetch", "--depth", "1", "origin", conf["media_branch"]])
+        pp.run(["git", "-C", pp.CLONE_PATH, "reset", "--hard", "origin/" + conf["media_branch"]])
+
+
+def next_post(conf, posted):
+    qdir = os.path.join(pp.CLONE_PATH, "queue")
+    if not os.path.isdir(qdir):
+        return None
+    for name in sorted(os.listdir(qdir)):
+        folder = os.path.join(qdir, name)
+        if not os.path.isdir(folder) or name in posted:
+            continue
+        meta = {}
+        if os.path.exists(os.path.join(folder, "post.json")):
+            meta = json.load(open(os.path.join(folder, "post.json")))
+        nb = meta.get("not_before")
+        if nb and datetime.date.today().isoformat() < nb:
+            continue
+        slides = sorted(f for f in os.listdir(folder) if re.match(r"^\d+[-_].*\.jpe?g$", f, re.I))
+        cap = open(os.path.join(folder, "caption.txt")).read()
+        cap = re.split(r"\n-+\s*X\s*/\s*Twitter\s*-+\n", cap)[0].strip()
+        if not slides or not cap:
+            log("skip %s: missing slides or caption" % name)
+            continue
+        base = "https://raw.githubusercontent.com/%s/%s/queue/%s" % (
+            conf["media_repo"], conf["media_branch"], urllib.parse.quote(name))
+        return name, [base + "/" + urllib.parse.quote(s) for s in slides[:10]], cap
+    return None
+
+
+def check_urls(urls):
+    for u in urls:
+        req = urllib.request.Request(u, method="HEAD")
+        with urllib.request.urlopen(req, timeout=30) as r:
+            if r.status != 200:
+                raise RuntimeError("slide not reachable: %s" % u)
+
+
+def publish(conf, token, urls, caption):
+    ig = str(conf["ig_user_id"])
+    kids = []
+    for i, u in enumerate(urls, 1):
+        r = pp.graph(conf, token, "%s/media" % ig, {"image_url": u, "is_carousel_item": "true"}, method="POST")
+        pp.wait_ready(conf, token, r["id"], "Slide %d" % i)
+        kids.append(r["id"])
+    parent = pp.graph(conf, token, "%s/media" % ig,
+                      {"media_type": "CAROUSEL", "children": ",".join(kids), "caption": caption}, method="POST")
+    pp.wait_ready(conf, token, parent["id"], "Carousel")
+    mid = pp.graph(conf, token, "%s/media_publish" % ig, {"creation_id": parent["id"]}, method="POST")["id"]
+    return pp.graph(conf, token, mid, {"fields": "permalink"}).get("permalink", "")
+
+
+def main():
+    mode = "--scheduled" if "--scheduled" in sys.argv else "--dry-run" if "--dry-run" in sys.argv else "--now"
+    if mode == "--scheduled":
+        if os.path.exists(PAUSE):
+            log("paused (PAUSE file present); nothing posted"); return
+        h = datetime.datetime.now().hour
+        if not (WINDOW[0] <= h < WINDOW[1]):
+            log("outside posting window (%d:00); nothing posted" % h); return
+    token, conf = pp.load_config()
+    posted = load_posted()
+    today = datetime.date.today().isoformat()
+    if mode == "--scheduled" and any(v.get("date", "").startswith(today) for v in posted.values()):
+        log("already posted today; nothing posted"); return
+    pull(conf)
+    nxt = next_post(conf, posted)
+    if not nxt:
+        log("queue empty; nothing posted"); return
+    name, urls, caption = nxt
+    print("\n  Next:     %s (%d slides)\n  Caption:  %s ...\n" % (name, len(urls), caption.split("\n")[0][:80]))
+    check_urls(urls)
+    if mode == "--dry-run":
+        log("dry run OK: next is %s, %d slides reachable" % (name, len(urls))); return
+    if mode == "--now" and "--yes" not in sys.argv:
+        if input("  Publish this now? [y/N] ").strip().lower() != "y":
+            print("  Nothing posted."); return
+    try:
+        link = publish(conf, token, urls, caption)
+    except SystemExit:
+        log("FAILED posting %s (see output above)" % name); notify("Posting failed: %s" % name); raise
+    posted[name] = {"date": time.strftime("%Y-%m-%d %H:%M"), "permalink": link}
+    json.dump(posted, open(POSTED, "w"), indent=2)
+    log("posted %s %s" % (name, link)); notify("Posted: %s" % name)
+
+
+if __name__ == "__main__":
+    main()
