@@ -1,0 +1,31 @@
+CSF liquid biopsy as a low-risk alternative to tissue biopsy for therapy guidance in unresectable gliomas. New in Neuro-Oncology.
+
+The authors note that tissue biopsy (TB) is the diagnostic standard for unresectable gliomas but carries procedural risk without therapeutic benefit, particularly in anatomically high-risk tumors. Cerebrospinal fluid (CSF) liquid biopsy (LB) offers a less invasive alternative, but its role as an initial approach remains undefined.
+
+They prospectively compared CSF LB with TB in patients with MRI-suspected unresectable gliomas.
+
+Methods:
+- 77 patients enrolled between 2021 and 2026 in four German tertiary care hospitals
+- CSF LB included targeted next-generation sequencing of cell-free DNA
+- LB was categorized as A (definitive diagnosis), B (tumor detected but unclassified), or 0 (no tumor detected)
+
+Results:
+- CSF LB detected tumor-derived alterations in 75 of 77 patients (97.4%)
+- Definitive molecular classification in 48 of 77 (62.3%)
+- Molecular concordance between CSF and tissue was high, with 70.9% of alterations shared
+- TB-related complications occurred in 25 of 77 patients (32.5%), including persistent morbidity in 13 of 77 (16.9%)
+- TB complications by location: 13 of 57 supratentorial (22.8%), 6 of 13 infratentorial (46.2%), and 6 of 7 spinal tumors (85.7%)
+- No complications occurred after CSF sampling, and LB performance remained high across anatomical sites
+- LB enabled guideline-based treatment decisions in 38 of 77 patients (49.4%)
+- Under a modeled LB-first strategy, LB could have avoided TB-related morbidity in 15 of 25 patients with complications (60.0%), while reducing diagnostic costs by 27.5%
+
+The authors conclude that these findings support a clinically actionable framework for CSF LB-guided diagnostics, and that CSF LB enables molecular classification and treatment decisions while avoiding TB-related morbidity in unresectable gliomas.
+
+Schulz SC, Fouarge E, Banan R, et al. Neuro-Oncology (2026). Open access, CC BY 4.0.
+DOI: https://doi.org/10.1093/neuonc/noag297
+Explainer definitions: NCI Dictionary of Cancer Terms (cancer.gov).
+
+#Neurosurgery #NeuroOncology #Glioma #LiquidBiopsy #BrainTumor #NeuroArt #AiArt
+---- X / Twitter ----
+
+New in Neuro-Oncology: CSF liquid biopsy vs tissue biopsy in 77 patients with MRI-suspected unresectable gliomas. CSF liquid biopsy detected tumor-derived alterations in 97.4%. Tissue biopsy complications: 32.5%; none after CSF sampling. https://doi.org/10.1093/neuonc/noag297
