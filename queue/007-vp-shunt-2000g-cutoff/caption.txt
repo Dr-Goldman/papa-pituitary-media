@@ -1,0 +1,27 @@
+Evaluation of the 2000 g Cutoff for Ventriculoperitoneal Shunt Placement in Premature Infants: A Systematic Review and Meta-Analysis. New in Neurosurgery.
+
+As perinatal care continues to advance, the timing of cerebrospinal fluid diversion in the increasing number of premature children with hydrocephalus remains unclear. Previous studies and clinical practices have used the 2000 g weight cutoff as a standard metric for ventriculoperitoneal shunt (VPS) insertion; however, this value has never been validated. Aim: to evaluate the validity of this cutoff.
+
+Methods:
+- PRISMA-compliant systematic review of MEDLINE, EMBASE and PubMed from 01/01/1975 to 06/17/2025
+- Included studies reported shunt outcomes of premature infants who received a VP shunt within the first 3 months of life, with weight documented at the time of shunt placement
+- Outcomes: shunt failure, infection and death
+- 16 studies (18 cohorts) included 779 patients, of whom 160 were under 2000 g at the time of shunt placement
+- Random effects model and inverse variance method to compare cohorts above and below 2000 g
+
+Results:
+- No statistically significant difference between the pooled proportions between subgroups for each outcome
+- Splitting the over 2000 g group into a 2000-2500 g and an over 2500 g group revealed a statistically significant difference in infection rates (P = .006)
+- Heterogeneity was substantial for each analysis (P < .001)
+- Weighted, piecewise, linear regressions for outcomes as a function of shunt weight did not demonstrate a clear inflection point for adverse outcomes at the 2000 g mark
+
+The authors conclude that these findings do not support the 2000 g threshold as a clinically meaningful determinant of suitability for VPS placement, and that further research is necessary to delineate other potential modifiable and identifiable drivers of shunt appropriateness.
+
+Lopez RA, Houpt AW, Ozaydin B, et al. Neurosurgery (2026).
+DOI: https://doi.org/10.1227/neu.0000000000003986
+Figures 3 and 5 from the paper.
+
+#Neurosurgery #PediatricNeurosurgery #Hydrocephalus #NeuroArt #AiArt
+---- X / Twitter ----
+
+New in Neurosurgery: a meta-analysis of 16 studies (779 patients) found no statistically significant difference in shunt failure, infection or death above vs below the 2000 g cutoff for VP shunt placement. https://doi.org/10.1227/neu.0000000000003986
