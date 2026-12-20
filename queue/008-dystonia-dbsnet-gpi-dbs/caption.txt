@@ -1,0 +1,28 @@
+DystoniaDBSNet as a novel deep learning biomarker of predictive deep brain stimulation outcome in dystonia. New in npj Digital Medicine.
+
+Among the therapeutic options for dystonia is deep brain stimulation of the globus pallidus internus (GPi-DBS); however, there are no objective markers or standard tests for pre-surgical candidate selection or efficacy assessment.
+
+Methods:
+- Brain MRIs of 175 patients with isolated dystonia from five international clinical centers
+- A deep learning algorithm, DystoniaDBSNet, was developed (n = 104), tested (n = 30) and externally validated (n = 41)
+- Benefit was defined as at least a 30% reduction on the Burke-Fahn-Marsden Dystonia Rating Scale-Movement Scale (BFMDRS-M) 6 to 12 months after surgery
+- When a prediction is uncertain, the model abstains from a binary decision and recommends further evaluation (referral)
+
+Results:
+- Overall accuracy 95.5%, with 98.0% sensitivity, 87.5% specificity and a 5.6% referral rate
+- Independent testing set: 96.6% accuracy; external validation set: 94.7% accuracy, 100% sensitivity, 77.8% specificity
+- Average computational time 36.2 seconds per case
+- Significantly higher accuracy than shallow machine-learning models trained on age, sex and dystonia form (all p ≤ 0.021)
+- The neural marker comprised clusters in premotor cortex, primary sensorimotor cortex, supplementary motor area, parietal lobule, thalamus, inferior fronto-occipital fasciculus and corpus callosum
+
+The authors conclude that DystoniaDBSNet provides a fully automated, objective, accurate and fast predictive assessment of GPi-DBS outcome in patients with different forms of isolated dystonia, based on structural brain MRI, and may offer a data-driven approach to evaluating GPi-DBS candidacy. They note the cohort size remains modest for a deep learning framework, and that future multi-institutional AI clinical trials are warranted.
+
+Yao D, Battistella G, Sharma N, et al. npj Digital Medicine (2026).
+Figures 1-2: open access, CC BY-NC-ND 4.0.
+DOI: https://doi.org/10.1038/s41746-026-03235-8
+Explainer: Burke et al., Neurology 1985.
+
+#Neurosurgery #DeepBrainStimulation #Dystonia #AiArt
+---- X / Twitter ----
+
+New in npj Digital Medicine: DystoniaDBSNet, a deep learning algorithm using brain MRIs of 175 dystonia patients from five centers, predicted GPi-DBS response with 95.5% overall accuracy, 98.0% sensitivity, 87.5% specificity and a 5.6% referral rate. https://doi.org/10.1038/s41746-026-03235-8
