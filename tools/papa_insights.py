@@ -26,6 +26,8 @@ import papa_post as pp  # load_config(), _call(), GRAPH_HOSTS, CONF_DIR
 
 OUT = os.path.join(pp.CONF_DIR, "insights.json")
 HIST = os.path.join(pp.CONF_DIR, "insights_history.jsonl")
+PAGE = os.path.join(pp.CONF_DIR, "analytics_page.json")   # compact shape the queue's Analytics tab reads
+POSTED = os.path.join(pp.CONF_DIR, "posted.json")
 QUIET = "--quiet" in sys.argv
 
 # Per-post metrics, asked one by one so an unsupported one can't sink the rest.
@@ -191,8 +193,41 @@ def collect():
     return snap
 
 
+def page_doc(snap):
+    """Compact document for the queue artifact's Analytics tab (db analytics/latest + growth points)."""
+    import re
+    posted = json.load(open(POSTED)) if os.path.exists(POSTED) else {}
+    by_link = {v.get("permalink"): k for k, v in posted.items()}
+    posts = []
+    for p in snap["posts"]:
+        cap = p.get("caption") or ""
+        first = next((l.strip() for l in cap.splitlines() if l.strip()), "")
+        m = dict(p.get("insights") or {})
+        m.setdefault("likes", p.get("like_count"))
+        m.setdefault("comments", p.get("comments_count"))
+        posts.append({"id": p["id"], "timestamp": p.get("timestamp"), "permalink": p.get("permalink"),
+                      "mediaType": p.get("media_type"), "title": first[:110],
+                      "hashtags": sorted(set(t.lower() for t in re.findall(r"#\w+", cap))),
+                      "queueFolder": by_link.get(p.get("permalink")), "metrics": m})
+    # online_followers hours come keyed 0-23 in Pacific time; shift to Central (+2).
+    hours = [0.0] * 24
+    days = snap.get("online_followers") or []
+    for d in days:
+        for h, v in d["hours"].items():
+            hours[(int(h) + 2) % 24] += v
+    online = [round(v / len(days)) for v in hours] if days else None
+    split = snap.get("reach_by_follow_type_28d") or {}
+    notes = sorted(set(e.get("params", {}).get("metric", e.get("path", "")) + ": " + e["message"][:90]
+                       for e in snap["errors"]))[:12]
+    return {"fetchedAt": snap["fetched_at"], "account": snap["account"], "posts": posts,
+            "daily": snap.get("daily", {}), "onlineByHour": online, "reachSplit": split,
+            "audience": snap.get("audience", {}), "notes": notes}
+
+
 def main():
     snap = collect()
+    with open(PAGE, "w") as f:
+        json.dump(page_doc(snap), f, separators=(",", ":"))
     tmp = OUT + ".tmp"
     with open(tmp, "w") as f:
         json.dump(snap, f, indent=1)
