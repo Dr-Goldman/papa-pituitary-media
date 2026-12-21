@@ -12,18 +12,28 @@ no GitHub push access: slides are already public on raw.githubusercontent.com.
   python3 papa_scheduler.py --dry-run     # show what would post next, check slide URLs
   python3 papa_scheduler.py --now         # post the next one right now (asks first)
 
-Pause all automatic posting: create ~/Downloads/papa-pituitary/PAUSE
-Posted history: ~/Downloads/papa-pituitary/posted.json   Log: scheduler.log
+Pause all automatic posting: create ~/papa-pituitary/PAUSE
+Posted history: ~/papa-pituitary/posted.json   Log: scheduler.log
+
+X (Twitter): after each Instagram post, the same queue folder also goes to X
+(text below the "---- X / Twitter ----" divider in caption.txt, first 4 slides)
+when config.json has "x_enabled": true and x_keys.json holds the X login. An X
+failure never blocks or undoes the Instagram post. X history: x_posted.json.
 """
 import datetime, json, os, re, subprocess, sys, time, urllib.parse, urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import papa_post as pp  # graph(), wait_ready(), load_config(), CONF_DIR, CLONE_PATH
+try:
+    import papa_x as px
+except Exception as _e:  # X support missing or broken: Instagram still posts
+    px, PX_IMPORT_ERROR = None, _e
 
 POSTED = os.path.join(pp.CONF_DIR, "posted.json")
 LOG = os.path.join(pp.CONF_DIR, "scheduler.log")
 PAUSE = os.path.join(pp.CONF_DIR, "PAUSE")
+X_POSTED = os.path.join(pp.CONF_DIR, "x_posted.json")
 WINDOW = (11, 15)  # only auto-post between 11:00 and 14:59 local (covers a late wake)
 
 
@@ -115,6 +125,38 @@ def publish(conf, token, urls, caption):
     return pp.graph(conf, token, mid, {"fields": "permalink"}).get("permalink", "")
 
 
+def x_post(conf, name):
+    """Send a queue folder to X after it went to Instagram. Never raises."""
+    if not conf.get("x_enabled"):
+        return
+    if px is None:
+        log("X: not posted, papa_x.py failed to load (%s)" % PX_IMPORT_ERROR); notify("X post failed: %s" % name); return
+    xposted = json.load(open(X_POSTED)) if os.path.exists(X_POSTED) else {}
+    if name in xposted:
+        log("X: %s already posted" % name); return
+    try:
+        url = px.post(os.path.join(pp.CLONE_PATH, "queue", name), conf)
+    except Exception as e:
+        log("X: FAILED posting %s: %s" % (name, e)); notify("X post failed: %s" % name); return
+    xposted[name] = {"date": time.strftime("%Y-%m-%d %H:%M"), "url": url}
+    json.dump(xposted, open(X_POSTED, "w"), indent=2)
+    log("X: posted %s %s" % (name, url)); notify("Posted to X: %s" % name)
+
+
+def x_dry_run(conf, name):
+    if not (conf.get("x_enabled") or os.path.exists(os.path.join(pp.CONF_DIR, "x_keys.json"))):
+        return
+    if px is None:
+        log("X dry run: papa_x.py failed to load (%s)" % PX_IMPORT_ERROR); return
+    try:
+        text, images = px.prepare(os.path.join(pp.CLONE_PATH, "queue", name), conf)
+        who = px.check_account(px.load_keys(), conf)
+        log("X dry run OK: @%s, %d/280 chars, %d images, x_enabled=%s"
+            % (who, px.weighted_len(text), len(images), bool(conf.get("x_enabled"))))
+    except Exception as e:
+        log("X dry run problem: %s" % e)
+
+
 def main():
     mode = "--scheduled" if "--scheduled" in sys.argv else "--dry-run" if "--dry-run" in sys.argv else "--now"
     if mode == "--scheduled":
@@ -137,7 +179,8 @@ def main():
     check_urls(urls)
     if mode == "--dry-run":
         log("account check: @%s" % check_account(conf, token))
-        log("dry run OK: next is %s, %d slides reachable" % (name, len(urls))); return
+        log("dry run OK: next is %s, %d slides reachable" % (name, len(urls)))
+        x_dry_run(conf, name); return
     if mode == "--now" and "--yes" not in sys.argv:
         if input("  Publish this now? [y/N] ").strip().lower() != "y":
             print("  Nothing posted."); return
@@ -149,6 +192,7 @@ def main():
     posted[name] = {"date": time.strftime("%Y-%m-%d %H:%M"), "permalink": link}
     json.dump(posted, open(POSTED, "w"), indent=2)
     log("posted %s %s" % (name, link)); notify("Posted: %s" % name)
+    x_post(conf, name)
 
 
 if __name__ == "__main__":
