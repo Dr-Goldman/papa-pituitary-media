@@ -5,8 +5,8 @@ D="$HOME/papa-pituitary"
 REPO="$D/media"
 mkdir -p "$D"
 if [ ! -d "$REPO/.git" ]; then git clone --depth 1 https://github.com/Dr-Goldman/papa-pituitary-media.git "$REPO"; else git -C "$REPO" fetch --depth 1 origin main && git -C "$REPO" reset --hard origin/main; fi
-cp "$REPO/tools/papa_post.py" "$REPO/tools/papa_scheduler.py" "$REPO/tools/papa_x.py" "$REPO/tools/save-x-keys.command" "$D/"
-chmod +x "$D/save-x-keys.command"
+cp "$REPO/tools/papa_post.py" "$REPO/tools/papa_scheduler.py" "$REPO/tools/papa_x.py" "$REPO/tools/x-login.command" "$D/"
+chmod +x "$D/x-login.command"
 PY=$(command -v python3)
 PLIST="$HOME/Library/LaunchAgents/com.papapituitary.scheduler.plist"
 mkdir -p "$HOME/Library/LaunchAgents"

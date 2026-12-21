@@ -17,7 +17,7 @@ Posted history: ~/papa-pituitary/posted.json   Log: scheduler.log
 
 X (Twitter): after each Instagram post, the same queue folder also goes to X
 (text below the "---- X / Twitter ----" divider in caption.txt, first 4 slides)
-when config.json has "x_enabled": true and x_keys.json holds the keys. An X
+when config.json has "x_enabled": true and x_keys.json holds the X login. An X
 failure never blocks or undoes the Instagram post. X history: x_posted.json.
 """
 import datetime, json, os, re, subprocess, sys, time, urllib.parse, urllib.request

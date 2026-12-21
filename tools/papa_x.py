@@ -2,27 +2,33 @@
 """
 Post a queued Papa Pituitary post to X (Twitter). Runs on the Mac mini.
 
-Uses the X API v2 with OAuth 1.0a user keys (they never expire). The four keys
-live only in ~/papa-pituitary/x_keys.json on the mini (written by
-save-x-keys.command) and are never printed.
+Uses the X API v2 with OAuth 2.0 (Authorization Code + PKCE; new X apps can no
+longer use OAuth 1.0a). x-login.command does the one-time sign-in; the client
+secret and tokens live only in ~/papa-pituitary/x_keys.json on the mini
+(mode 600) and are never printed. Access tokens last 2 hours and are refreshed
+automatically; X rotates the refresh token on every refresh, so the newest one is
+always saved back.
 
 The X text is the part of caption.txt below the "---- X / Twitter ----" divider.
 Up to 4 slides (default: the first 4) are attached as images.
 
-  python3 papa_x.py --check                 # check keys + account, spend ~1 cent, post nothing
+  python3 papa_x.py --login                 # one-time sign-in (x-login.command runs this)
+  python3 papa_x.py --check                 # check login + account, spend ~1 cent, post nothing
   python3 papa_x.py --dry-run <post-folder> # show text, length and images; post nothing
   python3 papa_x.py --post <post-folder>    # post it now (asks first; --yes skips)
 
 Standard library only (macOS python3 3.9).
 """
-import base64, hashlib, hmac, json, os, re, secrets, sys, time, urllib.error, urllib.parse, urllib.request
+import base64, hashlib, http.server, json, os, re, secrets, sys, time, urllib.error, urllib.parse, urllib.request, webbrowser
 
 HOME = os.path.expanduser("~")
 CONF_DIR = os.path.join(HOME, "papa-pituitary")
 KEYS_PATH = os.path.join(CONF_DIR, "x_keys.json")
 CONF_PATH = os.path.join(CONF_DIR, "config.json")
 API = "https://api.x.com"
-KEY_NAMES = ("api_key", "api_key_secret", "access_token", "access_token_secret")
+KEY_NAMES = ("client_id", "client_secret")
+SCOPES = "tweet.read tweet.write users.read media offline.access"
+REDIRECT = "http://127.0.0.1:8765/callback"
 MAX_IMAGES = 4
 MAX_LEN = 280
 DIVIDER = re.compile(r"\n-+\s*X\s*/\s*Twitter\s*-+\n")
@@ -35,12 +41,12 @@ class XError(RuntimeError):
 
 def load_keys():
     if not os.path.exists(KEYS_PATH):
-        raise XError("No X keys at %s (double-click save-x-keys.command)." % KEYS_PATH)
+        raise XError("No X login at %s (double-click x-login.command)." % KEYS_PATH)
     keys = json.load(open(KEYS_PATH))
     missing = [k for k in KEY_NAMES if not str(keys.get(k, "")).strip()]
     if missing:
         raise XError("x_keys.json is missing: %s" % ", ".join(missing))
-    return {k: str(keys[k]).strip() for k in KEY_NAMES}
+    return keys
 
 
 def load_conf():
@@ -79,37 +85,65 @@ def pick_images(folder, slides, conf):
     return chosen[:MAX_IMAGES]
 
 
-# ---------- OAuth 1.0a ----------
+# ---------- OAuth 2.0 (Authorization Code + PKCE, confidential client) ----------
 
-def _pct(s):
-    return urllib.parse.quote(str(s), safe="~-._")
+def _basic(keys):
+    raw = ("%s:%s" % (keys["client_id"], keys["client_secret"])).encode()
+    return "Basic " + base64.b64encode(raw).decode()
 
 
-def _auth_header(keys, method, url, query=None):
-    oauth = {
-        "oauth_consumer_key": keys["api_key"],
-        "oauth_nonce": secrets.token_hex(16),
-        "oauth_signature_method": "HMAC-SHA1",
-        "oauth_timestamp": str(int(time.time())),
-        "oauth_token": keys["access_token"],
-        "oauth_version": "1.0",
-    }
-    params = dict(oauth)
-    params.update(query or {})  # JSON / multipart bodies are not signed
-    norm = "&".join("%s=%s" % kv for kv in sorted((_pct(k), _pct(v)) for k, v in params.items()))
-    base = "&".join([method.upper(), _pct(url), _pct(norm)])
-    signing_key = "%s&%s" % (_pct(keys["api_key_secret"]), _pct(keys["access_token_secret"]))
-    sig = base64.b64encode(hmac.new(signing_key.encode(), base.encode(), hashlib.sha1).digest()).decode()
-    oauth["oauth_signature"] = sig
-    return "OAuth " + ", ".join('%s="%s"' % (_pct(k), _pct(v)) for k, v in sorted(oauth.items()))
+def _save_keys(keys):
+    tmp = KEYS_PATH + ".tmp"
+    fd = os.open(tmp, os.O_WRONLY | os.O_CREAT | os.O_TRUNC, 0o600)
+    with os.fdopen(fd, "w") as f:
+        json.dump(keys, f, indent=2)
+    os.replace(tmp, KEYS_PATH)
+
+
+def token_request(keys, form):
+    """POST /2/oauth2/token (code exchange or refresh). Returns the JSON reply."""
+    form = dict(form, client_id=keys["client_id"])
+    req = urllib.request.Request(API + "/2/oauth2/token", data=urllib.parse.urlencode(form).encode())
+    req.add_header("Content-Type", "application/x-www-form-urlencoded")
+    req.add_header("Authorization", _basic(keys))
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return json.loads(r.read().decode())
+    except urllib.error.HTTPError as e:
+        text = e.read().decode(errors="replace")
+        for k in ("client_secret", "refresh_token", "access_token"):
+            if keys.get(k):
+                text = text.replace(keys[k], "<%s>" % k)
+        raise XError("X login error %s: %s. If this keeps happening, double-click x-login.command again."
+                     % (e.code, text[:300]))
+
+
+def store_tokens(keys, reply):
+    if not reply.get("access_token") or not reply.get("refresh_token"):
+        raise XError("X login reply had no access/refresh token (is offline.access allowed?).")
+    keys["access_token"] = reply["access_token"]
+    keys["refresh_token"] = reply["refresh_token"]   # X rotates refresh tokens: always keep the newest
+    keys["expires_at"] = int(time.time()) + int(reply.get("expires_in", 7200))
+    _save_keys(keys)
+    return keys
+
+
+def access_token(keys):
+    """A valid access token, refreshing (and saving the rotated refresh token) when needed."""
+    if keys.get("access_token") and keys.get("expires_at", 0) - time.time() > 300:
+        return keys["access_token"]
+    if not keys.get("refresh_token"):
+        raise XError("No X login saved yet. Double-click x-login.command on the mini.")
+    store_tokens(keys, token_request(keys, {"grant_type": "refresh_token",
+                                            "refresh_token": keys["refresh_token"]}))
+    return keys["access_token"]
 
 
 def call(keys, method, path, body=None, query=None):
-    url = API + path
-    full = url + ("?" + urllib.parse.urlencode(query) if query else "")
+    full = API + path + ("?" + urllib.parse.urlencode(query) if query else "")
     data = json.dumps(body).encode() if body is not None else None
     req = urllib.request.Request(full, data=data, method=method)
-    req.add_header("Authorization", _auth_header(keys, method, url, query))
+    req.add_header("Authorization", "Bearer " + access_token(keys))
     if data is not None:
         req.add_header("Content-Type", "application/json")
     try:
@@ -117,8 +151,9 @@ def call(keys, method, path, body=None, query=None):
             return json.loads(r.read().decode() or "{}")
     except urllib.error.HTTPError as e:
         text = e.read().decode(errors="replace")
-        for v in keys.values():
-            text = text.replace(v, "<key>")
+        for k in ("client_secret", "refresh_token", "access_token"):
+            if keys.get(k):
+                text = text.replace(keys[k], "<%s>" % k)
         raise XError("X API error %s on %s %s: %s" % (e.code, method, path, text[:600]))
     except urllib.error.URLError as e:
         raise XError("Could not reach api.x.com: %s" % e)
@@ -184,14 +219,65 @@ def post(folder, conf=None, keys=None):
     return "https://x.com/%s/status/%s" % (name, tid)
 
 
+def login():
+    """One-time: ask for Client ID/Secret, sign in at x.com in the browser, save tokens."""
+    import getpass
+    print("\n  From the X Developer Console (your app -> Keys and tokens -> OAuth 2.0):")
+    cid = input("  Client ID: ").strip()
+    csec = getpass.getpass("  Client Secret (hidden): ").strip()
+    if not cid or not csec:
+        raise XError("Client ID and Client Secret are both needed.")
+    keys = {"client_id": cid, "client_secret": csec}
+    verifier = secrets.token_urlsafe(64)[:96]
+    challenge = base64.urlsafe_b64encode(hashlib.sha256(verifier.encode()).digest()).decode().rstrip("=")
+    state = secrets.token_urlsafe(24)
+    url = "https://x.com/i/oauth2/authorize?" + urllib.parse.urlencode({
+        "response_type": "code", "client_id": cid, "redirect_uri": REDIRECT, "scope": SCOPES,
+        "state": state, "code_challenge": challenge, "code_challenge_method": "S256"})
+    got = {}
+
+    class Handler(http.server.BaseHTTPRequestHandler):
+        def do_GET(self):
+            q = urllib.parse.parse_qs(urllib.parse.urlparse(self.path).query)
+            if urllib.parse.urlparse(self.path).path != "/callback":
+                self.send_response(404); self.end_headers(); return
+            got.update({k: v[0] for k, v in q.items()})
+            ok = q.get("state", [""])[0] == state and "code" in q
+            self.send_response(200); self.send_header("Content-Type", "text/html"); self.end_headers()
+            self.wfile.write(("<h2>%s</h2>You can close this tab and go back to Terminal." %
+                              ("Signed in to X." if ok else "X sign-in did not finish.")).encode())
+
+        def log_message(self, *a):
+            pass
+
+    srv = http.server.HTTPServer(("127.0.0.1", 8765), Handler)
+    srv.timeout = 300
+    print("\n  Opening x.com in your browser. Sign in as the account to post from and tap Authorize.\n")
+    webbrowser.open(url)
+    deadline = time.time() + 300
+    while "code" not in got and "error" not in got and time.time() < deadline:
+        srv.handle_request()
+    srv.server_close()
+    if got.get("state") != state or "code" not in got:
+        raise XError("X sign-in did not complete (%s)." % got.get("error", "timed out"))
+    store_tokens(keys, token_request(keys, {"grant_type": "authorization_code", "code": got["code"],
+                                            "redirect_uri": REDIRECT, "code_verifier": verifier}))
+    return whoami(keys)
+
+
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("-")]
     try:
+        if "--login" in sys.argv:
+            name = login()
+            print("\n  Saved. Signed in to X as @%s." % name)
+            print('  Next: tell Claude in the Papa Pituitary thread that you are done.\n')
+            return
         if "--check" in sys.argv:
             conf, keys = load_conf(), load_keys()
             name = whoami(keys)
             exp = conf.get("x_expected_username", "")
-            print("\n  X keys work. Account: @%s" % name)
+            print("\n  X login works. Account: @%s" % name)
             if not exp:
                 print('  Set "x_expected_username": "%s" in config.json to allow posting.' % name)
             elif exp.lstrip("@").lower() != name.lower():
