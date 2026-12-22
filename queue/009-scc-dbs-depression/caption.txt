@@ -1,14 +1,16 @@
+Cover art: "Lighthouse Mind"
+A midsagittal brain sends one beam of light from its frontal lobe to the horizon of a still sea, standing for subcallosal cingulate DBS and the sustained improvement in depressive symptoms the authors report.
+
 Revisiting subcallosal cingulate deep brain stimulation for depression: Long-term safety and effectiveness outcomes from a pooled analysis of 172 implanted patients. Published in Brain Stimulation.
 
-Deep brain stimulation (DBS) of the subcallosal cingulate (SCC) has been investigated clinically for treatment-resistant depression (TRD). The initial BROADEN study, a randomized controlled trial, was halted after an interim futility analysis, but long-term follow-up data from this and other cohorts demonstrated sustained improvement in depressive symptoms.
+Deep brain stimulation (DBS) of the subcallosal cingulate (SCC) has been investigated clinically for treatment-resistant depression (TRD). The initial BROADEN study was halted after an interim futility analysis, but long-term follow-up data from this and other cohorts demonstrated sustained improvement in depressive symptoms.
 
 Methods:
 - Data from 5 studies, including BROADEN, used to evaluate long-term safety and effectiveness
 - Measures: percent change in MADRS and HDRS-17, response, partial response and remission rates
-- Outcomes assessed through five years post-implant, with primary analyses on the first 24 months due to attrition after this point
 
 Results:
-- 172 subjects implanted in 5 studies across 5 countries; average age 47.9 years, 8.1 years in the current depressive episode, 88% had received electroconvulsive therapy
+- 172 subjects implanted in 5 studies across 5 countries; average age 47.9 years, 88% had received electroconvulsive therapy
 - Average MADRS reduction was 43% at 12 months and 53% at 24 months post-device activation
 - Response rates of 46% and 55%, and partial response rates of 13.3% and 15.5%, respectively
 - Observed case and sensitivity analyses for both MADRS and HDRS-17 showed a significant reduction in depressive symptoms at each follow-up visit
@@ -16,11 +18,12 @@ Results:
 
 The authors conclude that active SCC DBS shows continuous and sustained improvement in depressive symptomatology from the first year onward. While several limitations may impact the validity of these findings, SCC DBS has the possibility to provide a safe and durable treatment for TRD.
 
-Himes LM, Mayberg HS, Husain MM, et al. Brain Stimulation 18:1632-1640 (2025). Open access (CC BY-NC-ND 4.0). Corrigendum: doi.org/10.1016/j.brs.2026.103136
+Himes LM, et al. Brain Stimulation 18:1632-1640 (2025). Open access (CC BY-NC-ND 4.0). Corrigendum: doi.org/10.1016/j.brs.2026.103136
 DOI: https://doi.org/10.1016/j.brs.2025.08.017
 Figures 1-2 unmodified. Explainer: Montgomery & Åsberg, Br J Psychiatry 1979.
 
 #Neurosurgery #DeepBrainStimulation #Depression #AiArt
+
 ---- X / Twitter ----
 
 Brain Stimulation: pooled analysis of 172 patients from 5 studies of subcallosal cingulate DBS for treatment-resistant depression. Average MADRS reduction was 43% at 12 months and 53% at 24 months; response rates 46% and 55%. https://doi.org/10.1016/j.brs.2025.08.017

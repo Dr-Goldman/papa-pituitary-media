@@ -1,5 +1,5 @@
 Cover art: "Built Slice by Slice"
-An infant skull assembles from stacked MRI slices that turn to bone, standing in for CT images made from MRI.
+Inside the glow of an MRI scanner, stacked MRI slices turn into the bone of an infant skull, sutures showing. It stands for synthetic CT: bone imaging made from MRI without radiation, tested here for suture closure and fracture detection.
 
 Robust MRI-Based High-Resolution Synthetic CT Across Ages and Field Strengths Using Coordinate Convolution and Out-of-Distribution-Aware Transfer Learning. New in Magnetic Resonance in Medicine.
 
@@ -18,7 +18,7 @@ Results:
 - 92.1% of sCT were clinically acceptable
 - Acceptable sCT achieved 100% sensitivity and 100% specificity for suture closure, and 100% sensitivity and 88% specificity for fracture detection
 
-The authors conclude they developed a high-resolution sCT approach across ages and field strengths by integrating global spatial context and out-of-distribution (OOD)-aware transfer learning, enabling radiation-free pediatric cranial imaging.
+The authors conclude they developed a high-resolution sCT approach across ages and field strengths, enabling radiation-free pediatric cranial imaging.
 
 Wang T, et al. Magnetic Resonance in Medicine (2026).
 Figures 2-3: CC BY 4.0.
