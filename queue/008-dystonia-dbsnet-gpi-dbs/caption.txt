@@ -1,5 +1,5 @@
-Cover art: "The Cellist and the Star Map"
-A cellist with dystonia plays beneath a brain whose cortex glows like a star map an astronomer charts. The stars are the MRI neural marker DystoniaDBSNet uses to predict outcome of GPi deep brain stimulation.
+Cover art: "The Crystal-Ball MRI"
+Gloved hands hold a crystal ball with a brain MRI inside. The ball is DystoniaDBSNet's outcome prediction, the two leads are GPi deep brain stimulation, and the red clusters are the MRI neural marker it identified.
 
 DystoniaDBSNet as a novel deep learning biomarker of predictive deep brain stimulation outcome in dystonia. New in npj Digital Medicine.
 
