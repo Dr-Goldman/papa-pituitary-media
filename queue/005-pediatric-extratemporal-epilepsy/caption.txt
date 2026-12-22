@@ -6,7 +6,7 @@ Surgical treatment of extratemporal epilepsy in children: seizure outcomes, comp
 The authors note that extratemporal resections are increasingly performed in children with drug-resistant epilepsy (DRE). They examined seizure outcome, complications, and patterns of seizure recurrence in a national, population-based cohort.
 
 Methods:
-- All children (<19 years at surgery) who underwent unilobar extratemporal resection for DRE at Helsinki University Hospital, between 2003 and 2024
+- All children (<19 years at surgery) who underwent unilobar extratemporal resection for DRE at Helsinki University Hospital between 2003 and 2024
 - Seizure outcome classified by the Engel scale at last follow-up
 
 Results (105 children, median follow-up 3.9 years, IQR 2.1-8.4):
