@@ -26,4 +26,4 @@ DOI: https://doi.org/10.1016/j.seizure.2026.11.011
 
 ---- X / Twitter ----
 
-New in Seizure: unilobar extratemporal epilepsy surgery in 105 children (Finland, 2003-2024). Engel class 1 in 58.1% overall; complications 3.8% (permanent 1.9%); 25.9% of recurrences were late (≥2 yr). Preoperative 3T MRI was associated with lower recurrence risk (HR 0.3). https://doi.org/10.1016/j.seizure.2026.11.011
+New in Seizure: unilobar extratemporal epilepsy surgery in 105 children. Engel class 1 in 58.1% overall; complications 3.8% (permanent 1.9%); 25.9% of recurrences were late (≥2 yr). Preoperative 3T MRI was associated with lower recurrence risk (HR 0.3). https://doi.org/10.1016/j.seizure.2026.11.011
