@@ -1,12 +1,12 @@
-Cover art: "The 3T Lighthouse"
-An MRI scanner is the lighthouse lantern. Its beam finds a red island in a sea of brain folds, standing for focal cortical dysplasia, the most common etiology here, and a surgeon rows out to it. Preoperative 3T MRI was associated with a lower risk of recurrence.
+Cover art: "Lifting Out the Storm"
+In a child's stained-glass brain, the stormy pane is the seizure-causing tissue in one lobe outside the temporal lobe. The gloved hands lifting it out are the unilobar extratemporal resection; the calm panes left are the authors' conclusion that most children became seizure-free.
 
 Surgical treatment of extratemporal epilepsy in children: seizure outcomes, complications and patterns of relapse. New in Seizure.
 
 The authors note that extratemporal resections are increasingly performed in children with drug-resistant epilepsy (DRE). They examined seizure outcome, complications, and patterns of seizure recurrence in a national, population-based cohort.
 
 Methods:
-- All children (<19 years at surgery) who underwent unilobar extratemporal resection for DRE at Helsinki University Hospital between 2003 and 2024
+- All children who underwent unilobar extratemporal resection for DRE at Helsinki University Hospital between 2003 and 2024
 - Seizure outcome classified by the Engel scale at last follow-up
 
 Results (105 children, median follow-up 3.9 years, IQR 2.1-8.4):
