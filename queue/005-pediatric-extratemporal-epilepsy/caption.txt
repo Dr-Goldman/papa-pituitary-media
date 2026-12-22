@@ -1,0 +1,26 @@
+Surgical treatment of extratemporal epilepsy in children: seizure outcomes, complications and patterns of relapse. New in Seizure.
+
+The authors note that extratemporal resections are increasingly performed in children with drug-resistant epilepsy (DRE). They examined seizure outcome, complications, and patterns of seizure recurrence in a national, population-based cohort.
+
+Methods:
+- All children (<19 years at surgery) who underwent unilobar extratemporal resection for DRE at Helsinki University Hospital, Finland's national center for pediatric epilepsy surgery, between 2003 and 2024
+- Seizure outcome classified by the Engel scale at last follow-up
+
+Results (105 children, median follow-up 3.9 years, IQR 2.1-8.4):
+- Focal cortical dysplasia (FCD) was the most common etiology (69.5%)
+- Engel class 1 in 58.1% overall: 81.8% for long-term epilepsy-associated tumors, 65.0% for FCD type 2, 50.0% for tuberous sclerosis complex, and 35.5% for FCD type 1
+- Engel class 1 in 65.5% of children operated on from 2012 onward vs 48.9% before 2012
+- Surgical complications in 3.8% (permanent in 1.9%)
+- Among children with recurrence, 55.6% recurred within 6 months and 25.9% recurred late (≥2 years)
+- In multivariable analysis, malformations of cortical development (HR 4.4; 95% CI 1.7-11.8), acute (HR 5.5; 95% CI 2.6-11.7) and early (HR 3.3; 95% CI 1.6-7.0) postoperative seizures, and preoperative SPECT (HR 3.0; 95% CI 1.5-6.0) were associated with recurrence; preoperative 3T MRI was associated with a lower risk (HR 0.3; 95% CI 0.2-0.7); surgical era was not
+
+The authors conclude that unilobar extratemporal resection rendered most children seizure-free with few permanent deficits. Recurrence was mostly early, but a quarter of recurrences occurred after 2 years. Preoperative 3T MRI was associated with a lower risk of recurrence independently of surgical era.
+
+Zheng V, et al. Seizure 144:59-66 (2027). Open access (CC BY 4.0).
+DOI: https://doi.org/10.1016/j.seizure.2026.11.011
+
+#Neurosurgery #EpilepsySurgery #PediatricNeurosurgery #Epilepsy #DrugResistantEpilepsy #FocalCorticalDysplasia #AiArt #NeurosurgeryArt
+
+---- X / Twitter ----
+
+New in Seizure: unilobar extratemporal epilepsy surgery in 105 children (Finland, 2003-2024). Engel class 1 in 58.1% overall; complications 3.8% (permanent 1.9%); 25.9% of recurrences were late (≥2 yr). Preoperative 3T MRI was associated with lower recurrence risk (HR 0.3). https://doi.org/10.1016/j.seizure.2026.11.011
