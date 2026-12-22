@@ -233,9 +233,56 @@ def insights():
         log("insights: problem %s" % e)
 
 
+STORIES_POSTED = os.path.join(pp.CONF_DIR, "stories_posted.json")
+STORIES_PER_RUN = 4
+
+
+def stories():
+    """Share each posted research post to the Instagram story (cover art + printed DOI).
+
+    Images come from the media repo's stories/<queue folder>.jpg (made by tools/make_story.py).
+    Runs after the feed post, only for folders already in posted.json, at most
+    STORIES_PER_RUN per run, and never raises: a story problem can't touch the post.
+    Saving to the "Research Art" highlight is a phone tap (the API has no highlights).
+    """
+    try:
+        posted = load_posted()
+        done = json.load(open(STORIES_POSTED)) if os.path.exists(STORIES_POSTED) else {}
+        todo = [n for n in sorted(posted) if n not in done][:STORIES_PER_RUN]
+        if not todo:
+            return
+        token, conf = pp.load_config()
+        ig = str(conf["ig_user_id"])
+        check_account(conf, token)
+        for name in todo:
+            url = "https://raw.githubusercontent.com/%s/%s/stories/%s.jpg" % (
+                conf["media_repo"], conf["media_branch"], urllib.parse.quote(name))
+            try:
+                check_urls([url])
+            except Exception:
+                log("story: no image yet for %s" % name)
+                continue
+            try:
+                c = pp.graph(conf, token, "%s/media" % ig, {"media_type": "STORIES", "image_url": url}, method="POST")
+                pp.wait_ready(conf, token, c["id"], "Story %s" % name)
+                sid = pp.graph(conf, token, "%s/media_publish" % ig, {"creation_id": c["id"]}, method="POST")["id"]
+            except (SystemExit, Exception) as e:
+                log("story: failed for %s (%s)" % (name, e))
+                break
+            done[name] = {"date": time.strftime("%Y-%m-%d %H:%M"), "story_id": sid}
+            json.dump(done, open(STORIES_POSTED, "w"), indent=2)
+            log("story: shared %s" % name)
+        if any(n in done for n in todo):
+            notify("Story shared: add it to the Research Art highlight")
+    except (SystemExit, Exception) as e:
+        log("story: problem %s" % e)
+
+
 if __name__ == "__main__":
     try:
         main()
     finally:
+        if "--scheduled" in sys.argv or "--stories" in sys.argv:
+            stories()
         if "--scheduled" in sys.argv or "--insights" in sys.argv:
             insights()
