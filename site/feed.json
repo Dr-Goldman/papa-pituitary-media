@@ -1,8 +1,345 @@
 {
  "version": 1,
- "updatedAt": "2026-12-22",
+ "updatedAt": "2026-12-23",
  "instagram": "https://www.instagram.com/matthew__goldman_md/",
  "pieces": [
+  {
+   "slug": "op-tics-dbs-tourette",
+   "postedAt": null,
+   "instagramUrl": null,
+   "topics": [
+    "Functional",
+    "Deep brain stimulation"
+   ],
+   "art": {
+    "title": "On and Off",
+    "represents": "One slice of brain, two states: each participant was tested both ways. Above the water the electrode tips glow in the GPi (on-stimulation) with few sparks, the tics. In the reflection they are dark (off-stimulation) and the sparks are more.",
+    "alt": "AI-generated oil-style image of a coronal slice of the brain above a moonlit lake, with two electrodes whose tips glow deep inside it; in the reflection the tips are dark and the brain is covered in orange sparks.",
+    "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@be880881d70ea956f34687153e7c350c52624016/queue/015-op-tics-dbs-tourette/01-art.jpg",
+    "width": 1080,
+    "height": 1350,
+    "credit": "AI-generated art"
+   },
+   "paper": {
+    "title": "Safety and efficacy of optimised, anteromedial pallidal deep brain stimulation for severe Tourette's syndrome in the UK (Op-TICS): a single-centre, randomised, double-blind, crossover trial",
+    "authors": "Limousin P, Foltynie T, Ahmed N, et al.",
+    "journal": "The Lancet Neurology",
+    "year": 2027,
+    "doi": "10.1016/S1474-4422(26)00391-1",
+    "license": "CC BY 4.0",
+    "url": "https://doi.org/10.1016/S1474-4422(26)00391-1"
+   },
+   "summary": "Tourette’s syndrome is characterised by chronic motor and vocal tics that can be refractory to available treatments. Trials of deep brain stimulation (DBS) have had inconsistent results.\n\n🧠 The trial: 20 adults with severe tics had DBS of the anteromedial globus pallidus internus (GPi). After about 5.5 months of optimisation, 18 completed a randomised, double-blind crossover: 2 weeks on, 2 weeks off.\n\n📊 Mean YGTSS total tic score\n• On-stimulation: 29.2 (SD 12.0)\n• Off-stimulation: 34.9 (SD 10.4)\n• Mean reduction 5.7 points (95% CI −10.8 to −0.7; p=0.027), below the 10-point threshold for a clinically important difference\n• Video tic ratings: no difference, on vs off\n• Open-label phase: mean improvement of 15.3 points from before surgery (post-hoc)\n\n⚠️ Safety: three participants (15%) had a serious adverse event, none related to surgery, stimulation, or device.\n\nThe authors conclude that the findings support a role for anteromedial GPi DBS in selected individuals with severe, treatment-refractory Tourette’s, and that its longer-term benefit might not be fully captured by short-term, masked assessment.",
+   "slides": [
+    {
+     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@be880881d70ea956f34687153e7c350c52624016/queue/015-op-tics-dbs-tourette/02-title.jpg",
+     "kind": "title-page",
+     "alt": "Title page of the paper in The Lancet Neurology.",
+     "credit": "Limousin P, et al. The Lancet Neurology 26:50-59 (2027)",
+     "license": "CC BY 4.0",
+     "noEdits": true,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@be880881d70ea956f34687153e7c350c52624016/queue/015-op-tics-dbs-tourette/03-background.jpg",
+     "kind": "infographic",
+     "alt": "Background: deep brain stimulation has been explored in small, randomised controlled trials targeting the thalamus or the globus pallidus internus (GPi), with inconsistent results. The aim: to evaluate the safety and efficacy of optimised DBS of the anteromedial GPi in individuals with severe Tourette's syndrome.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@be880881d70ea956f34687153e7c350c52624016/queue/015-op-tics-dbs-tourette/04-anatomy-gpi.jpg",
+     "kind": "explainer",
+     "alt": "Anatomy drawing of a coronal section of the brain, with the globus pallidus tinted blue. The target: the anteromedial GPi.",
+     "credit": "Sobotta J. Atlas and Text-Book of Human Anatomy (1909), Fig. 645. Blue tint added.",
+     "license": "Public domain",
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@be880881d70ea956f34687153e7c350c52624016/queue/015-op-tics-dbs-tourette/05-explainer-terms.jpg",
+     "kind": "explainer",
+     "alt": "Three terms to know: deep brain stimulation (DBS), Yale Global Tic Severity Scale (YGTSS) and crossover design. Sources cited on the slide.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@be880881d70ea956f34687153e7c350c52624016/queue/015-op-tics-dbs-tourette/06-methods.jpg",
+     "kind": "infographic",
+     "alt": "Methods: 20 underwent DBS implantation, 19 completed the optimisation phase and 18 completed the blinded phase, with 2 weeks on-stimulation and 2 weeks off-stimulation in random order.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@be880881d70ea956f34687153e7c350c52624016/queue/015-op-tics-dbs-tourette/07-key-finding.jpg",
+     "kind": "infographic",
+     "alt": "Key finding: mean YGTSS total tic score was 29.2 (SD 12.0) on-stimulation vs 34.9 (SD 10.4) off-stimulation. Mean reduction 5.7 points (95% CI −10.8 to −0.7; p=0.027), which did not reach the 10-point threshold for a clinically important difference.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@be880881d70ea956f34687153e7c350c52624016/queue/015-op-tics-dbs-tourette/08-results-safety.jpg",
+     "kind": "infographic",
+     "alt": "Results: in the open-label phase, total tic score improved by a mean of 15.3 points (post-hoc analysis). Blinded video ratings of tics: no difference between on and off stimulation (−0.06, 95% CI −1.7 to 1.6). Three participants (15%) had a serious adverse event; none were related to surgery, stimulation, or device.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@be880881d70ea956f34687153e7c350c52624016/queue/015-op-tics-dbs-tourette/09-fig2.jpg",
+     "kind": "figure",
+     "alt": "Figure 2 from the paper: mean YGTSS total tic score over time.",
+     "credit": "Figure 2, Limousin P, et al. The Lancet Neurology (2027)",
+     "creditUrl": "https://doi.org/10.1016/S1474-4422(26)00391-1",
+     "license": "CC BY 4.0",
+     "noEdits": true,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@be880881d70ea956f34687153e7c350c52624016/queue/015-op-tics-dbs-tourette/10-conclusion.jpg",
+     "kind": "infographic",
+     "alt": "The authors' conclusion and full citation.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    }
+   ]
+  },
+  {
+   "slug": "amt-130-huntington-gene-therapy",
+   "postedAt": null,
+   "instagramUrl": null,
+   "topics": [
+    "Functional",
+    "Gene therapy"
+   ],
+   "art": {
+    "title": "The Golden Code",
+    "represents": "Two golden strands of DNA enter a slice of brain, one on each side: a gene therapy built on engineered DNA and given by bilateral infusions. The gold filling the caudate and putamen marks where it was delivered, the striatum.",
+    "alt": "AI-generated oil-style image of a coronal slice of the brain in blue and violet, with two golden DNA strands entering from above, one on each side, and the caudate and putamen filled with gold.",
+    "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@be880881d70ea956f34687153e7c350c52624016/queue/014-amt-130-huntington-gene-therapy/01-art.jpg",
+    "width": 1080,
+    "height": 1350,
+    "credit": "AI-generated art"
+   },
+   "paper": {
+    "title": "Safety and efficacy of ifezuntirgene inilparvovec for Huntington's disease: a 3-year pooled analysis of two phase 1/2 trials versus external controls",
+    "authors": "Reilmann R, Elder JB, Sung VW, et al.",
+    "journal": "The Lancet Neurology",
+    "year": 2026,
+    "doi": "10.1016/S1474-4422(26)00427-8",
+    "license": "CC BY 4.0",
+    "url": "https://doi.org/10.1016/S1474-4422(26)00427-8"
+   },
+   "summary": "Huntington’s disease is a progressive neurodegenerative disorder with no approved disease-modifying therapies. AMT-130 is a potential huntingtin-lowering gene therapy.\n\n🧬 The trials: two phase 1/2 trials, pooled. Participants aged 25–65 with early symptomatic disease had bilateral, MRI-guided infusions into the striatum. 29 were treated (17 high dose, 12 low dose).\n\n📊 3-year change, high dose vs matched external controls (n=940):\n• cUHDRS (primary): −0.38 vs −1.52; difference 1.14 (95% CI 0.38 to 1.90; p=0.0033)\n• Total functional capacity: −0.36 vs −0.88; difference 0.53 (0.04 to 1.01; p=0.033)\n• Symbol digit modalities test: not significant (p=0.057)\n• Low dose: cUHDRS change was similar to its matched controls\n\n⚠️ Safety: generally well tolerated. Serious adverse events attributed to CNS inflammation occurred in four high-dose participants; all resolved without sequelae.\n\nThe authors conclude that high dose was associated with less deterioration in cUHDRS and TFC. Potential confounding precludes causal inference regarding treatment effects. A phase 3 randomised controlled study is planned.",
+   "slides": [
+    {
+     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@be880881d70ea956f34687153e7c350c52624016/queue/014-amt-130-huntington-gene-therapy/02-title.jpg",
+     "kind": "title-page",
+     "alt": "Title page of the paper in The Lancet Neurology.",
+     "credit": "Reilmann R, et al. The Lancet Neurology (2026)",
+     "license": "CC BY 4.0",
+     "noEdits": true,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@be880881d70ea956f34687153e7c350c52624016/queue/014-amt-130-huntington-gene-therapy/03-background.jpg",
+     "kind": "infographic",
+     "alt": "Background: Huntington's disease is a progressive neurodegenerative disorder with no approved disease-modifying therapies. Ifezuntirgene inilparvovec (AMT-130) is an AAV5-based gene therapy carrying a microRNA that targets HTT.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@be880881d70ea956f34687153e7c350c52624016/queue/014-amt-130-huntington-gene-therapy/04-anatomy-striatum.jpg",
+     "kind": "explainer",
+     "alt": "Anatomy drawing of a coronal section of the brain, with the caudate nucleus and putamen tinted blue: the target, the striatum.",
+     "credit": "Sobotta J. Atlas and Text-Book of Human Anatomy (1909), Fig. 645. Blue tint added.",
+     "license": "Public domain",
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@be880881d70ea956f34687153e7c350c52624016/queue/014-amt-130-huntington-gene-therapy/05-explainer-terms.jpg",
+     "kind": "explainer",
+     "alt": "How the outcome was measured: cUHDRS, total functional capacity (TFC) and propensity score. Sources cited on the slide.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@be880881d70ea956f34687153e7c350c52624016/queue/014-amt-130-huntington-gene-therapy/06-methods.jpg",
+     "kind": "infographic",
+     "alt": "Methods: two phase 1/2 trials, pooled. 17 treated with high dose, 12 treated with low dose, and 940 external controls matched to high dose.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@be880881d70ea956f34687153e7c350c52624016/queue/014-amt-130-huntington-gene-therapy/07-key-finding.jpg",
+     "kind": "infographic",
+     "alt": "Key finding: change in cUHDRS score from baseline to 3 years was −0.38 with high-dose gene therapy (n=17) vs −1.52 in matched external controls (n=940). Difference 1.14 (95% CI 0.38 to 1.90; p=0.0033). Potential confounding precludes causal inference regarding treatment effects.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@be880881d70ea956f34687153e7c350c52624016/queue/014-amt-130-huntington-gene-therapy/08-results-safety.jpg",
+     "kind": "infographic",
+     "alt": "Results, high dose vs matched controls: total functional capacity −0.36 vs −0.88 (p=0.033); symbol digit modalities test −0.44 vs −3.73 (p=0.057), not significant. Low dose cUHDRS change was similar to matched controls. Serious adverse events attributed to CNS inflammation occurred in four high-dose participants; all resolved without sequelae.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@be880881d70ea956f34687153e7c350c52624016/queue/014-amt-130-huntington-gene-therapy/09-fig2.jpg",
+     "kind": "figure",
+     "alt": "Figure 2 from the paper: change from baseline to 3 years in cUHDRS, TFC and SDMT scores.",
+     "credit": "Figure 2, Reilmann R, et al. The Lancet Neurology (2026)",
+     "creditUrl": "https://doi.org/10.1016/S1474-4422(26)00427-8",
+     "license": "CC BY 4.0",
+     "noEdits": true,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@be880881d70ea956f34687153e7c350c52624016/queue/014-amt-130-huntington-gene-therapy/10-conclusion.jpg",
+     "kind": "infographic",
+     "alt": "The authors' conclusion and full citation.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    }
+   ]
+  },
+  {
+   "slug": "verbal-memory-network-target",
+   "postedAt": null,
+   "instagramUrl": null,
+   "topics": [
+    "Functional",
+    "Deep brain stimulation"
+   ],
+   "art": {
+    "title": "The Loom",
+    "represents": "Three spools feed one tapestry of the brain: the red, blue and violet threads are the lesion, DBS and TMS datasets, and the gold weave they form is the convergent memory network.",
+    "alt": "AI-generated oil-style image of a wooden loom with red, blue and violet spools of thread that turn to gold and weave a glowing network across a side-view cross-section of the brain on a dark blue tapestry.",
+    "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@be880881d70ea956f34687153e7c350c52624016/queue/013-verbal-memory-network-target/01-art.jpg",
+    "width": 1080,
+    "height": 1350,
+    "credit": "AI-generated art"
+   },
+   "paper": {
+    "title": "A network target for verbal episodic memory dysfunction derived from brain lesions and stimulation sites",
+    "authors": "Howard CW, Madan S, Garimella A, et al.",
+    "journal": "Nature Communications",
+    "year": 2026,
+    "doi": "10.1038/s41467-026-80528-2",
+    "license": "CC BY-NC-ND 4.0",
+    "url": "https://doi.org/10.1038/s41467-026-80528-2"
+   },
+   "summary": "The authors note that therapeutic brain stimulation holds promise in treating episodic memory dysfunction, but recent trials have produced heterogenous results, and uncertainty in the neuroanatomical target may contribute.\n\nMethods:\n- Verbal episodic memory changes across 1247 patients in 12 independent datasets\n- Focal lesions (n = 985), deep brain stimulation (DBS) sites (n = 180), transcranial magnetic stimulation (TMS) sites (n = 82)\n\nResults:\n- Lesion and stimulation sites causing verbal episodic memory changes converged on a common brain network\n- In 3 held-out datasets, connectivity to this network explained more variance than modality-specific maps or other neuroanatomy previously implicated in memory\n- In a meta-analysis of 21 prior brain stimulation trials for Alzheimer Disease, connectivity to the network correlated with cognitive effect size (r = 0.43, p = 0.041)\n\nThe authors conclude that this network may inform targeting in future neuromodulation trials. They note the study is retrospective and results should be interpreted with caution.",
+   "slides": [
+    {
+     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@be880881d70ea956f34687153e7c350c52624016/queue/013-verbal-memory-network-target/02-title.jpg",
+     "kind": "title-page",
+     "alt": "Title page of the paper in Nature Communications.",
+     "credit": "Howard CW, et al. Nature Communications 17:12418 (2026)",
+     "license": "CC BY-NC-ND 4.0",
+     "noEdits": true,
+     "nonCommercial": true
+    },
+    {
+     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@be880881d70ea956f34687153e7c350c52624016/queue/013-verbal-memory-network-target/03-background.jpg",
+     "kind": "infographic",
+     "alt": "Background: recent clinical trials of brain stimulation for episodic memory dysfunction have produced heterogenous results. The question: do the effects of lesions, DBS, and TMS upon verbal episodic memory converge on a common neuroanatomical network?",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@be880881d70ea956f34687153e7c350c52624016/queue/013-verbal-memory-network-target/04-explainer-terms.jpg",
+     "kind": "explainer",
+     "alt": "Three terms to know: episodic memory, deep brain stimulation (DBS) and transcranial magnetic stimulation (TMS). Sources cited on the slide.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@be880881d70ea956f34687153e7c350c52624016/queue/013-verbal-memory-network-target/05-methods.jpg",
+     "kind": "infographic",
+     "alt": "Methods: 1247 patients in 12 independent datasets. Lesions 985, DBS sites 180, TMS sites 82. The TMS sites were parietal stimulation in healthy controls.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@be880881d70ea956f34687153e7c350c52624016/queue/013-verbal-memory-network-target/06-anatomy-papez.jpg",
+     "kind": "explainer",
+     "alt": "Anatomy drawing of the circuit of Papez, a traditional memory circuit, in medial view with labels and numbered Brodmann areas.",
+     "credit": "Weininger J, et al. Front Neuroanat 2019;13:14, Fig. 1. Background tint added.",
+     "creditUrl": "https://doi.org/10.3389/fnana.2019.00014",
+     "license": "CC BY 4.0",
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@be880881d70ea956f34687153e7c350c52624016/queue/013-verbal-memory-network-target/07-key-finding.jpg",
+     "kind": "infographic",
+     "alt": "Key finding: lesion and stimulation sites causing verbal episodic memory changes converged on a common brain network. More connectivity to the network was associated with worse memory scores for lesions, and improved verbal episodic memory for DBS and TMS sites.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@be880881d70ea956f34687153e7c350c52624016/queue/013-verbal-memory-network-target/08-fig3.jpg",
+     "kind": "figure",
+     "alt": "Figure 3 from the paper: the convergent memory network.",
+     "credit": "Figure 3, Howard CW, et al. Nature Communications 17:12418 (2026)",
+     "creditUrl": "https://doi.org/10.1038/s41467-026-80528-2",
+     "license": "CC BY-NC-ND 4.0",
+     "noEdits": true,
+     "nonCommercial": true
+    },
+    {
+     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@be880881d70ea956f34687153e7c350c52624016/queue/013-verbal-memory-network-target/09-results.jpg",
+     "kind": "infographic",
+     "alt": "Results in 3 held-out datasets: hypometabolism in epilepsy r = −0.50, p = 0.0039; fornix DBS in Alzheimer Disease r = 0.61, p = 0.0158; parietal TMS in age-related memory loss r = 0.58, p = 0.0238. Meta-analysis of 21 prior brain stimulation trials for Alzheimer Disease: r = 0.43, p = 0.041.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@be880881d70ea956f34687153e7c350c52624016/queue/013-verbal-memory-network-target/10-conclusion.jpg",
+     "kind": "infographic",
+     "alt": "The authors' conclusion and full citation.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    }
+   ]
+  },
   {
    "slug": "fgfr2-craniosynostosis-icp",
    "postedAt": null,
@@ -768,8 +1105,8 @@
   },
   {
    "slug": "pediatric-extratemporal-epilepsy",
-   "postedAt": null,
-   "instagramUrl": null,
+   "postedAt": "2026-12-23",
+   "instagramUrl": "https://www.instagram.com/p/DhTOXj5n4fU/",
    "topics": [
     "Epilepsy",
     "Pediatric"
