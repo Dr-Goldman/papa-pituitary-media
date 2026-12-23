@@ -18,6 +18,9 @@ picked by the normal slot. It posts on that date at or after that time, from the
 daily extra job (launchd com.papapituitary.extra, 9:00, 12:10 and 17:00, runs --extra),
 and doesn't count as the day's slot post. One JPEG = single-image post.
 
+Reels: a dated folder with "type": "reel" in post.json holds reel.mp4, an optional
+cover.jpg (9:16) and caption.txt instead of numbered slides.
+
 Pause all automatic posting: create ~/papa-pituitary/PAUSE
 Posted history: ~/papa-pituitary/posted.json   Log: scheduler.log
 
@@ -142,6 +145,30 @@ def publish(conf, token, urls, caption):
     return pp.graph(conf, token, mid, {"fields": "permalink"}).get("permalink", "")
 
 
+def publish_reel(conf, token, video_url, cover_url, caption):
+    """Publish a Reel that also shows in the feed. Video processing can take minutes."""
+    ig = str(conf["ig_user_id"])
+    check_account(conf, token)
+    params = {"media_type": "REELS", "video_url": video_url, "caption": caption, "share_to_feed": "true"}
+    if cover_url:
+        params["cover_url"] = cover_url
+    c = pp.graph(conf, token, "%s/media" % ig, params, method="POST")
+    for _ in range(60):
+        status = pp.graph(conf, token, c["id"], {"fields": "status_code"}).get("status_code")
+        if status == "FINISHED":
+            break
+        if status in ("ERROR", "EXPIRED"):
+            raise RuntimeError("Reel container ended as %s" % status)
+        time.sleep(10)
+    else:
+        raise RuntimeError("Reel never finished processing")
+    mid = pp.graph(conf, token, "%s/media_publish" % ig, {"creation_id": c["id"]}, method="POST")["id"]
+    try:  # it is live now: a failed permalink lookup must not make the next run post it again
+        return pp.graph(conf, token, mid, {"fields": "permalink"}).get("permalink", "")
+    except (SystemExit, Exception):
+        return ""
+
+
 def x_post(conf, name):
     """Send a queue folder to X after it went to Instagram. Never raises."""
     if not conf.get("x_enabled"):
@@ -198,6 +225,15 @@ def dated_post(conf, posted):
         if meta.get("post_on") != today or now < meta.get("time", "09:00"):
             continue
         slides, cap, urls = read_folder(conf, name)
+        if meta.get("type") == "reel":
+            folder = os.path.join(qdir, name)
+            files = [f for f in ("reel.mp4", "cover.jpg") if os.path.exists(os.path.join(folder, f))]
+            if "reel.mp4" not in files or not cap or len(cap) > 2200:
+                log("skip dated reel %s: missing reel.mp4/caption or caption over 2200" % name)
+                continue
+            base = "https://raw.githubusercontent.com/%s/%s/queue/%s/" % (
+                conf["media_repo"], conf["media_branch"], urllib.parse.quote(name))
+            return name, [base + f for f in files], cap
         if not slides or not cap or len(cap) > 2200:
             log("skip dated %s: missing slides/caption or caption over 2200" % name)
             continue
@@ -249,7 +285,10 @@ def extra():
     name, urls, caption = nxt
     check_urls(urls)
     try:
-        link = publish(conf, token, urls, caption)
+        if urls[0].endswith("/reel.mp4"):
+            link = publish_reel(conf, token, urls[0], urls[1] if len(urls) > 1 else None, caption)
+        else:
+            link = publish(conf, token, urls, caption)
     except (SystemExit, RuntimeError) as e:
         if isinstance(e, RuntimeError): log(str(e))
         log("FAILED dated post %s" % name); notify("Posting failed: %s" % name); return
