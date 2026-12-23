@@ -231,7 +231,8 @@ def dated_post(conf, posted):
             if "reel.mp4" not in files or not cap or len(cap) > 2200:
                 log("skip dated reel %s: missing reel.mp4/caption or caption over 2200" % name)
                 continue
-            base = "https://raw.githubusercontent.com/%s/%s/queue/%s/" % (
+            # jsDelivr serves .mp4 as video/mp4 (raw.githubusercontent.com sends octet-stream)
+            base = "https://cdn.jsdelivr.net/gh/%s@%s/queue/%s/" % (
                 conf["media_repo"], conf["media_branch"], urllib.parse.quote(name))
             return name, [base + f for f in files], cap
         if not slides or not cap or len(cap) > 2200:
