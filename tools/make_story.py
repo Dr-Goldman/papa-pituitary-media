@@ -34,10 +34,14 @@ def parse(caption):
     first = next(l for l in lines if l.strip())
     m = re.match(r"(.+?)\s+(?:New in|Published in) (.+?)\.?\s*$", first.strip())
     title, journal = (m.group(1).strip(), m.group(2).strip()) if m else (first.strip(), "")
-    d = re.search(r"DOI:\s*https?://doi\.org/(\S+)", ig)
+    if not m:
+        # "New in <Journal>" may also sit on its own line under the title
+        j = re.match(r"(?:New in|Published in) (.+?)\.?\s*$", "\n".join(lines).split(first, 1)[1].strip().split("\n")[0])
+        journal = j.group(1).strip() if j else ""
+    d = re.search(r"DOI:\s*(?:https?://)?doi\.org/(\S+)", ig)
     if not d:
         body = ig.split("Explainer")[0]
-        d = re.search(r"https?://doi\.org/(\S+)", body)
+        d = re.search(r"(?:https?://)?doi\.org/(\S+)", body)
     doi = d.group(1).rstrip(".,)") if d else None
     return art, title, journal, doi
 
