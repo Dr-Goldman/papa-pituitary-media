@@ -15,7 +15,7 @@ no GitHub push access: slides are already public on raw.githubusercontent.com.
 Dated extras (e.g. holiday posts): a queue folder whose post.json has
 "post_on": "YYYY-MM-DD" (and optional "time": "HH:MM", default 09:00) is never
 picked by the normal slot. It posts on that date at or after that time, from the
-daily extra job (launchd com.papapituitary.extra, 9:00 and 17:00, runs --extra),
+daily extra job (launchd com.papapituitary.extra, 9:00, 12:10 and 17:00, runs --extra),
 and doesn't count as the day's slot post. One JPEG = single-image post.
 
 Pause all automatic posting: create ~/papa-pituitary/PAUSE
@@ -209,7 +209,7 @@ EXTRA_PLIST = os.path.expanduser("~/Library/LaunchAgents/com.papapituitary.extra
 
 
 def ensure_extra_agent():
-    """Install the daily 9:00 / 17:00 job that posts dated extras. Never raises."""
+    """Install the daily 9:00 / 12:10 / 17:00 job that posts dated extras. Never raises."""
     try:
         if os.path.exists(EXTRA_PLIST):
             return
@@ -222,6 +222,7 @@ def ensure_extra_agent():
   <key>ProgramArguments</key><array><string>%s</string><string>%s</string><string>--extra</string></array>
   <key>StartCalendarInterval</key><array>
     <dict><key>Hour</key><integer>9</integer><key>Minute</key><integer>0</integer></dict>
+    <dict><key>Hour</key><integer>12</integer><key>Minute</key><integer>10</integer></dict>
     <dict><key>Hour</key><integer>17</integer><key>Minute</key><integer>0</integer></dict>
   </array>
   <key>StandardOutPath</key><string>%s</string>
@@ -272,6 +273,14 @@ def main():
     if mode == "--scheduled" and any(v.get("date", "").startswith(today) and v.get("kind") != "dated" for v in posted.values()):
         log("already posted today; nothing posted"); return
     pull(conf)
+    if mode == "--scheduled":
+        sched = os.path.join(pp.CLONE_PATH, "schedule.json")  # repo-managed: {"skip_dates": ["YYYY-MM-DD"]}
+        try:
+            skip = json.load(open(sched)).get("skip_dates", []) if os.path.exists(sched) else []
+        except Exception as e:
+            skip = []; log("schedule.json unreadable: %s" % e)
+        if today in skip:
+            log("regular slot skipped today (schedule.json skip_dates)"); return
     nxt = next_post(conf, posted)
     if not nxt:
         log("queue empty; nothing posted"); return
