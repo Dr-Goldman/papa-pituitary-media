@@ -12,6 +12,12 @@ no GitHub push access: slides are already public on raw.githubusercontent.com.
   python3 papa_scheduler.py --dry-run     # show what would post next, check slide URLs
   python3 papa_scheduler.py --now         # post the next one right now (asks first)
 
+Dated extras (e.g. holiday posts): a queue folder whose post.json has
+"post_on": "YYYY-MM-DD" (and optional "time": "HH:MM", default 09:00) is never
+picked by the normal slot. It posts on that date at or after that time, from the
+daily extra job (launchd com.papapituitary.extra, 9:00 and 17:00, runs --extra),
+and doesn't count as the day's slot post. One JPEG = single-image post.
+
 Pause all automatic posting: create ~/papa-pituitary/PAUSE
 Posted history: ~/papa-pituitary/posted.json   Log: scheduler.log
 
@@ -76,6 +82,8 @@ def next_post(conf, posted):
         meta = {}
         if os.path.exists(os.path.join(folder, "post.json")):
             meta = json.load(open(os.path.join(folder, "post.json")))
+        if meta.get("post_on"):
+            continue  # dated extras post only on their date (see dated_post)
         nb = meta.get("not_before")
         if nb and datetime.date.today().isoformat() < nb:
             continue
@@ -117,6 +125,11 @@ def check_account(conf, token):
 def publish(conf, token, urls, caption):
     ig = str(conf["ig_user_id"])
     check_account(conf, token)
+    if len(urls) == 1:  # single-image post (a carousel needs at least 2)
+        c = pp.graph(conf, token, "%s/media" % ig, {"image_url": urls[0], "caption": caption}, method="POST")
+        pp.wait_ready(conf, token, c["id"], "Image")
+        mid = pp.graph(conf, token, "%s/media_publish" % ig, {"creation_id": c["id"]}, method="POST")["id"]
+        return pp.graph(conf, token, mid, {"fields": "permalink"}).get("permalink", "")
     kids = []
     for i, u in enumerate(urls, 1):
         r = pp.graph(conf, token, "%s/media" % ig, {"image_url": u, "is_carousel_item": "true"}, method="POST")
@@ -161,6 +174,90 @@ def x_dry_run(conf, name):
         log("X dry run problem: %s" % e)
 
 
+def read_folder(conf, name):
+    folder = os.path.join(pp.CLONE_PATH, "queue", name)
+    slides = sorted(f for f in os.listdir(folder) if re.match(r"^\d+[-_].*\.jpe?g$", f, re.I))
+    cap = open(os.path.join(folder, "caption.txt")).read()
+    cap = re.split(r"\n-+\s*X\s*/\s*Twitter\s*-+\n", cap)[0].strip()
+    base = "https://raw.githubusercontent.com/%s/%s/queue/%s" % (
+        conf["media_repo"], conf["media_branch"], urllib.parse.quote(name))
+    return slides, cap, [base + "/" + urllib.parse.quote(x) for x in slides[:10]]
+
+
+def dated_post(conf, posted):
+    """The next dated extra due now (post_on == today and time reached), or None."""
+    qdir = os.path.join(pp.CLONE_PATH, "queue")
+    if not os.path.isdir(qdir):
+        return None
+    today, now = datetime.date.today().isoformat(), datetime.datetime.now().strftime("%H:%M")
+    for name in sorted(os.listdir(qdir)):
+        pj = os.path.join(qdir, name, "post.json")
+        if name in posted or not os.path.exists(pj):
+            continue
+        meta = json.load(open(pj))
+        if meta.get("post_on") != today or now < meta.get("time", "09:00"):
+            continue
+        slides, cap, urls = read_folder(conf, name)
+        if not slides or not cap or len(cap) > 2200:
+            log("skip dated %s: missing slides/caption or caption over 2200" % name)
+            continue
+        return name, urls, cap
+    return None
+
+
+EXTRA_PLIST = os.path.expanduser("~/Library/LaunchAgents/com.papapituitary.extra.plist")
+
+
+def ensure_extra_agent():
+    """Install the daily 9:00 / 17:00 job that posts dated extras. Never raises."""
+    try:
+        if os.path.exists(EXTRA_PLIST):
+            return
+        out = os.path.join(pp.CONF_DIR, "extra.out")
+        with open(EXTRA_PLIST, "w") as f:
+            f.write('''<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+  <key>Label</key><string>com.papapituitary.extra</string>
+  <key>ProgramArguments</key><array><string>%s</string><string>%s</string><string>--extra</string></array>
+  <key>StartCalendarInterval</key><array>
+    <dict><key>Hour</key><integer>9</integer><key>Minute</key><integer>0</integer></dict>
+    <dict><key>Hour</key><integer>17</integer><key>Minute</key><integer>0</integer></dict>
+  </array>
+  <key>StandardOutPath</key><string>%s</string>
+  <key>StandardErrorPath</key><string>%s</string>
+</dict></plist>
+''' % (sys.executable, os.path.abspath(__file__), out, out))
+        r = subprocess.run(["launchctl", "bootstrap", "gui/%d" % os.getuid(), EXTRA_PLIST],
+                           capture_output=True, text=True, timeout=30)
+        log("extra: installed daily dated-post job (launchctl exit %d)" % r.returncode)
+    except Exception as e:
+        log("extra: install problem %s" % e)
+
+
+def extra():
+    """Post a dated extra if one is due. Doesn't touch the normal slot."""
+    if os.path.exists(PAUSE):
+        log("paused (PAUSE file present); no dated post"); return
+    token, conf = pp.load_config()
+    posted = load_posted()
+    pull(conf)
+    nxt = dated_post(conf, posted)
+    if not nxt:
+        return
+    name, urls, caption = nxt
+    check_urls(urls)
+    try:
+        link = publish(conf, token, urls, caption)
+    except (SystemExit, RuntimeError) as e:
+        if isinstance(e, RuntimeError): log(str(e))
+        log("FAILED dated post %s" % name); notify("Posting failed: %s" % name); return
+    posted = load_posted()
+    posted[name] = {"date": time.strftime("%Y-%m-%d %H:%M"), "permalink": link, "kind": "dated"}
+    json.dump(posted, open(POSTED, "w"), indent=2)
+    log("posted dated %s %s" % (name, link)); notify("Posted: %s" % name)
+
+
 def main():
     mode = "--scheduled" if "--scheduled" in sys.argv else "--dry-run" if "--dry-run" in sys.argv else "--now"
     if mode == "--scheduled":
@@ -172,7 +269,7 @@ def main():
     token, conf = pp.load_config()
     posted = load_posted()
     today = datetime.date.today().isoformat()
-    if mode == "--scheduled" and any(v.get("date", "").startswith(today) for v in posted.values()):
+    if mode == "--scheduled" and any(v.get("date", "").startswith(today) and v.get("kind") != "dated" for v in posted.values()):
         log("already posted today; nothing posted"); return
     pull(conf)
     nxt = next_post(conf, posted)
@@ -248,7 +345,7 @@ def stories():
     try:
         posted = load_posted()
         done = json.load(open(STORIES_POSTED)) if os.path.exists(STORIES_POSTED) else {}
-        todo = [n for n in sorted(posted) if n not in done][:STORIES_PER_RUN]
+        todo = [n for n in sorted(posted) if n not in done and posted[n].get("kind") != "dated"][:STORIES_PER_RUN]
         if not todo:
             return
         token, conf = pp.load_config()
@@ -279,9 +376,15 @@ def stories():
 
 
 if __name__ == "__main__":
+    if "--ensure-agents" in sys.argv:
+        ensure_extra_agent(); sys.exit(0)
+    if "--extra" in sys.argv:
+        extra(); sys.exit(0)
     try:
         main()
     finally:
+        if "--scheduled" in sys.argv:
+            ensure_extra_agent()
         if "--scheduled" in sys.argv or "--stories" in sys.argv:
             stories()
         if "--scheduled" in sys.argv or "--insights" in sys.argv:

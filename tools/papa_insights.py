@@ -244,4 +244,10 @@ def main():
 
 
 if __name__ == "__main__":
+    try:  # make sure the daily dated-post job exists (installed once, never blocks insights)
+        import subprocess
+        subprocess.run([sys.executable, os.path.join(HERE, "papa_scheduler.py"), "--ensure-agents"],
+                       capture_output=True, timeout=60)
+    except Exception:
+        pass
     main()
