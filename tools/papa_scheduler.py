@@ -211,6 +211,20 @@ def read_folder(conf, name):
     return slides, cap, [base + "/" + urllib.parse.quote(x) for x in slides[:10]]
 
 
+def pick_video_url(cands, size):
+    """First URL that answers 200 with a video/* type and the right length (Meta wants a real video type)."""
+    for u in cands:
+        try:
+            with urllib.request.urlopen(urllib.request.Request(u, method="HEAD"), timeout=30) as r:
+                ct, ln = r.headers.get("Content-Type", ""), r.headers.get("Content-Length")
+                if r.status == 200 and ct.startswith("video/") and (ln is None or int(ln) == size):
+                    return u
+                log("reel url not usable (%s, %s, %s): %s" % (r.status, ct, ln, u))
+        except Exception as e:
+            log("reel url not reachable (%s): %s" % (e, u))
+    return None
+
+
 def dated_post(conf, posted):
     """The next dated extra due now (post_on == today and time reached), or None."""
     qdir = os.path.join(pp.CLONE_PATH, "queue")
@@ -231,10 +245,13 @@ def dated_post(conf, posted):
             if "reel.mp4" not in files or not cap or len(cap) > 2200:
                 log("skip dated reel %s: missing reel.mp4/caption or caption over 2200" % name)
                 continue
-            # jsDelivr serves .mp4 as video/mp4 (raw.githubusercontent.com sends octet-stream)
-            base = "https://cdn.jsdelivr.net/gh/%s@%s/queue/%s/" % (
-                conf["media_repo"], conf["media_branch"], urllib.parse.quote(name))
-            return name, [base + f for f in files], cap
+            q = urllib.parse.quote(name)
+            raw = "https://raw.githubusercontent.com/%s/%s/queue/%s/" % (conf["media_repo"], conf["media_branch"], q)
+            cands = ([meta["video_url"]] if meta.get("video_url") else []) + [
+                "https://cdn.jsdelivr.net/gh/%s@%s/queue/%s/reel.mp4" % (conf["media_repo"], conf["media_branch"], q)]
+            video = pick_video_url(cands, os.path.getsize(os.path.join(folder, "reel.mp4"))) or raw + "reel.mp4"
+            log("reel %s: video from %s" % (name, video))
+            return name, [video] + ([raw + "cover.jpg"] if "cover.jpg" in files else []), cap
         if not slides or not cap or len(cap) > 2200:
             log("skip dated %s: missing slides/caption or caption over 2200" % name)
             continue
@@ -286,7 +303,7 @@ def extra():
     name, urls, caption = nxt
     check_urls(urls)
     try:
-        if urls[0].endswith("/reel.mp4"):
+        if urls[0].split("?")[0].endswith(".mp4"):
             link = publish_reel(conf, token, urls[0], urls[1] if len(urls) > 1 else None, caption)
         else:
             link = publish(conf, token, urls, caption)
