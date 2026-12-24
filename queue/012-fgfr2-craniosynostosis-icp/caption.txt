@@ -1,4 +1,5 @@
 Cover art: "The golden ring"
+Anatomy art: @petermlawrence. See more on his page.
 The posterior fossa in cross-section, closing to a tight golden ring: the ring is foramen magnum stenosis, the factor most strongly associated with raised intracranial pressure, and the cerebellar tonsil pressed into it is tonsillar herniation.
 
 Origins of Raised Intracranial Pressure in FGFR2-Related Craniosynostoses. New in Neurosurgery.
@@ -20,7 +21,7 @@ The authors conclude that foramen magnum stenosis is strongly associated with ra
 
 Lif H, Benichi S, Levy R, et al. Neurosurgery. Published online December 17, 2026.
 DOI: https://doi.org/10.1227/neu.0000000000004312
-Explainer sources on the slides. Anatomy: Gray (1918).
+Explainer sources on the slides.
 
 #Neurosurgery #Craniosynostosis #PediatricNeurosurgery #AiArt
 
