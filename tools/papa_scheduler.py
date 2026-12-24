@@ -242,14 +242,17 @@ def dated_post(conf, posted):
         if meta.get("type") == "reel":
             folder = os.path.join(qdir, name)
             files = [f for f in ("reel.mp4", "cover.jpg") if os.path.exists(os.path.join(folder, f))]
-            if "reel.mp4" not in files or not cap or len(cap) > 2200:
-                log("skip dated reel %s: missing reel.mp4/caption or caption over 2200" % name)
+            local = "reel.mp4" in files
+            remote = bool(meta.get("video_url") and meta.get("video_bytes"))
+            if not (local or remote) or not cap or len(cap) > 2200:
+                log("skip dated reel %s: no reel.mp4 or video_url+video_bytes, or caption missing/over 2200" % name)
                 continue
             q = urllib.parse.quote(name)
             raw = "https://raw.githubusercontent.com/%s/%s/queue/%s/" % (conf["media_repo"], conf["media_branch"], q)
-            cands = ([meta["video_url"]] if meta.get("video_url") else []) + [
-                "https://cdn.jsdelivr.net/gh/%s@%s/queue/%s/reel.mp4" % (conf["media_repo"], conf["media_branch"], q)]
-            video = pick_video_url(cands, os.path.getsize(os.path.join(folder, "reel.mp4"))) or raw + "reel.mp4"
+            size = int(meta["video_bytes"]) if meta.get("video_bytes") else os.path.getsize(os.path.join(folder, "reel.mp4"))
+            cands = ([meta["video_url"]] if meta.get("video_url") else []) + ([
+                "https://cdn.jsdelivr.net/gh/%s@%s/queue/%s/reel.mp4" % (conf["media_repo"], conf["media_branch"], q)] if local else [])
+            video = pick_video_url(cands, size) or (raw + "reel.mp4" if local else meta["video_url"])
             log("reel %s: video from %s" % (name, video))
             return name, [video] + ([raw + "cover.jpg"] if "cover.jpg" in files else []), cap
         if not slides or not cap or len(cap) > 2200:
