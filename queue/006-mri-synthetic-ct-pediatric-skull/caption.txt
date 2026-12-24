@@ -1,0 +1,32 @@
+Cover art: "Built Slice by Slice"
+Inside the glow of an MRI scanner, stacked MRI slices turn into the bone of an infant skull, sutures showing. It stands for synthetic CT: bone imaging made from MRI without radiation, tested here for suture closure and fracture detection.
+
+Robust MRI-Based High-Resolution Synthetic CT Across Ages and Field Strengths Using Coordinate Convolution and Out-of-Distribution-Aware Transfer Learning. New in Magnetic Resonance in Medicine.
+
+MR-to-CT synthesis for pediatric cranial imaging is limited by the lack of global spatial context in patch-based methods and reduced generalizability across ages and field strengths. Aim: to develop a high-resolution (0.4 mm isotropic) synthetic CT (sCT) approach for patients with craniosynostosis or head trauma.
+
+Methods:
+- Prospective study of 101 pediatric patients (72 children aged 1-18 y; 29 infants < 1 y) who underwent CT and MRI at 3 or 1.5 T
+- Coordinate Convolution (CoordConv) added global spatial context to a patch-based ResUNet
+- Age- and field-strength-related domain shifts were quantified and mitigated with transfer learning
+
+Results:
+- CoordConv was significantly better than the diffusion model and 3D-Pix2Pix on DSC, HD95, SSIM and PSNR (all p < 0.01)
+- Vs ResUNet: significantly better SSIM (p < 0.01), PSNR (p < 0.05) and HD95 (p < 0.001); DSC not significantly different (median 0.94 vs 0.94); better in three radiological reviews (p < 0.01)
+- Strong age-related domain shift; transfer learning significantly improved infant sCT across quantitative metrics and two clinical categories (p < 0.05)
+- Field-strength-related domain shift was modest
+- 92.1% of sCT were clinically acceptable
+- Acceptable sCT achieved 100% sensitivity and 100% specificity for suture closure, and 100% sensitivity and 88% specificity for fracture detection
+
+The authors conclude they developed a high-resolution sCT approach across ages and field strengths, enabling radiation-free pediatric cranial imaging.
+
+Wang T, et al. Magnetic Resonance in Medicine (2026).
+Figures 2-3: CC BY 4.0.
+DOI: https://doi.org/10.1002/mrm.70701
+Explainers: MedlinePlus; NCI; Liu et al. 2018.
+
+#Neurosurgery #Craniosynostosis #AiArt
+
+---- X / Twitter ----
+
+New in Magnetic Resonance in Medicine: MRI-based high-resolution synthetic CT in 101 pediatric patients with craniosynostosis or head trauma. 92.1% of sCT were clinically acceptable, with 100% sensitivity and 100% specificity for suture closure. https://doi.org/10.1002/mrm.70701

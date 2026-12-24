@@ -1,0 +1,33 @@
+Cover art: "On and Off"
+One slice of brain, two states: each participant was tested both ways. Above the water the electrode tips glow in the GPi (on-stimulation) with few sparks, the tics. In the reflection they are dark (off-stimulation) and the sparks are more.
+
+Safety and efficacy of optimised, anteromedial pallidal deep brain stimulation for severe Tourette’s syndrome in the UK (Op-TICS)
+New in The Lancet Neurology
+
+Tourette’s syndrome is characterised by chronic motor and vocal tics that can be refractory to available treatments. Trials of deep brain stimulation (DBS) have had inconsistent results.
+
+🧠 The trial: 20 adults with severe tics had DBS of the anteromedial globus pallidus internus (GPi). After about 5.5 months of optimisation, 18 completed a randomised, double-blind crossover: 2 weeks on, 2 weeks off.
+
+📊 Mean YGTSS total tic score
+• On-stimulation: 29.2 (SD 12.0)
+• Off-stimulation: 34.9 (SD 10.4)
+• Mean reduction 5.7 points (95% CI −10.8 to −0.7; p=0.027), below the 10-point threshold for a clinically important difference
+• Video tic ratings: no difference, on vs off
+• Open-label phase: mean improvement of 15.3 points from before surgery (post-hoc)
+
+⚠️ Safety: three participants (15%) had a serious adverse event, none related to surgery, stimulation, or device.
+
+The authors conclude that the findings support a role for anteromedial GPi DBS in selected individuals with severe, treatment-refractory Tourette’s, and that its longer-term benefit might not be fully captured by short-term, masked assessment.
+
+📄 Limousin P, et al. Lancet Neurol 2027;26:50–59
+doi.org/10.1016/S1474-4422(26)00391-1
+Funding: UK NIHR and Boston Scientific
+Fig. 2: CC BY 4.0
+Anatomy: Sobotta 1909, Fig. 645 (public domain)
+
+#AiArt #TouretteSyndrome #DeepBrainStimulation #Neurosurgery #Neurology
+---- X / Twitter ----
+
+Randomised, double-blind crossover trial of GPi DBS for severe Tourette’s (n=18): tic score 29.2 on vs 34.9 off stimulation; mean reduction 5.7 points (95% CI −10.8 to −0.7; p=0.027).
+
+doi.org/10.1016/S1474-4422(26)00391-1 #AiArt

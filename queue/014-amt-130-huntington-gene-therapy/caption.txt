@@ -1,0 +1,32 @@
+Cover art: "The Golden Code"
+Two golden strands of DNA enter a slice of brain, one on each side: a gene therapy built on engineered DNA and given by bilateral infusions. The gold filling the caudate and putamen marks where it was delivered, the striatum.
+
+Safety and efficacy of ifezuntirgene inilparvovec for Huntington’s disease: a 3-year pooled analysis
+New in The Lancet Neurology
+
+Huntington’s disease is a progressive neurodegenerative disorder with no approved disease-modifying therapies. AMT-130 is a potential huntingtin-lowering gene therapy.
+
+🧬 The trials: two phase 1/2 trials, pooled. Participants aged 25–65 with early symptomatic disease had bilateral, MRI-guided infusions into the striatum. 29 were treated (17 high dose, 12 low dose).
+
+📊 3-year change, high dose vs matched external controls (n=940):
+• cUHDRS (primary): −0.38 vs −1.52; difference 1.14 (95% CI 0.38 to 1.90; p=0.0033)
+• Total functional capacity: −0.36 vs −0.88; difference 0.53 (0.04 to 1.01; p=0.033)
+• Symbol digit modalities test: not significant (p=0.057)
+• Low dose: cUHDRS change was similar to its matched controls
+
+⚠️ Safety: generally well tolerated. Serious adverse events attributed to CNS inflammation occurred in four high-dose participants; all resolved without sequelae.
+
+The authors conclude that high dose was associated with less deterioration in cUHDRS and TFC. Potential confounding precludes causal inference regarding treatment effects. A phase 3 randomised controlled study is planned.
+
+📄 Reilmann R, et al. Lancet Neurol 2026
+doi.org/10.1016/S1474-4422(26)00427-8
+Funding: uniQure biopharma BV
+Fig. 2: CC BY 4.0
+Anatomy: Sobotta 1909, Fig. 645 (public domain)
+
+#AiArt #HuntingtonsDisease #GeneTherapy #Neurosurgery #Neurology
+---- X / Twitter ----
+
+3-year data: high-dose AMT-130 gene therapy for Huntington’s was associated with less cUHDRS deterioration vs matched external controls (−0.38 vs −1.52; p=0.0033). Confounding precludes causal inference.
+
+doi.org/10.1016/S1474-4422(26)00427-8 #AiArt

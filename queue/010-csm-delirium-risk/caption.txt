@@ -1,0 +1,29 @@
+Cover art: "Cervical Lighthouse"
+A lighthouse built from a cervical spine shines into a brain-shaped storm at sea. The spine is surgery for cervical spondylotic myelopathy, the storm is postoperative delirium (POD), and the beam is the preoperative risk stratification the authors developed.
+
+Preoperative Risk Stratification for Postoperative Delirium After Cervical Spine Surgery in Patients With Cervical Spondylotic Myelopathy: Multicenter Real-World Study. New in JMIR Medical Informatics.
+
+The authors aimed to identify routinely available preoperative factors associated with POD and to develop and externally validate a preoperative risk stratification approach for patients with cervical spondylotic myelopathy (CSM).
+
+Methods:
+- 789 surgically treated patients with CSM from 3 clinical centers: a retrospective cohort of 640 (training n=479, internal test n=161) and a prospective external cohort of 149
+- LASSO regression to identify the most informative factors
+
+Results:
+- POD occurred in 22.3% (107/479) of the training cohort, 22.4% (36/161) of the internal test cohort and 24.8% (37/149) of the external validation cohort
+- Eleven preoperative factors were retained (listed on slide 6)
+- The final stacking-based approach achieved an AUC of 0.835 (95% CI 0.760-0.902) in the internal test cohort and 0.821 (95% CI 0.738-0.892) in the external validation cohort
+- At the prespecified threshold of 0.158, sensitivity and specificity were 77.8% and 63.2% (internal test) and 83.8% and 67% (external validation)
+- Age and monocyte count contributed most strongly to individual risk estimates
+
+The authors conclude that preoperative POD risk in patients with CSM can be stratified using a small set of routinely available clinical and laboratory factors, with consistent performance in independent internal and prospective external cohorts. Further validation in larger and geographically diverse populations is required before routine clinical use.
+
+Feng S, et al. JMIR Med Inform 2026;14:e93147. Open access (CC BY 4.0).
+DOI: https://doi.org/10.2196/93147
+Figures 1 and 6 unmodified. Explainer sources cited on slide 5.
+
+#Neurosurgery #SpineSurgery #Delirium #AiArt
+
+---- X / Twitter ----
+
+JMIR Medical Informatics: in 789 patients with cervical spondylotic myelopathy, a stacking model using 11 routine preoperative factors reached AUC 0.835 (internal test) and 0.821 (prospective external validation) for postoperative delirium. https://doi.org/10.2196/93147
