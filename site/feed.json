@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-23",
+ "updatedAt": "2026-12-24T19:42:08Z",
  "instagram": "https://www.instagram.com/matthew__goldman_md/",
  "pieces": [
   {
@@ -15,7 +15,7 @@
     "title": "On and Off",
     "represents": "One slice of brain, two states: each participant was tested both ways. Above the water the electrode tips glow in the GPi (on-stimulation) with few sparks, the tics. In the reflection they are dark (off-stimulation) and the sparks are more.",
     "alt": "AI-generated oil-style image of a coronal slice of the brain above a moonlit lake, with two electrodes whose tips glow deep inside it; in the reflection the tips are dark and the brain is covered in orange sparks.",
-    "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@be880881d70ea956f34687153e7c350c52624016/queue/015-op-tics-dbs-tourette/01-art.jpg",
+    "image": "https://dr-goldman.github.io/gallery/015-op-tics-dbs-tourette/01-art.jpg?v=aee459c206b4",
     "width": 1080,
     "height": 1350,
     "credit": "AI-generated art"
@@ -32,7 +32,7 @@
    "summary": "Tourette’s syndrome is characterised by chronic motor and vocal tics that can be refractory to available treatments. Trials of deep brain stimulation (DBS) have had inconsistent results.\n\n🧠 The trial: 20 adults with severe tics had DBS of the anteromedial globus pallidus internus (GPi). After about 5.5 months of optimisation, 18 completed a randomised, double-blind crossover: 2 weeks on, 2 weeks off.\n\n📊 Mean YGTSS total tic score\n• On-stimulation: 29.2 (SD 12.0)\n• Off-stimulation: 34.9 (SD 10.4)\n• Mean reduction 5.7 points (95% CI −10.8 to −0.7; p=0.027), below the 10-point threshold for a clinically important difference\n• Video tic ratings: no difference, on vs off\n• Open-label phase: mean improvement of 15.3 points from before surgery (post-hoc)\n\n⚠️ Safety: three participants (15%) had a serious adverse event, none related to surgery, stimulation, or device.\n\nThe authors conclude that the findings support a role for anteromedial GPi DBS in selected individuals with severe, treatment-refractory Tourette’s, and that its longer-term benefit might not be fully captured by short-term, masked assessment.",
    "slides": [
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@be880881d70ea956f34687153e7c350c52624016/queue/015-op-tics-dbs-tourette/02-title.jpg",
+     "image": "https://dr-goldman.github.io/gallery/015-op-tics-dbs-tourette/02-title.jpg?v=a7478ac87572",
      "kind": "title-page",
      "alt": "Title page of the paper in The Lancet Neurology.",
      "credit": "Limousin P, et al. The Lancet Neurology 26:50-59 (2027)",
@@ -41,7 +41,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@be880881d70ea956f34687153e7c350c52624016/queue/015-op-tics-dbs-tourette/03-background.jpg",
+     "image": "https://dr-goldman.github.io/gallery/015-op-tics-dbs-tourette/03-background.jpg?v=71661a3c3777",
      "kind": "infographic",
      "alt": "Background: deep brain stimulation has been explored in small, randomised controlled trials targeting the thalamus or the globus pallidus internus (GPi), with inconsistent results. The aim: to evaluate the safety and efficacy of optimised DBS of the anteromedial GPi in individuals with severe Tourette's syndrome.",
      "credit": "Summary slide, sources cited on the slide",
@@ -50,7 +50,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@be880881d70ea956f34687153e7c350c52624016/queue/015-op-tics-dbs-tourette/04-anatomy-gpi.jpg",
+     "image": "https://dr-goldman.github.io/gallery/015-op-tics-dbs-tourette/04-anatomy-gpi.jpg?v=cbdc4d7b8544",
      "kind": "explainer",
      "alt": "Anatomy drawing of a coronal section of the brain, with the globus pallidus tinted blue. The target: the anteromedial GPi.",
      "credit": "Sobotta J. Atlas and Text-Book of Human Anatomy (1909), Fig. 645. Blue tint added.",
@@ -59,7 +59,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@be880881d70ea956f34687153e7c350c52624016/queue/015-op-tics-dbs-tourette/05-explainer-terms.jpg",
+     "image": "https://dr-goldman.github.io/gallery/015-op-tics-dbs-tourette/05-explainer-terms.jpg?v=d6904ab9fcf5",
      "kind": "explainer",
      "alt": "Three terms to know: deep brain stimulation (DBS), Yale Global Tic Severity Scale (YGTSS) and crossover design. Sources cited on the slide.",
      "credit": "Summary slide, sources cited on the slide",
@@ -68,7 +68,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@be880881d70ea956f34687153e7c350c52624016/queue/015-op-tics-dbs-tourette/06-methods.jpg",
+     "image": "https://dr-goldman.github.io/gallery/015-op-tics-dbs-tourette/06-methods.jpg?v=d7563eede153",
      "kind": "infographic",
      "alt": "Methods: 20 underwent DBS implantation, 19 completed the optimisation phase and 18 completed the blinded phase, with 2 weeks on-stimulation and 2 weeks off-stimulation in random order.",
      "credit": "Summary slide, sources cited on the slide",
@@ -77,7 +77,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@be880881d70ea956f34687153e7c350c52624016/queue/015-op-tics-dbs-tourette/07-key-finding.jpg",
+     "image": "https://dr-goldman.github.io/gallery/015-op-tics-dbs-tourette/07-key-finding.jpg?v=b64bf7b7b5c3",
      "kind": "infographic",
      "alt": "Key finding: mean YGTSS total tic score was 29.2 (SD 12.0) on-stimulation vs 34.9 (SD 10.4) off-stimulation. Mean reduction 5.7 points (95% CI −10.8 to −0.7; p=0.027), which did not reach the 10-point threshold for a clinically important difference.",
      "credit": "Summary slide, sources cited on the slide",
@@ -86,7 +86,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@be880881d70ea956f34687153e7c350c52624016/queue/015-op-tics-dbs-tourette/08-results-safety.jpg",
+     "image": "https://dr-goldman.github.io/gallery/015-op-tics-dbs-tourette/08-results-safety.jpg?v=107b64d3448e",
      "kind": "infographic",
      "alt": "Results: in the open-label phase, total tic score improved by a mean of 15.3 points (post-hoc analysis). Blinded video ratings of tics: no difference between on and off stimulation (−0.06, 95% CI −1.7 to 1.6). Three participants (15%) had a serious adverse event; none were related to surgery, stimulation, or device.",
      "credit": "Summary slide, sources cited on the slide",
@@ -95,7 +95,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@be880881d70ea956f34687153e7c350c52624016/queue/015-op-tics-dbs-tourette/09-fig2.jpg",
+     "image": "https://dr-goldman.github.io/gallery/015-op-tics-dbs-tourette/09-fig2.jpg?v=72a49793ab16",
      "kind": "figure",
      "alt": "Figure 2 from the paper: mean YGTSS total tic score over time.",
      "credit": "Figure 2, Limousin P, et al. The Lancet Neurology (2027)",
@@ -105,7 +105,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@be880881d70ea956f34687153e7c350c52624016/queue/015-op-tics-dbs-tourette/10-conclusion.jpg",
+     "image": "https://dr-goldman.github.io/gallery/015-op-tics-dbs-tourette/10-conclusion.jpg?v=3fa0a4ed2ae9",
      "kind": "infographic",
      "alt": "The authors' conclusion and full citation.",
      "credit": "Summary slide, sources cited on the slide",
@@ -127,7 +127,7 @@
     "title": "The Golden Code",
     "represents": "Two golden strands of DNA enter a slice of brain, one on each side: a gene therapy built on engineered DNA and given by bilateral infusions. The gold filling the caudate and putamen marks where it was delivered, the striatum.",
     "alt": "AI-generated oil-style image of a coronal slice of the brain in blue and violet, with two golden DNA strands entering from above, one on each side, and the caudate and putamen filled with gold.",
-    "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@be880881d70ea956f34687153e7c350c52624016/queue/014-amt-130-huntington-gene-therapy/01-art.jpg",
+    "image": "https://dr-goldman.github.io/gallery/014-amt-130-huntington-gene-therapy/01-art.jpg?v=3f1c55f10540",
     "width": 1080,
     "height": 1350,
     "credit": "AI-generated art"
@@ -144,7 +144,7 @@
    "summary": "Huntington’s disease is a progressive neurodegenerative disorder with no approved disease-modifying therapies. AMT-130 is a potential huntingtin-lowering gene therapy.\n\n🧬 The trials: two phase 1/2 trials, pooled. Participants aged 25–65 with early symptomatic disease had bilateral, MRI-guided infusions into the striatum. 29 were treated (17 high dose, 12 low dose).\n\n📊 3-year change, high dose vs matched external controls (n=940):\n• cUHDRS (primary): −0.38 vs −1.52; difference 1.14 (95% CI 0.38 to 1.90; p=0.0033)\n• Total functional capacity: −0.36 vs −0.88; difference 0.53 (0.04 to 1.01; p=0.033)\n• Symbol digit modalities test: not significant (p=0.057)\n• Low dose: cUHDRS change was similar to its matched controls\n\n⚠️ Safety: generally well tolerated. Serious adverse events attributed to CNS inflammation occurred in four high-dose participants; all resolved without sequelae.\n\nThe authors conclude that high dose was associated with less deterioration in cUHDRS and TFC. Potential confounding precludes causal inference regarding treatment effects. A phase 3 randomised controlled study is planned.",
    "slides": [
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@be880881d70ea956f34687153e7c350c52624016/queue/014-amt-130-huntington-gene-therapy/02-title.jpg",
+     "image": "https://dr-goldman.github.io/gallery/014-amt-130-huntington-gene-therapy/02-title.jpg?v=22ac6fbe4621",
      "kind": "title-page",
      "alt": "Title page of the paper in The Lancet Neurology.",
      "credit": "Reilmann R, et al. The Lancet Neurology (2026)",
@@ -153,7 +153,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@be880881d70ea956f34687153e7c350c52624016/queue/014-amt-130-huntington-gene-therapy/03-background.jpg",
+     "image": "https://dr-goldman.github.io/gallery/014-amt-130-huntington-gene-therapy/03-background.jpg?v=0a9f1f7ca71c",
      "kind": "infographic",
      "alt": "Background: Huntington's disease is a progressive neurodegenerative disorder with no approved disease-modifying therapies. Ifezuntirgene inilparvovec (AMT-130) is an AAV5-based gene therapy carrying a microRNA that targets HTT.",
      "credit": "Summary slide, sources cited on the slide",
@@ -162,7 +162,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@be880881d70ea956f34687153e7c350c52624016/queue/014-amt-130-huntington-gene-therapy/04-anatomy-striatum.jpg",
+     "image": "https://dr-goldman.github.io/gallery/014-amt-130-huntington-gene-therapy/04-anatomy-striatum.jpg?v=68ce0823df23",
      "kind": "explainer",
      "alt": "Anatomy drawing of a coronal section of the brain, with the caudate nucleus and putamen tinted blue: the target, the striatum.",
      "credit": "Sobotta J. Atlas and Text-Book of Human Anatomy (1909), Fig. 645. Blue tint added.",
@@ -171,7 +171,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@be880881d70ea956f34687153e7c350c52624016/queue/014-amt-130-huntington-gene-therapy/05-explainer-terms.jpg",
+     "image": "https://dr-goldman.github.io/gallery/014-amt-130-huntington-gene-therapy/05-explainer-terms.jpg?v=07e68357809c",
      "kind": "explainer",
      "alt": "How the outcome was measured: cUHDRS, total functional capacity (TFC) and propensity score. Sources cited on the slide.",
      "credit": "Summary slide, sources cited on the slide",
@@ -180,7 +180,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@be880881d70ea956f34687153e7c350c52624016/queue/014-amt-130-huntington-gene-therapy/06-methods.jpg",
+     "image": "https://dr-goldman.github.io/gallery/014-amt-130-huntington-gene-therapy/06-methods.jpg?v=36a8ce70f21b",
      "kind": "infographic",
      "alt": "Methods: two phase 1/2 trials, pooled. 17 treated with high dose, 12 treated with low dose, and 940 external controls matched to high dose.",
      "credit": "Summary slide, sources cited on the slide",
@@ -189,7 +189,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@be880881d70ea956f34687153e7c350c52624016/queue/014-amt-130-huntington-gene-therapy/07-key-finding.jpg",
+     "image": "https://dr-goldman.github.io/gallery/014-amt-130-huntington-gene-therapy/07-key-finding.jpg?v=e0c6963db4d6",
      "kind": "infographic",
      "alt": "Key finding: change in cUHDRS score from baseline to 3 years was −0.38 with high-dose gene therapy (n=17) vs −1.52 in matched external controls (n=940). Difference 1.14 (95% CI 0.38 to 1.90; p=0.0033). Potential confounding precludes causal inference regarding treatment effects.",
      "credit": "Summary slide, sources cited on the slide",
@@ -198,7 +198,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@be880881d70ea956f34687153e7c350c52624016/queue/014-amt-130-huntington-gene-therapy/08-results-safety.jpg",
+     "image": "https://dr-goldman.github.io/gallery/014-amt-130-huntington-gene-therapy/08-results-safety.jpg?v=d827df95634a",
      "kind": "infographic",
      "alt": "Results, high dose vs matched controls: total functional capacity −0.36 vs −0.88 (p=0.033); symbol digit modalities test −0.44 vs −3.73 (p=0.057), not significant. Low dose cUHDRS change was similar to matched controls. Serious adverse events attributed to CNS inflammation occurred in four high-dose participants; all resolved without sequelae.",
      "credit": "Summary slide, sources cited on the slide",
@@ -207,7 +207,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@be880881d70ea956f34687153e7c350c52624016/queue/014-amt-130-huntington-gene-therapy/09-fig2.jpg",
+     "image": "https://dr-goldman.github.io/gallery/014-amt-130-huntington-gene-therapy/09-fig2.jpg?v=5df008d07ad8",
      "kind": "figure",
      "alt": "Figure 2 from the paper: change from baseline to 3 years in cUHDRS, TFC and SDMT scores.",
      "credit": "Figure 2, Reilmann R, et al. The Lancet Neurology (2026)",
@@ -217,7 +217,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@be880881d70ea956f34687153e7c350c52624016/queue/014-amt-130-huntington-gene-therapy/10-conclusion.jpg",
+     "image": "https://dr-goldman.github.io/gallery/014-amt-130-huntington-gene-therapy/10-conclusion.jpg?v=5fdd53430bca",
      "kind": "infographic",
      "alt": "The authors' conclusion and full citation.",
      "credit": "Summary slide, sources cited on the slide",
@@ -239,7 +239,7 @@
     "title": "The Loom",
     "represents": "Three spools feed one tapestry of the brain: the red, blue and violet threads are the lesion, DBS and TMS datasets, and the gold weave they form is the convergent memory network.",
     "alt": "AI-generated oil-style image of a wooden loom with red, blue and violet spools of thread that turn to gold and weave a glowing network across a side-view cross-section of the brain on a dark blue tapestry.",
-    "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@be880881d70ea956f34687153e7c350c52624016/queue/013-verbal-memory-network-target/01-art.jpg",
+    "image": "https://dr-goldman.github.io/gallery/013-verbal-memory-network-target/01-art.jpg?v=77054264411d",
     "width": 1080,
     "height": 1350,
     "credit": "AI-generated art"
@@ -256,7 +256,7 @@
    "summary": "The authors note that therapeutic brain stimulation holds promise in treating episodic memory dysfunction, but recent trials have produced heterogenous results, and uncertainty in the neuroanatomical target may contribute.\n\nMethods:\n- Verbal episodic memory changes across 1247 patients in 12 independent datasets\n- Focal lesions (n = 985), deep brain stimulation (DBS) sites (n = 180), transcranial magnetic stimulation (TMS) sites (n = 82)\n\nResults:\n- Lesion and stimulation sites causing verbal episodic memory changes converged on a common brain network\n- In 3 held-out datasets, connectivity to this network explained more variance than modality-specific maps or other neuroanatomy previously implicated in memory\n- In a meta-analysis of 21 prior brain stimulation trials for Alzheimer Disease, connectivity to the network correlated with cognitive effect size (r = 0.43, p = 0.041)\n\nThe authors conclude that this network may inform targeting in future neuromodulation trials. They note the study is retrospective and results should be interpreted with caution.",
    "slides": [
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@be880881d70ea956f34687153e7c350c52624016/queue/013-verbal-memory-network-target/02-title.jpg",
+     "image": "https://dr-goldman.github.io/gallery/013-verbal-memory-network-target/02-title.jpg?v=657321e663a7",
      "kind": "title-page",
      "alt": "Title page of the paper in Nature Communications.",
      "credit": "Howard CW, et al. Nature Communications 17:12418 (2026)",
@@ -265,7 +265,7 @@
      "nonCommercial": true
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@be880881d70ea956f34687153e7c350c52624016/queue/013-verbal-memory-network-target/03-background.jpg",
+     "image": "https://dr-goldman.github.io/gallery/013-verbal-memory-network-target/03-background.jpg?v=6eee0e46925f",
      "kind": "infographic",
      "alt": "Background: recent clinical trials of brain stimulation for episodic memory dysfunction have produced heterogenous results. The question: do the effects of lesions, DBS, and TMS upon verbal episodic memory converge on a common neuroanatomical network?",
      "credit": "Summary slide, sources cited on the slide",
@@ -274,7 +274,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@be880881d70ea956f34687153e7c350c52624016/queue/013-verbal-memory-network-target/04-explainer-terms.jpg",
+     "image": "https://dr-goldman.github.io/gallery/013-verbal-memory-network-target/04-explainer-terms.jpg?v=8ba9537851f5",
      "kind": "explainer",
      "alt": "Three terms to know: episodic memory, deep brain stimulation (DBS) and transcranial magnetic stimulation (TMS). Sources cited on the slide.",
      "credit": "Summary slide, sources cited on the slide",
@@ -283,7 +283,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@be880881d70ea956f34687153e7c350c52624016/queue/013-verbal-memory-network-target/05-methods.jpg",
+     "image": "https://dr-goldman.github.io/gallery/013-verbal-memory-network-target/05-methods.jpg?v=a1e65e4ab862",
      "kind": "infographic",
      "alt": "Methods: 1247 patients in 12 independent datasets. Lesions 985, DBS sites 180, TMS sites 82. The TMS sites were parietal stimulation in healthy controls.",
      "credit": "Summary slide, sources cited on the slide",
@@ -292,7 +292,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@be880881d70ea956f34687153e7c350c52624016/queue/013-verbal-memory-network-target/06-anatomy-papez.jpg",
+     "image": "https://dr-goldman.github.io/gallery/013-verbal-memory-network-target/06-anatomy-papez.jpg?v=2b2da752ae1e",
      "kind": "explainer",
      "alt": "Anatomy drawing of the circuit of Papez, a traditional memory circuit, in medial view with labels and numbered Brodmann areas.",
      "credit": "Weininger J, et al. Front Neuroanat 2019;13:14, Fig. 1. Background tint added.",
@@ -302,7 +302,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@be880881d70ea956f34687153e7c350c52624016/queue/013-verbal-memory-network-target/07-key-finding.jpg",
+     "image": "https://dr-goldman.github.io/gallery/013-verbal-memory-network-target/07-key-finding.jpg?v=d182034f5010",
      "kind": "infographic",
      "alt": "Key finding: lesion and stimulation sites causing verbal episodic memory changes converged on a common brain network. More connectivity to the network was associated with worse memory scores for lesions, and improved verbal episodic memory for DBS and TMS sites.",
      "credit": "Summary slide, sources cited on the slide",
@@ -311,7 +311,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@be880881d70ea956f34687153e7c350c52624016/queue/013-verbal-memory-network-target/08-fig3.jpg",
+     "image": "https://dr-goldman.github.io/gallery/013-verbal-memory-network-target/08-fig3.jpg?v=ff80799439ac",
      "kind": "figure",
      "alt": "Figure 3 from the paper: the convergent memory network.",
      "credit": "Figure 3, Howard CW, et al. Nature Communications 17:12418 (2026)",
@@ -321,7 +321,7 @@
      "nonCommercial": true
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@be880881d70ea956f34687153e7c350c52624016/queue/013-verbal-memory-network-target/09-results.jpg",
+     "image": "https://dr-goldman.github.io/gallery/013-verbal-memory-network-target/09-results.jpg?v=cde6a3ff4e6d",
      "kind": "infographic",
      "alt": "Results in 3 held-out datasets: hypometabolism in epilepsy r = −0.50, p = 0.0039; fornix DBS in Alzheimer Disease r = 0.61, p = 0.0158; parietal TMS in age-related memory loss r = 0.58, p = 0.0238. Meta-analysis of 21 prior brain stimulation trials for Alzheimer Disease: r = 0.43, p = 0.041.",
      "credit": "Summary slide, sources cited on the slide",
@@ -330,7 +330,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@be880881d70ea956f34687153e7c350c52624016/queue/013-verbal-memory-network-target/10-conclusion.jpg",
+     "image": "https://dr-goldman.github.io/gallery/013-verbal-memory-network-target/10-conclusion.jpg?v=4e0af6555c24",
      "kind": "infographic",
      "alt": "The authors' conclusion and full citation.",
      "credit": "Summary slide, sources cited on the slide",
@@ -352,7 +352,7 @@
     "title": "The golden ring",
     "represents": "The posterior fossa in cross-section, closing to a tight golden ring: the ring is foramen magnum stenosis, the factor most strongly associated with raised intracranial pressure, and the cerebellar tonsil pressed into it is tonsillar herniation.",
     "alt": "AI-generated oil-style image of a side-view cross-section of the brainstem and cerebellum, with the skull base closing to a tight golden ring around the top of the blue spinal cord and a cerebellar tonsil pressed into the ring.",
-    "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/012-fgfr2-craniosynostosis-icp/01-art.jpg",
+    "image": "https://dr-goldman.github.io/gallery/012-fgfr2-craniosynostosis-icp/01-art.jpg?v=111b31ee865f",
     "width": 1080,
     "height": 1350,
     "credit": "AI-generated art"
@@ -369,7 +369,7 @@
    "summary": "The authors write that raised intracranial pressure (ICP) is a major clinical concern in fibroblast growth factor receptor 2 (FGFR2)-related craniosynostoses, and that it is largely unknown how genetics, posterior fossa volume, foramen magnum stenosis, and jugular foramina stenosis contribute to its occurrence.\n\nMethods:\n- Patients with FGFR2-related craniosynostosis with available digital CT scans and MRI, treated between 2007 and 2019 at Hôpital Necker-Enfants Malades, and age-matched controls\n- 92 included: 48 with Crouzon/Pfeiffer syndrome, 8 with Apert syndrome, and 36 controls\n- Raised ICP defined by considering clinical symptoms, radiological signs, and papilledema\n- Posterior fossa volume, foramen magnum stenosis, and jugular foramina stenosis quantified after segmentation\n\nResults:\n- 77% of the patients had raised ICP, 14% obstructive hydrocephalus, 46% tonsillar herniation, and 7% cloverleaf skull\n- Raised ICP was most strongly associated with foramen magnum stenosis (P = .008)\n- Foramen magnum stenosis, jugular foramina stenosis on the left side, and small posterior fossa volume were associated with raised ICP and cysteine changes (P = .02) or Ala391Glu mutations (P = .017)\n\nThe authors conclude that foramen magnum stenosis is strongly associated with raised ICP when added factors such as venous hypertension due to jugular foramina stenosis or craniocerebellar disproportion are present, and that cysteine changes and Ala391Glu mutations seem to constitute risk factors.",
    "slides": [
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/012-fgfr2-craniosynostosis-icp/02-title.jpg",
+     "image": "https://dr-goldman.github.io/gallery/012-fgfr2-craniosynostosis-icp/02-title.jpg?v=c9a6f1a446a6",
      "kind": "title-page",
      "alt": "Title page of the paper in Neurosurgery.",
      "credit": "© Congress of Neurological Surgeons 2026. All rights reserved.",
@@ -378,7 +378,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/012-fgfr2-craniosynostosis-icp/03-background.jpg",
+     "image": "https://dr-goldman.github.io/gallery/012-fgfr2-craniosynostosis-icp/03-background.jpg?v=315916c0c0ff",
      "kind": "infographic",
      "alt": "Background: it is largely unknown how genetics, posterior fossa volume, foramen magnum stenosis and jugular foramina stenosis contribute to raised intracranial pressure.",
      "credit": "Summary slide, sources cited on the slide",
@@ -387,7 +387,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/012-fgfr2-craniosynostosis-icp/04-explainer-condition.jpg",
+     "image": "https://dr-goldman.github.io/gallery/012-fgfr2-craniosynostosis-icp/04-explainer-condition.jpg?v=b0f1922d8c07",
      "kind": "explainer",
      "alt": "What are craniosynostosis and FGFR2? Definitions quoted, sources cited on the slide.",
      "credit": "Summary slide, sources cited on the slide",
@@ -396,7 +396,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/012-fgfr2-craniosynostosis-icp/05-methods.jpg",
+     "image": "https://dr-goldman.github.io/gallery/012-fgfr2-craniosynostosis-icp/05-methods.jpg?v=acad49724402",
      "kind": "infographic",
      "alt": "Methods: 92 included, 48 with Crouzon/Pfeiffer syndrome, 8 with Apert syndrome and 36 age-matched controls.",
      "credit": "Summary slide, sources cited on the slide",
@@ -405,7 +405,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/012-fgfr2-craniosynostosis-icp/06-explainer-foramina.jpg",
+     "image": "https://dr-goldman.github.io/gallery/012-fgfr2-craniosynostosis-icp/06-explainer-foramina.jpg?v=33044372b254",
      "kind": "explainer",
      "alt": "Two openings in the skull base: the foramen magnum and the jugular foramen. Sources cited on the slide.",
      "credit": "Summary slide, sources cited on the slide",
@@ -414,7 +414,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/012-fgfr2-craniosynostosis-icp/07-anatomy.jpg",
+     "image": "https://dr-goldman.github.io/gallery/012-fgfr2-craniosynostosis-icp/07-anatomy.jpg?v=276caa6246c9",
      "kind": "explainer",
      "alt": "Anatomy drawing of the skull base from above, with the foramen magnum and jugular foramen tinted blue and labeled.",
      "credit": "Gray H. Anatomy of the Human Body, 20th ed. (1918), Fig. 193. Drawing: Henry Vandyke Carter. Cropped; blue tint and labels added.",
@@ -423,7 +423,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/012-fgfr2-craniosynostosis-icp/08-key-finding.jpg",
+     "image": "https://dr-goldman.github.io/gallery/012-fgfr2-craniosynostosis-icp/08-key-finding.jpg?v=79a747d1a1bc",
      "kind": "infographic",
      "alt": "Key finding: raised ICP was most strongly associated with foramen magnum stenosis, P = .008.",
      "credit": "Summary slide, sources cited on the slide",
@@ -432,7 +432,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/012-fgfr2-craniosynostosis-icp/09-results.jpg",
+     "image": "https://dr-goldman.github.io/gallery/012-fgfr2-craniosynostosis-icp/09-results.jpg?v=91a1a83209ca",
      "kind": "infographic",
      "alt": "Results: raised ICP in 77% of the patients, tonsillar herniation 46%, obstructive hydrocephalus 14%, cloverleaf skull 7%.",
      "credit": "Summary slide, sources cited on the slide",
@@ -441,7 +441,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/012-fgfr2-craniosynostosis-icp/10-conclusion.jpg",
+     "image": "https://dr-goldman.github.io/gallery/012-fgfr2-craniosynostosis-icp/10-conclusion.jpg?v=27fce7715947",
      "kind": "infographic",
      "alt": "The authors' conclusion and full citation.",
      "credit": "Summary slide, sources cited on the slide",
@@ -464,7 +464,7 @@
     "title": "The Recurrence Clock",
     "represents": "The rim of brain around a meningioma has become a golden clock dial, and a robotic fingertip reads it. The rim is the peritumoral MRI region the AI model analyzes, and the clock is the risk of recurrence after radiotherapy.",
     "alt": "AI-generated oil-style image of a brain with a round tumor whose rim is a golden clock dial, touched by a robotic fingertip.",
-    "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/011-meningioma-peritumoral-ai/01-art.jpg",
+    "image": "https://dr-goldman.github.io/gallery/011-meningioma-peritumoral-ai/01-art.jpg?v=933e7f692518",
     "width": 1080,
     "height": 1350,
     "credit": "AI-generated art"
@@ -481,7 +481,7 @@
    "summary": "This retrospective multicenter study developed and externally validated a multimodal AI model integrating peritumoral multiparametric MRI and clinicopathological data to predict post-radiotherapy recurrence.\n\nMethods:\n- 250 meningioma patients treated with adjuvant radiotherapy across three neurosurgical centers\n- Preoperative T1-weighted, T2-weighted and contrast-enhanced T1-weighted MRI analyzed with a 2.5D ResNet-50 framework across three spatial contexts: tumor only, tumor plus 1-cm peritumoral margin, and tumor plus 2-cm peritumoral margin\n- Deep learning, radiomics and clinicopathological features evaluated alone and in late-fusion Cox models\n\nResults:\n- The 1-cm peritumoral region provided the most transferable imaging representation and was selected for downstream modeling\n- Radiomics showed high apparent training performance but limited external generalizability, whereas deep learning features demonstrated more stable cross-center performance\n- The final clinical-deep learning fusion model achieved the best overall discrimination, with a mean C-index of 0.856 across cohorts\n- It showed favorable calibration and clinical net benefit, and stratified patients into clinically distinct recurrence-risk groups\n\nThe authors conclude that these findings support peritumoral MRI-based multimodal AI as a practical tool for recurrence risk stratification after adjuvant radiotherapy in meningioma.",
    "slides": [
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/011-meningioma-peritumoral-ai/02-title.jpg",
+     "image": "https://dr-goldman.github.io/gallery/011-meningioma-peritumoral-ai/02-title.jpg?v=85708ffea24a",
      "kind": "title-page",
      "alt": "Title page of the paper in npj Digital Medicine.",
      "credit": "Ren L, et al. npj Digital Medicine 9, 1040 (2026)",
@@ -490,7 +490,7 @@
      "nonCommercial": true
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/011-meningioma-peritumoral-ai/03-background.jpg",
+     "image": "https://dr-goldman.github.io/gallery/011-meningioma-peritumoral-ai/03-background.jpg?v=1b464c5e6750",
      "kind": "infographic",
      "alt": "Background and aim: who will recur after radiotherapy?",
      "credit": "Summary slide, sources cited on the slide",
@@ -499,7 +499,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/011-meningioma-peritumoral-ai/04-methods.jpg",
+     "image": "https://dr-goldman.github.io/gallery/011-meningioma-peritumoral-ai/04-methods.jpg?v=8f14a77ef810",
      "kind": "infographic",
      "alt": "Methods: 250 patients at three neurosurgical centers; 41 recurrences, 16.4%.",
      "credit": "Summary slide, sources cited on the slide",
@@ -508,7 +508,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/011-meningioma-peritumoral-ai/05-explainer-terms.jpg",
+     "image": "https://dr-goldman.github.io/gallery/011-meningioma-peritumoral-ai/05-explainer-terms.jpg?v=cb7762ea7c29",
      "kind": "explainer",
      "alt": "Three terms used in this study: radiomics, ResNet and C-index. Sources cited on the slide.",
      "credit": "Summary slide, sources cited on the slide",
@@ -517,7 +517,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/011-meningioma-peritumoral-ai/06-model.jpg",
+     "image": "https://dr-goldman.github.io/gallery/011-meningioma-peritumoral-ai/06-model.jpg?v=08c4aad75ccd",
      "kind": "infographic",
      "alt": "The model: 2.5D input, three regions compared, three feature types, late fusion.",
      "credit": "Summary slide, sources cited on the slide",
@@ -526,7 +526,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/011-meningioma-peritumoral-ai/07-fig1.jpg",
+     "image": "https://dr-goldman.github.io/gallery/011-meningioma-peritumoral-ai/07-fig1.jpg?v=e1db59355cbc",
      "kind": "figure",
      "alt": "Figure 1 from the paper: study design and analytical workflow.",
      "credit": "Figure 1, Ren L, et al. npj Digital Medicine 9, 1040 (2026)",
@@ -536,7 +536,7 @@
      "nonCommercial": true
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/011-meningioma-peritumoral-ai/08-key-finding.jpg",
+     "image": "https://dr-goldman.github.io/gallery/011-meningioma-peritumoral-ai/08-key-finding.jpg?v=530ba0fa6558",
      "kind": "infographic",
      "alt": "Key finding: the 1-cm peritumoral region provided the most transferable imaging representation.",
      "credit": "Summary slide, sources cited on the slide",
@@ -545,7 +545,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/011-meningioma-peritumoral-ai/09-results.jpg",
+     "image": "https://dr-goldman.github.io/gallery/011-meningioma-peritumoral-ai/09-results.jpg?v=437883bb13e7",
      "kind": "infographic",
      "alt": "Results: the clinical plus deep learning model reached a mean C-index of 0.856 across cohorts. Risk groups did not reach significance in test1, P = 0.096.",
      "credit": "Summary slide, sources cited on the slide",
@@ -554,7 +554,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/011-meningioma-peritumoral-ai/10-conclusion.jpg",
+     "image": "https://dr-goldman.github.io/gallery/011-meningioma-peritumoral-ai/10-conclusion.jpg?v=49ec6ceec785",
      "kind": "infographic",
      "alt": "The authors' conclusion, limitations and full citation.",
      "credit": "Summary slide, sources cited on the slide",
@@ -576,7 +576,7 @@
     "title": "Cervical Lighthouse",
     "represents": "A lighthouse built from a cervical spine shines into a brain-shaped storm at sea. The spine is surgery for cervical spondylotic myelopathy, the storm is postoperative delirium (POD), and the beam is the preoperative risk stratification the authors developed.",
     "alt": "AI-generated oil-style image of a lighthouse built from a cervical spine, shining toward a brain-shaped purple storm over a rough sea.",
-    "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/010-csm-delirium-risk/01-art.jpg",
+    "image": "https://dr-goldman.github.io/gallery/010-csm-delirium-risk/01-art.jpg?v=a5892cb836d4",
     "width": 1080,
     "height": 1350,
     "credit": "AI-generated art"
@@ -593,7 +593,7 @@
    "summary": "The authors aimed to identify routinely available preoperative factors associated with POD and to develop and externally validate a preoperative risk stratification approach for patients with cervical spondylotic myelopathy (CSM).\n\nMethods:\n- 789 surgically treated patients with CSM from 3 clinical centers: a retrospective cohort of 640 (training n=479, internal test n=161) and a prospective external cohort of 149\n- LASSO regression to identify the most informative factors\n\nResults:\n- POD occurred in 22.3% (107/479) of the training cohort, 22.4% (36/161) of the internal test cohort and 24.8% (37/149) of the external validation cohort\n- Eleven preoperative factors were retained (listed on slide 6)\n- The final stacking-based approach achieved an AUC of 0.835 (95% CI 0.760-0.902) in the internal test cohort and 0.821 (95% CI 0.738-0.892) in the external validation cohort\n- At the prespecified threshold of 0.158, sensitivity and specificity were 77.8% and 63.2% (internal test) and 83.8% and 67% (external validation)\n- Age and monocyte count contributed most strongly to individual risk estimates\n\nThe authors conclude that preoperative POD risk in patients with CSM can be stratified using a small set of routinely available clinical and laboratory factors, with consistent performance in independent internal and prospective external cohorts. Further validation in larger and geographically diverse populations is required before routine clinical use.",
    "slides": [
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/010-csm-delirium-risk/02-title.jpg",
+     "image": "https://dr-goldman.github.io/gallery/010-csm-delirium-risk/02-title.jpg?v=95554c1a9c7e",
      "kind": "title-page",
      "alt": "Title page of the paper in JMIR Medical Informatics.",
      "credit": "Feng S, et al. JMIR Med Inform 2026;14:e93147",
@@ -602,7 +602,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/010-csm-delirium-risk/03-background.jpg",
+     "image": "https://dr-goldman.github.io/gallery/010-csm-delirium-risk/03-background.jpg?v=795797aec81a",
      "kind": "infographic",
      "alt": "Background and aim: who is at risk of delirium after cervical spine surgery?",
      "credit": "Summary slide, sources cited on the slide",
@@ -611,7 +611,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/010-csm-delirium-risk/04-methods.jpg",
+     "image": "https://dr-goldman.github.io/gallery/010-csm-delirium-risk/04-methods.jpg?v=1e736f353596",
      "kind": "infographic",
      "alt": "Methods: 789 patients at three centers, 640 retrospective and 149 prospective external.",
      "credit": "Summary slide, sources cited on the slide",
@@ -620,7 +620,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/010-csm-delirium-risk/05-explainer-terms.jpg",
+     "image": "https://dr-goldman.github.io/gallery/010-csm-delirium-risk/05-explainer-terms.jpg?v=7db5abedf4fe",
      "kind": "explainer",
      "alt": "Three terms used in this study: 3D-CAM, ROC AUC and SHAP. Sources cited on the slide.",
      "credit": "Summary slide, sources cited on the slide",
@@ -629,7 +629,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/010-csm-delirium-risk/06-model.jpg",
+     "image": "https://dr-goldman.github.io/gallery/010-csm-delirium-risk/06-model.jpg?v=7c433fb37ca9",
      "kind": "infographic",
      "alt": "The model: eleven preoperative predictors, twelve algorithms compared, stacking ensemble selected.",
      "credit": "Summary slide, sources cited on the slide",
@@ -638,7 +638,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/010-csm-delirium-risk/07-fig1.jpg",
+     "image": "https://dr-goldman.github.io/gallery/010-csm-delirium-risk/07-fig1.jpg?v=a16ce64b8b3e",
      "kind": "figure",
      "alt": "Figure 1 from the paper: study flowchart.",
      "credit": "Figure 1, Feng S, et al. JMIR Med Inform 2026;14:e93147",
@@ -648,7 +648,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/010-csm-delirium-risk/08-key-finding.jpg",
+     "image": "https://dr-goldman.github.io/gallery/010-csm-delirium-risk/08-key-finding.jpg?v=3e09348241c4",
      "kind": "infographic",
      "alt": "Key finding: ROC AUC 0.821 in the external validation cohort and 0.835 in the internal test cohort.",
      "credit": "Summary slide, sources cited on the slide",
@@ -657,7 +657,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/010-csm-delirium-risk/09-fig6-shap.jpg",
+     "image": "https://dr-goldman.github.io/gallery/010-csm-delirium-risk/09-fig6-shap.jpg?v=35dae9eb1cb7",
      "kind": "figure",
      "alt": "Figure 6 from the paper: SHAP interpretation of the model.",
      "credit": "Figure 6, Feng S, et al. JMIR Med Inform 2026;14:e93147",
@@ -667,7 +667,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/010-csm-delirium-risk/10-conclusion.jpg",
+     "image": "https://dr-goldman.github.io/gallery/010-csm-delirium-risk/10-conclusion.jpg?v=a271ff9c8874",
      "kind": "infographic",
      "alt": "The authors' conclusion and full citation.",
      "credit": "Summary slide, sources cited on the slide",
@@ -689,7 +689,7 @@
     "title": "Lighthouse Mind",
     "represents": "A midsagittal brain sends one beam of light from its frontal lobe to the horizon of a still sea, standing for subcallosal cingulate DBS and the sustained improvement in depressive symptoms the authors report.",
     "alt": "AI-generated oil-style image of a midsagittal brain above a calm night sea, sending one beam of light from its frontal lobe to the horizon.",
-    "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/009-scc-dbs-depression/01-art.jpg",
+    "image": "https://dr-goldman.github.io/gallery/009-scc-dbs-depression/01-art.jpg?v=259efc702ad9",
     "width": 1080,
     "height": 1350,
     "credit": "AI-generated art"
@@ -707,7 +707,7 @@
    "summary": "Deep brain stimulation (DBS) of the subcallosal cingulate (SCC) has been investigated clinically for treatment-resistant depression (TRD). The initial BROADEN study was halted after an interim futility analysis, but long-term follow-up data from this and other cohorts demonstrated sustained improvement in depressive symptoms.\n\nMethods:\n- Data from 5 studies, including BROADEN, used to evaluate long-term safety and effectiveness\n- Measures: percent change in MADRS and HDRS-17, response, partial response and remission rates\n\nResults:\n- 172 subjects implanted in 5 studies across 5 countries; average age 47.9 years, 88% had received electroconvulsive therapy\n- Average MADRS reduction was 43% at 12 months and 53% at 24 months post-device activation\n- Response rates of 46% and 55%, and partial response rates of 13.3% and 15.5%, respectively\n- Observed case and sensitivity analyses for both MADRS and HDRS-17 showed a significant reduction in depressive symptoms at each follow-up visit\n- Safety data from four studies included 151 implanted subjects with 523 patient-years; incidence of suicide was 0.55 per 100 patient-years\n\nThe authors conclude that active SCC DBS shows continuous and sustained improvement in depressive symptomatology from the first year onward. While several limitations may impact the validity of these findings, SCC DBS has the possibility to provide a safe and durable treatment for TRD.",
    "slides": [
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/009-scc-dbs-depression/02-title.jpg",
+     "image": "https://dr-goldman.github.io/gallery/009-scc-dbs-depression/02-title.jpg?v=60699db7c430",
      "kind": "title-page",
      "alt": "Title page of the paper in Brain Stimulation.",
      "credit": "Himes LM, et al. Brain Stimulation 18:1632-1640 (2025)",
@@ -716,7 +716,7 @@
      "nonCommercial": true
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/009-scc-dbs-depression/03-background.jpg",
+     "image": "https://dr-goldman.github.io/gallery/009-scc-dbs-depression/03-background.jpg?v=fcec0dfe7cbd",
      "kind": "infographic",
      "alt": "Background and aim: revisiting deep brain stimulation for depression.",
      "credit": "Summary slide, sources cited on the slide",
@@ -725,7 +725,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/009-scc-dbs-depression/04-methods.jpg",
+     "image": "https://dr-goldman.github.io/gallery/009-scc-dbs-depression/04-methods.jpg?v=67fbef8d0451",
      "kind": "infographic",
      "alt": "Methods: 172 implanted patients pooled from five studies, 18 study centers, 5 countries.",
      "credit": "Summary slide, sources cited on the slide",
@@ -734,7 +734,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/009-scc-dbs-depression/05-explainer-scales.jpg",
+     "image": "https://dr-goldman.github.io/gallery/009-scc-dbs-depression/05-explainer-scales.jpg?v=27ce790097f1",
      "kind": "explainer",
      "alt": "How depression was measured: MADRS and HDRS-17. Sources cited on the slide.",
      "credit": "Summary slide, sources cited on the slide",
@@ -743,7 +743,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/009-scc-dbs-depression/06-key-finding.jpg",
+     "image": "https://dr-goldman.github.io/gallery/009-scc-dbs-depression/06-key-finding.jpg?v=19c12f57acef",
      "kind": "infographic",
      "alt": "Key finding: average MADRS reduction 53% at 24 months and 43% at 12 months; response 55% and 46%.",
      "credit": "Summary slide, sources cited on the slide",
@@ -752,7 +752,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/009-scc-dbs-depression/07-fig1.jpg",
+     "image": "https://dr-goldman.github.io/gallery/009-scc-dbs-depression/07-fig1.jpg?v=f0e3923a375e",
      "kind": "figure",
      "alt": "Figure 1 from the paper: MADRS and HDRS-17 scores, response and remission by visit.",
      "credit": "Figure 1, Himes LM, et al. Brain Stimulation (2025)",
@@ -762,7 +762,7 @@
      "nonCommercial": true
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/009-scc-dbs-depression/08-safety.jpg",
+     "image": "https://dr-goldman.github.io/gallery/009-scc-dbs-depression/08-safety.jpg?v=35056b0494f8",
      "kind": "infographic",
      "alt": "Safety and follow-up: four studies, 151 implanted subjects, 523 patient-years.",
      "credit": "Summary slide, sources cited on the slide",
@@ -771,7 +771,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/009-scc-dbs-depression/09-fig2.jpg",
+     "image": "https://dr-goldman.github.io/gallery/009-scc-dbs-depression/09-fig2.jpg?v=94e23cd609bd",
      "kind": "figure",
      "alt": "Figure 2 from the paper: percent change from baseline in MADRS and HDRS-17.",
      "credit": "Figure 2, Himes LM, et al. Brain Stimulation (2025)",
@@ -781,7 +781,7 @@
      "nonCommercial": true
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/009-scc-dbs-depression/10-conclusion.jpg",
+     "image": "https://dr-goldman.github.io/gallery/009-scc-dbs-depression/10-conclusion.jpg?v=ac18eb7b289a",
      "kind": "infographic",
      "alt": "The authors' conclusion, notes and full citation.",
      "credit": "Summary slide, sources cited on the slide",
@@ -804,7 +804,7 @@
     "title": "The Crystal-Ball MRI",
     "represents": "Gloved hands hold a crystal ball with a brain MRI inside. The ball is DystoniaDBSNet's outcome prediction, the two leads are GPi deep brain stimulation, and the red clusters are the MRI neural marker it identified.",
     "alt": "AI-generated oil-style image of blue-gloved hands around a crystal ball holding a front-view brain MRI, with two electrode leads reaching deep into the brain and red glowing patches near the top, beside a lit candle.",
-    "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/008-dystonia-dbsnet-gpi-dbs/01-art.jpg",
+    "image": "https://dr-goldman.github.io/gallery/008-dystonia-dbsnet-gpi-dbs/01-art.jpg?v=403ec6225c50",
     "width": 1080,
     "height": 1350,
     "credit": "AI-generated art"
@@ -821,7 +821,7 @@
    "summary": "Among the therapeutic options for dystonia is deep brain stimulation of the globus pallidus internus (GPi-DBS); however, there are no objective markers or standard tests for pre-surgical candidate selection or efficacy assessment.\n\nMethods:\n- Brain MRIs of 175 patients with isolated dystonia\n- A deep learning algorithm, DystoniaDBSNet, was developed (n = 104), tested (n = 30) and externally validated (n = 41)\n- Benefit was defined as at least a 30% reduction on the Burke-Fahn-Marsden Dystonia Rating Scale-Movement Scale 6 to 12 months after surgery\n- When a prediction is uncertain, the model abstains from a binary decision and recommends further evaluation (referral)\n\nResults:\n- Overall accuracy 95.5%, with 98.0% sensitivity, 87.5% specificity and a 5.6% referral rate\n- Independent testing set: 96.6% accuracy; external validation set: 94.7% accuracy, 100% sensitivity, 77.8% specificity\n- Significantly higher accuracy than shallow machine-learning models trained on age, sex and dystonia form (all p ≤ 0.021)\n- The neural marker comprised clusters in premotor cortex, primary sensorimotor cortex, supplementary motor area, parietal lobule, thalamus, inferior fronto-occipital fasciculus and corpus callosum\n\nThe authors conclude that DystoniaDBSNet provides a fully automated, objective, accurate and fast predictive assessment of GPi-DBS outcome and may offer a data-driven approach to evaluating GPi-DBS candidacy. They note the cohort size remains modest for a deep learning framework, and that future multi-institutional AI clinical trials are warranted.",
    "slides": [
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/008-dystonia-dbsnet-gpi-dbs/02-title.jpg",
+     "image": "https://dr-goldman.github.io/gallery/008-dystonia-dbsnet-gpi-dbs/02-title.jpg?v=06cd0cc99cba",
      "kind": "title-page",
      "alt": "Title page of the paper in npj Digital Medicine.",
      "credit": "Yao D, et al. npj Digital Medicine (2026)",
@@ -830,7 +830,7 @@
      "nonCommercial": true
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/008-dystonia-dbsnet-gpi-dbs/03-background.jpg",
+     "image": "https://dr-goldman.github.io/gallery/008-dystonia-dbsnet-gpi-dbs/03-background.jpg?v=5d636295e367",
      "kind": "infographic",
      "alt": "Background and aim: who will benefit from pallidal DBS?",
      "credit": "Summary slide, sources cited on the slide",
@@ -839,7 +839,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/008-dystonia-dbsnet-gpi-dbs/04-methods.jpg",
+     "image": "https://dr-goldman.github.io/gallery/008-dystonia-dbsnet-gpi-dbs/04-methods.jpg?v=ec6a9819e5ca",
      "kind": "infographic",
      "alt": "Methods: 175 patients from five international centers; 104 training, 30 independent testing, 41 external validation.",
      "credit": "Summary slide, sources cited on the slide",
@@ -848,7 +848,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/008-dystonia-dbsnet-gpi-dbs/05-model.jpg",
+     "image": "https://dr-goldman.github.io/gallery/008-dystonia-dbsnet-gpi-dbs/05-model.jpg?v=9fbd44aca4e2",
      "kind": "explainer",
      "alt": "Inside DystoniaDBSNet: feature extraction, multi-task learning, decision and referral.",
      "credit": "Summary slide, sources cited on the slide",
@@ -857,7 +857,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/008-dystonia-dbsnet-gpi-dbs/06-fig2-architecture.jpg",
+     "image": "https://dr-goldman.github.io/gallery/008-dystonia-dbsnet-gpi-dbs/06-fig2-architecture.jpg?v=cad542e75a6e",
      "kind": "figure",
      "alt": "Figure 2 from the paper: the model architecture.",
      "credit": "Figure 2, Yao D, et al. npj Digital Medicine (2026)",
@@ -867,7 +867,7 @@
      "nonCommercial": true
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/008-dystonia-dbsnet-gpi-dbs/07-key-finding.jpg",
+     "image": "https://dr-goldman.github.io/gallery/008-dystonia-dbsnet-gpi-dbs/07-key-finding.jpg?v=edc69322351a",
      "kind": "infographic",
      "alt": "Key finding: 95.5% overall accuracy, 98.0% sensitivity, 87.5% specificity, 5.6% referral rate.",
      "credit": "Summary slide, sources cited on the slide",
@@ -876,7 +876,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/008-dystonia-dbsnet-gpi-dbs/08-results.jpg",
+     "image": "https://dr-goldman.github.io/gallery/008-dystonia-dbsnet-gpi-dbs/08-results.jpg?v=53d53704dc1a",
      "kind": "infographic",
      "alt": "Results across dystonia forms, against clinical-data models, and the neural marker.",
      "credit": "Summary slide, sources cited on the slide",
@@ -885,7 +885,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/008-dystonia-dbsnet-gpi-dbs/09-fig1-performance.jpg",
+     "image": "https://dr-goldman.github.io/gallery/008-dystonia-dbsnet-gpi-dbs/09-fig1-performance.jpg?v=619dd378fa9c",
      "kind": "figure",
      "alt": "Figure 1 from the paper: performance and the neural marker of predictive DBS outcome.",
      "credit": "Figure 1, Yao D, et al. npj Digital Medicine (2026)",
@@ -895,7 +895,7 @@
      "nonCommercial": true
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/008-dystonia-dbsnet-gpi-dbs/10-conclusion.jpg",
+     "image": "https://dr-goldman.github.io/gallery/008-dystonia-dbsnet-gpi-dbs/10-conclusion.jpg?v=269491f954d8",
      "kind": "infographic",
      "alt": "The authors' conclusion, limitation and full citation.",
      "credit": "Summary slide, sources cited on the slide",
@@ -917,7 +917,7 @@
     "title": "The Balance",
     "represents": "A preterm newborn with a shunt sits level with an iron weight on a brass scale. The weight is the 2000 g cutoff for VP shunt placement in premature infants that the authors set out to evaluate.",
     "alt": "AI-generated oil-style image of a brass balance scale with a sleeping newborn on one pan and an iron weight on the other, level with each other.",
-    "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/007-vp-shunt-2000g-cutoff/01-art.jpg",
+    "image": "https://dr-goldman.github.io/gallery/007-vp-shunt-2000g-cutoff/01-art.jpg?v=eeed65834fe0",
     "width": 1080,
     "height": 1350,
     "credit": "AI-generated art"
@@ -934,7 +934,7 @@
    "summary": "Previous studies and clinical practices have used the 2000 g weight cutoff as a standard metric for ventriculoperitoneal shunt (VPS) insertion; however, this value has never been validated. Aim: to evaluate the validity of this cutoff.\n\nMethods:\n- PRISMA-compliant systematic review of MEDLINE, EMBASE and PubMed from 01/01/1975 to 06/17/2025\n- Included studies reported shunt outcomes of premature infants who received a VP shunt within the first 3 months of life, with weight documented at the time of shunt placement\n- Outcomes: shunt failure, infection and death\n- 16 studies (18 cohorts) included 779 patients, of whom 160 were under 2000 g at the time of shunt placement\n- Random effects model and inverse variance method to compare cohorts above and below 2000 g\n\nResults:\n- No statistically significant difference between the pooled proportions between subgroups for each outcome\n- Splitting the over 2000 g group into a 2000-2500 g and an over 2500 g group revealed a statistically significant difference in infection rates (P = .006)\n- Heterogeneity was substantial for each analysis (P < .001)\n- Weighted, piecewise, linear regressions for outcomes as a function of shunt weight did not demonstrate a clear inflection point for adverse outcomes at the 2000 g mark\n\nThe authors conclude that these findings do not support the 2000 g threshold as a clinically meaningful determinant of suitability for VPS placement, and that further research is necessary to delineate other potential modifiable and identifiable drivers of shunt appropriateness.",
    "slides": [
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/007-vp-shunt-2000g-cutoff/02-title.jpg",
+     "image": "https://dr-goldman.github.io/gallery/007-vp-shunt-2000g-cutoff/02-title.jpg?v=c0ed2e1c2d6f",
      "kind": "title-page",
      "alt": "Title page of the paper in Neurosurgery.",
      "credit": "© Congress of Neurological Surgeons 2026. All rights reserved.",
@@ -943,7 +943,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/007-vp-shunt-2000g-cutoff/03-background.jpg",
+     "image": "https://dr-goldman.github.io/gallery/007-vp-shunt-2000g-cutoff/03-background.jpg?v=367120ae92e8",
      "kind": "infographic",
      "alt": "Background and aim: the 2000 g cutoff for VP shunt placement.",
      "credit": "Summary slide, sources cited on the slide",
@@ -952,7 +952,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/007-vp-shunt-2000g-cutoff/04-methods.jpg",
+     "image": "https://dr-goldman.github.io/gallery/007-vp-shunt-2000g-cutoff/04-methods.jpg?v=d147ed14e665",
      "kind": "infographic",
      "alt": "Methods: 16 studies (18 cohorts), 779 patients, 160 under 2000 g at shunting.",
      "credit": "Summary slide, sources cited on the slide",
@@ -961,7 +961,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/007-vp-shunt-2000g-cutoff/05-key-finding.jpg",
+     "image": "https://dr-goldman.github.io/gallery/007-vp-shunt-2000g-cutoff/05-key-finding.jpg?v=26cc4660b65d",
      "kind": "infographic",
      "alt": "Key finding: above versus below 2000 g, no significant difference in shunt failure, infection or death.",
      "credit": "Summary slide, sources cited on the slide",
@@ -970,7 +970,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/007-vp-shunt-2000g-cutoff/06-results.jpg",
+     "image": "https://dr-goldman.github.io/gallery/007-vp-shunt-2000g-cutoff/06-results.jpg?v=c5992ed59db6",
      "kind": "infographic",
      "alt": "Splitting the over 2000 g group revealed a statistically significant difference in infection rates, P = .006; no clear inflection point at the 2000 g mark.",
      "credit": "Summary slide, sources cited on the slide",
@@ -979,7 +979,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/007-vp-shunt-2000g-cutoff/09-conclusion.jpg",
+     "image": "https://dr-goldman.github.io/gallery/007-vp-shunt-2000g-cutoff/09-conclusion.jpg?v=78d0421c9085",
      "kind": "infographic",
      "alt": "The authors' conclusion and full citation.",
      "credit": "Summary slide, sources cited on the slide",
@@ -1002,7 +1002,7 @@
     "title": "Built Slice by Slice",
     "represents": "Inside the glow of an MRI scanner, stacked MRI slices turn into the bone of an infant skull, sutures showing. It stands for synthetic CT: bone imaging made from MRI without radiation, tested here for suture closure and fracture detection.",
     "alt": "AI-generated oil-style image of stacked MRI slices above an infant skull with visible sutures, inside the blue glow of an MRI scanner.",
-    "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/006-mri-synthetic-ct-pediatric-skull/01-art.jpg",
+    "image": "https://dr-goldman.github.io/gallery/006-mri-synthetic-ct-pediatric-skull/01-art.jpg?v=052f01a0bfad",
     "width": 1080,
     "height": 1350,
     "credit": "AI-generated art"
@@ -1019,7 +1019,7 @@
    "summary": "MR-to-CT synthesis for pediatric cranial imaging is limited by the lack of global spatial context in patch-based methods and reduced generalizability across ages and field strengths. Aim: to develop a high-resolution (0.4 mm isotropic) synthetic CT (sCT) approach for patients with craniosynostosis or head trauma.\n\nMethods:\n- Prospective study of 101 pediatric patients (72 children aged 1-18 y; 29 infants < 1 y) who underwent CT and MRI at 3 or 1.5 T\n- Coordinate Convolution (CoordConv) added global spatial context to a patch-based ResUNet\n- Age- and field-strength-related domain shifts were quantified and mitigated with transfer learning\n\nResults:\n- CoordConv was significantly better than the diffusion model and 3D-Pix2Pix on DSC, HD95, SSIM and PSNR (all p < 0.01)\n- Vs ResUNet: significantly better SSIM (p < 0.01), PSNR (p < 0.05) and HD95 (p < 0.001); DSC not significantly different (median 0.94 vs 0.94); better in three radiological reviews (p < 0.01)\n- Strong age-related domain shift; transfer learning significantly improved infant sCT across quantitative metrics and two clinical categories (p < 0.05)\n- Field-strength-related domain shift was modest\n- 92.1% of sCT were clinically acceptable\n- Acceptable sCT achieved 100% sensitivity and 100% specificity for suture closure, and 100% sensitivity and 88% specificity for fracture detection\n\nThe authors conclude they developed a high-resolution sCT approach across ages and field strengths, enabling radiation-free pediatric cranial imaging.",
    "slides": [
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/006-mri-synthetic-ct-pediatric-skull/02-title.jpg",
+     "image": "https://dr-goldman.github.io/gallery/006-mri-synthetic-ct-pediatric-skull/02-title.jpg?v=2ad20a6c7b03",
      "kind": "title-page",
      "alt": "Title page of the paper in Magnetic Resonance in Medicine.",
      "credit": "Wang T, et al. Magnetic Resonance in Medicine (2026)",
@@ -1028,7 +1028,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/006-mri-synthetic-ct-pediatric-skull/03-background.jpg",
+     "image": "https://dr-goldman.github.io/gallery/006-mri-synthetic-ct-pediatric-skull/03-background.jpg?v=8e51f447f476",
      "kind": "infographic",
      "alt": "Background and aim: MR-to-CT synthesis for pediatric cranial imaging, with a definition of craniosynostosis.",
      "credit": "Summary slide, sources cited on the slide",
@@ -1037,7 +1037,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/006-mri-synthetic-ct-pediatric-skull/04-methods.jpg",
+     "image": "https://dr-goldman.github.io/gallery/006-mri-synthetic-ct-pediatric-skull/04-methods.jpg?v=00e8b798c74e",
      "kind": "infographic",
      "alt": "Methods: 101 pediatric patients studied prospectively, 72 children aged 1 to 18 years and 29 infants under 1 year, MRI at 3 or 1.5 T plus CT.",
      "credit": "Summary slide, sources cited on the slide",
@@ -1046,7 +1046,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/006-mri-synthetic-ct-pediatric-skull/05-model.jpg",
+     "image": "https://dr-goldman.github.io/gallery/006-mri-synthetic-ct-pediatric-skull/05-model.jpg?v=4477f93064cf",
      "kind": "explainer",
      "alt": "The model: CoordConv inside a patch-based ResUNet. Source cited on the slide.",
      "credit": "Summary slide, sources cited on the slide",
@@ -1055,7 +1055,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/006-mri-synthetic-ct-pediatric-skull/06-fig2.jpg",
+     "image": "https://dr-goldman.github.io/gallery/006-mri-synthetic-ct-pediatric-skull/06-fig2.jpg?v=1d108741a0c3",
      "kind": "figure",
      "alt": "Figure 2 from the paper: the proposed training framework.",
      "credit": "Figure 2, Wang T, et al. Magnetic Resonance in Medicine (2026)",
@@ -1065,7 +1065,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/006-mri-synthetic-ct-pediatric-skull/07-key-finding.jpg",
+     "image": "https://dr-goldman.github.io/gallery/006-mri-synthetic-ct-pediatric-skull/07-key-finding.jpg?v=8ae06d01f42b",
      "kind": "infographic",
      "alt": "Key finding: 92.1% of synthetic CT were clinically acceptable. Suture closure: 100% sensitivity, 100% specificity. Fracture detection: 100% sensitivity, 88% specificity.",
      "credit": "Summary slide, sources cited on the slide",
@@ -1074,7 +1074,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/006-mri-synthetic-ct-pediatric-skull/08-results.jpg",
+     "image": "https://dr-goldman.github.io/gallery/006-mri-synthetic-ct-pediatric-skull/08-results.jpg?v=7409cf1783f2",
      "kind": "infographic",
      "alt": "Results by model, age, transfer learning and field strength. The DSC difference versus ResUNet was not significant.",
      "credit": "Summary slide, sources cited on the slide",
@@ -1083,7 +1083,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/006-mri-synthetic-ct-pediatric-skull/09-fig3.jpg",
+     "image": "https://dr-goldman.github.io/gallery/006-mri-synthetic-ct-pediatric-skull/09-fig3.jpg?v=4df7dd3a2fb7",
      "kind": "figure",
      "alt": "Figure 3 from the paper: MRI, CT and synthetic CT from four models, with clinical review scores.",
      "credit": "Figure 3, Wang T, et al. Magnetic Resonance in Medicine (2026)",
@@ -1093,7 +1093,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/006-mri-synthetic-ct-pediatric-skull/10-conclusion.jpg",
+     "image": "https://dr-goldman.github.io/gallery/006-mri-synthetic-ct-pediatric-skull/10-conclusion.jpg?v=0f33db5aeff2",
      "kind": "infographic",
      "alt": "The authors' conclusion, limitations and full citation.",
      "credit": "Summary slide, sources cited on the slide",
@@ -1115,7 +1115,7 @@
     "title": "Lifting Out the Storm",
     "represents": "In a child's stained-glass brain, the stormy pane is the seizure-causing tissue in one lobe outside the temporal lobe. The gloved hands lifting it out are the unilobar extratemporal resection; the calm panes left are the authors' conclusion that most children became seizure-free.",
     "alt": "AI-generated oil-style image of a brain as a glowing stained-glass window, with gloved hands lifting out one pane that holds a lightning storm.",
-    "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/005-pediatric-extratemporal-epilepsy/01-art.jpg",
+    "image": "https://dr-goldman.github.io/gallery/005-pediatric-extratemporal-epilepsy/01-art.jpg?v=2e6538cc6af9",
     "width": 1080,
     "height": 1350,
     "credit": "AI-generated art"
@@ -1132,7 +1132,7 @@
    "summary": "The authors note that extratemporal resections are increasingly performed in children with drug-resistant epilepsy (DRE). They examined seizure outcome, complications, and patterns of seizure recurrence in a national, population-based cohort.\n\nMethods:\n- All children who underwent unilobar extratemporal resection for DRE at Helsinki University Hospital between 2003 and 2024\n- Seizure outcome classified by the Engel scale at last follow-up\n\nResults (105 children, median follow-up 3.9 years, IQR 2.1-8.4):\n- Focal cortical dysplasia (FCD) was the most common etiology (69.5%)\n- Engel class 1 in 58.1% overall: 81.8% for long-term epilepsy-associated tumors, 65.0% for FCD type 2, 50.0% for tuberous sclerosis complex, and 35.5% for FCD type 1\n- Engel class 1 in 65.5% of children operated on from 2012 onward vs 48.9% before 2012\n- Surgical complications in 3.8% (permanent in 1.9%)\n- Among children with recurrence, 55.6% recurred within 6 months and 25.9% recurred late (≥2 years)\n- In multivariable analysis, malformations of cortical development (HR 4.4; 95% CI 1.7-11.8), acute (HR 5.5; 95% CI 2.6-11.7) and early (HR 3.3; 95% CI 1.6-7.0) postoperative seizures, and preoperative SPECT (HR 3.0; 95% CI 1.5-6.0) were associated with recurrence; preoperative 3T MRI was associated with a lower risk (HR 0.3; 95% CI 0.2-0.7); surgical era was not\n\nThe authors conclude that unilobar extratemporal resection rendered most children seizure-free with few permanent deficits. Preoperative 3T MRI was associated with a lower risk of recurrence independently of surgical era.",
    "slides": [
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/005-pediatric-extratemporal-epilepsy/02-title.jpg",
+     "image": "https://dr-goldman.github.io/gallery/005-pediatric-extratemporal-epilepsy/02-title.jpg?v=1c0800aa0233",
      "kind": "title-page",
      "alt": "Title page of the paper in Seizure.",
      "credit": "Zheng V, et al. Seizure 144:59-66 (2027)",
@@ -1141,7 +1141,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/005-pediatric-extratemporal-epilepsy/03-background.jpg",
+     "image": "https://dr-goldman.github.io/gallery/005-pediatric-extratemporal-epilepsy/03-background.jpg?v=7040d8684c39",
      "kind": "infographic",
      "alt": "Background and aim: extratemporal epilepsy surgery in children.",
      "credit": "Summary slide, sources cited on the slide",
@@ -1150,7 +1150,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/005-pediatric-extratemporal-epilepsy/04-methods.jpg",
+     "image": "https://dr-goldman.github.io/gallery/005-pediatric-extratemporal-epilepsy/04-methods.jpg?v=8eeabb368ba0",
      "kind": "infographic",
      "alt": "Methods: 105 children, 2003 to 2024, median follow-up 3.9 years.",
      "credit": "Summary slide, sources cited on the slide",
@@ -1159,7 +1159,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/005-pediatric-extratemporal-epilepsy/05-engel-scale.jpg",
+     "image": "https://dr-goldman.github.io/gallery/005-pediatric-extratemporal-epilepsy/05-engel-scale.jpg?v=843166e50cd4",
      "kind": "explainer",
      "alt": "What is the Engel class? Classification of seizure outcome after epilepsy surgery, class I to IV. Source cited on the slide.",
      "credit": "Summary slide, sources cited on the slide",
@@ -1168,7 +1168,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/005-pediatric-extratemporal-epilepsy/06-key-finding.jpg",
+     "image": "https://dr-goldman.github.io/gallery/005-pediatric-extratemporal-epilepsy/06-key-finding.jpg?v=4e0db7c5c3fc",
      "kind": "infographic",
      "alt": "Key finding: 58.1% achieved Engel class 1 overall; by etiology 81.8% long-term epilepsy-associated tumors, 65.0% FCD type 2, 50.0% tuberous sclerosis complex, 35.5% FCD type 1.",
      "credit": "Summary slide, sources cited on the slide",
@@ -1177,7 +1177,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/005-pediatric-extratemporal-epilepsy/07-results.jpg",
+     "image": "https://dr-goldman.github.io/gallery/005-pediatric-extratemporal-epilepsy/07-results.jpg?v=45d4bda354d1",
      "kind": "infographic",
      "alt": "Engel class 1 in 48.9% before 2012 and 65.5% from 2012 onward; surgical complications 3.8%, permanent 1.9%; among children with recurrence, 55.6% recurred within 6 months and 25.9% recurred late.",
      "credit": "Summary slide, sources cited on the slide",
@@ -1186,7 +1186,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/005-pediatric-extratemporal-epilepsy/08-predictors.jpg",
+     "image": "https://dr-goldman.github.io/gallery/005-pediatric-extratemporal-epilepsy/08-predictors.jpg?v=f78e621d057d",
      "kind": "infographic",
      "alt": "Hazard ratios for recurrence: malformations of cortical development 4.4, acute postoperative seizures 5.5, early postoperative seizures 3.3, preoperative SPECT 3.0, preoperative 3T MRI 0.3.",
      "credit": "Summary slide, sources cited on the slide",
@@ -1195,7 +1195,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/005-pediatric-extratemporal-epilepsy/09-conclusion.jpg",
+     "image": "https://dr-goldman.github.io/gallery/005-pediatric-extratemporal-epilepsy/09-conclusion.jpg?v=20ac2b9fb2d0",
      "kind": "infographic",
      "alt": "The authors' conclusion and full citation.",
      "credit": "Summary slide, sources cited on the slide",
@@ -1218,7 +1218,7 @@
     "title": "The Brain Labyrinth",
     "represents": "The red and blue tangle at the center of the maze is the brain arteriovenous malformation, and the golden beams are Gamma Knife radiosurgery. The figure lighting paths through the maze is THINKERS-AVM, the AI framework the authors developed to predict outcomes after treatment.",
     "alt": "AI-generated oil-style image of a hedge maze shaped like brain folds, with a red and blue vessel tangle at its center, golden beams from the sky and a glowing figure holding a lantern.",
-    "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/004-thinkers-avm-gkrs/01-art.jpg",
+    "image": "https://dr-goldman.github.io/gallery/004-thinkers-avm-gkrs/01-art.jpg?v=c528bcd5a11c",
     "width": 1080,
     "height": 1350,
     "credit": "AI-generated art"
@@ -1235,7 +1235,7 @@
    "summary": "The authors note that outcome prediction after Gamma Knife radiosurgery (GKRS) for brain AVMs remains largely guided by anatomical features, grading scales, and physician judgment rather than individualized longitudinal estimates of obliteration, hemorrhage, and treatment-related morbidity.\n\nThey developed THINKERS-AVM, a mixture-of-experts (MoE) AI framework for longitudinal outcome prediction after GKRS.\n\nMethods:\n- 600 patients with AVMs treated with GKRS, studied retrospectively\n- Pretreatment clinical, angioarchitectural, and radiosurgical variables trained a three-expert MoE neural network with discrete-time survival modeling\n- Primary endpoint: complete obliteration; 60-month primary prediction horizon, with estimates at 6-month intervals through 72 months\n- Validation: repeated 5-fold cross-validation in 480 patients and a closed 120-patient holdout cohort\n\nResults:\n- Median age 39 years, median nidus volume 2.8 cm³, median follow-up 76 months\n- Complete obliteration documented in 65.7%; post-GKRS hemorrhage in 6.3%\n- Mean time-dependent AUC for obliteration: 0.84 out-of-fold, 0.83 holdout\n- Hemorrhage AUC: 0.79 out-of-fold, 0.78 holdout\n- Holdout integrated Brier score 0.106, calibration slope 0.92, censoring-aware mean absolute error 7.1 months\n\nThe authors conclude that THINKERS-AVM provides an internally validated framework for individualized longitudinal outcome prediction after GKRS. External multicenter validation is required before clinical implementation.",
    "slides": [
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/004-thinkers-avm-gkrs/02-title.jpg",
+     "image": "https://dr-goldman.github.io/gallery/004-thinkers-avm-gkrs/02-title.jpg?v=573515f6fdd3",
      "kind": "title-page",
      "alt": "Title page of the paper in Neurosurgical Review.",
      "credit": "© 2026 The Author(s), under exclusive licence to Springer-Verlag GmbH Germany, part of Springer Nature",
@@ -1244,7 +1244,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/004-thinkers-avm-gkrs/03-explainer-avm-radiosurgery.jpg",
+     "image": "https://dr-goldman.github.io/gallery/004-thinkers-avm-gkrs/03-explainer-avm-radiosurgery.jpg?v=cd218e2755fc",
      "kind": "explainer",
      "alt": "What is a brain AVM, and what does radiosurgery do? Sources cited on the slide.",
      "credit": "Summary slide, sources cited on the slide",
@@ -1253,7 +1253,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/004-thinkers-avm-gkrs/04-background.jpg",
+     "image": "https://dr-goldman.github.io/gallery/004-thinkers-avm-gkrs/04-background.jpg?v=e03149803b57",
      "kind": "infographic",
      "alt": "Background and aim: predicting outcomes after Gamma Knife radiosurgery.",
      "credit": "Summary slide, sources cited on the slide",
@@ -1262,7 +1262,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/004-thinkers-avm-gkrs/05-explainer-mixture-of-experts.jpg",
+     "image": "https://dr-goldman.github.io/gallery/004-thinkers-avm-gkrs/05-explainer-mixture-of-experts.jpg?v=0866c473b95c",
      "kind": "explainer",
      "alt": "What is a mixture-of-experts model? Sources cited on the slide.",
      "credit": "Summary slide, sources cited on the slide",
@@ -1271,7 +1271,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/004-thinkers-avm-gkrs/06-methods.jpg",
+     "image": "https://dr-goldman.github.io/gallery/004-thinkers-avm-gkrs/06-methods.jpg?v=0473cf6b864e",
      "kind": "infographic",
      "alt": "Methods: 600 patients studied retrospectively; 480 in cross-validation and 120 in a closed holdout cohort.",
      "credit": "Summary slide, sources cited on the slide",
@@ -1280,7 +1280,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/004-thinkers-avm-gkrs/07-explainer-reading-numbers.jpg",
+     "image": "https://dr-goldman.github.io/gallery/004-thinkers-avm-gkrs/07-explainer-reading-numbers.jpg?v=803c83d6458b",
      "kind": "explainer",
      "alt": "How to read AUC, calibration and Brier score. Sources cited on the slide.",
      "credit": "Summary slide, sources cited on the slide",
@@ -1289,7 +1289,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/004-thinkers-avm-gkrs/08-key-finding.jpg",
+     "image": "https://dr-goldman.github.io/gallery/004-thinkers-avm-gkrs/08-key-finding.jpg?v=bca1aedf998c",
      "kind": "infographic",
      "alt": "Key finding: mean time-dependent AUC for obliteration 0.83 in the holdout cohort and 0.84 out-of-fold; hemorrhage 0.78 and 0.79.",
      "credit": "Summary slide, sources cited on the slide",
@@ -1298,7 +1298,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/004-thinkers-avm-gkrs/09-results.jpg",
+     "image": "https://dr-goldman.github.io/gallery/004-thinkers-avm-gkrs/09-results.jpg?v=ad4f8131acd0",
      "kind": "infographic",
      "alt": "Outcomes: complete obliteration documented in 65.7%, post-GKRS hemorrhage in 6.3%; holdout integrated Brier score 0.106, calibration slope 0.92, mean absolute error 7.1 months.",
      "credit": "Summary slide, sources cited on the slide",
@@ -1307,7 +1307,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/004-thinkers-avm-gkrs/10-conclusion.jpg",
+     "image": "https://dr-goldman.github.io/gallery/004-thinkers-avm-gkrs/10-conclusion.jpg?v=e4603ff432d2",
      "kind": "infographic",
      "alt": "The authors' conclusion: external multicenter validation is required before clinical implementation.",
      "credit": "Summary slide, sources cited on the slide",
@@ -1329,7 +1329,7 @@
     "title": "The Drop That Holds the Code",
     "represents": "A drop of fluid hangs from a needle beside the brain and spinal cord, holding a tumor and strands of DNA. It stands for cerebrospinal fluid liquid biopsy, which detected tumor-derived alterations in 75 of 77 patients (97.4%).",
     "alt": "AI-generated oil-style image of a drop hanging from a needle, with a glowing tumor and DNA strands inside it and a brain and spinal cord behind.",
-    "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/003-csf-liquid-biopsy-glioma/01-art.jpg",
+    "image": "https://dr-goldman.github.io/gallery/003-csf-liquid-biopsy-glioma/01-art.jpg?v=76f5135dd7a8",
     "width": 1080,
     "height": 1350,
     "credit": "AI-generated art"
@@ -1346,7 +1346,7 @@
    "summary": "The authors note that tissue biopsy (TB) is the diagnostic standard for unresectable gliomas but carries procedural risk without therapeutic benefit, particularly in anatomically high-risk tumors. Cerebrospinal fluid (CSF) liquid biopsy (LB) offers a less invasive alternative, but its role as an initial approach remains undefined.\n\nThey prospectively compared CSF LB with TB in patients with MRI-suspected unresectable gliomas.\n\nMethods:\n- 77 patients enrolled between 2021 and 2026 in four German tertiary care hospitals\n- CSF LB included targeted next-generation sequencing of cell-free DNA\n- LB was categorized as A (definitive diagnosis), B (tumor detected but unclassified), or 0 (no tumor detected)\n\nResults:\n- CSF LB detected tumor-derived alterations in 75 of 77 patients (97.4%)\n- Definitive molecular classification in 48 of 77 (62.3%)\n- Molecular concordance between CSF and tissue was high, with 70.9% of alterations shared\n- TB-related complications occurred in 25 of 77 patients (32.5%), including persistent morbidity in 13 of 77 (16.9%)\n- TB complications by location: 13 of 57 supratentorial (22.8%), 6 of 13 infratentorial (46.2%), and 6 of 7 spinal tumors (85.7%)\n- No complications occurred after CSF sampling, and LB performance remained high across anatomical sites\n- LB enabled guideline-based treatment decisions in 38 of 77 patients (49.4%)\n- Under a modeled LB-first strategy, LB could have avoided TB-related morbidity in 15 of 25 patients with complications (60.0%), while reducing diagnostic costs by 27.5%\n\nThe authors conclude that these findings support a clinically actionable framework for CSF LB-guided diagnostics, and that CSF LB enables molecular classification and treatment decisions while avoiding TB-related morbidity in unresectable gliomas.",
    "slides": [
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/003-csf-liquid-biopsy-glioma/02-title.jpg",
+     "image": "https://dr-goldman.github.io/gallery/003-csf-liquid-biopsy-glioma/02-title.jpg?v=58ae213fab89",
      "kind": "title-page",
      "alt": "Title page of the paper in Neuro-Oncology.",
      "credit": "Schulz SC, et al. Neuro-Oncology (2026)",
@@ -1355,7 +1355,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/003-csf-liquid-biopsy-glioma/03-background.jpg",
+     "image": "https://dr-goldman.github.io/gallery/003-csf-liquid-biopsy-glioma/03-background.jpg?v=d429917ce52a",
      "kind": "infographic",
      "alt": "Background and aim: tissue biopsy or fluid for unresectable gliomas.",
      "credit": "Summary slide, sources cited on the slide",
@@ -1364,7 +1364,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/003-csf-liquid-biopsy-glioma/04-explainer-liquid-biopsy.jpg",
+     "image": "https://dr-goldman.github.io/gallery/003-csf-liquid-biopsy-glioma/04-explainer-liquid-biopsy.jpg?v=00806eeb2d44",
      "kind": "explainer",
      "alt": "What is a CSF liquid biopsy? Definitions quoted from the NCI Dictionary of Cancer Terms.",
      "credit": "Summary slide, sources cited on the slide",
@@ -1373,7 +1373,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/003-csf-liquid-biopsy-glioma/05-explainer-ngs.jpg",
+     "image": "https://dr-goldman.github.io/gallery/003-csf-liquid-biopsy-glioma/05-explainer-ngs.jpg?v=4b146d99ff6c",
      "kind": "explainer",
      "alt": "What is next-generation sequencing? Definitions quoted from the NCI Dictionary of Cancer Terms.",
      "credit": "Summary slide, sources cited on the slide",
@@ -1382,7 +1382,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/003-csf-liquid-biopsy-glioma/06-methods.jpg",
+     "image": "https://dr-goldman.github.io/gallery/003-csf-liquid-biopsy-glioma/06-methods.jpg?v=08332516d2e0",
      "kind": "infographic",
      "alt": "Methods: 77 patients, 2021 to 2026, four German tertiary care hospitals; liquid biopsy categorized A, B or 0.",
      "credit": "Summary slide, sources cited on the slide",
@@ -1391,7 +1391,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/003-csf-liquid-biopsy-glioma/07-key-finding.jpg",
+     "image": "https://dr-goldman.github.io/gallery/003-csf-liquid-biopsy-glioma/07-key-finding.jpg?v=fff78ed23e65",
      "kind": "infographic",
      "alt": "Key finding: CSF liquid biopsy detected tumor-derived alterations in 75 of 77 patients, 97.4%.",
      "credit": "Summary slide, sources cited on the slide",
@@ -1400,7 +1400,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/003-csf-liquid-biopsy-glioma/08-complications.jpg",
+     "image": "https://dr-goldman.github.io/gallery/003-csf-liquid-biopsy-glioma/08-complications.jpg?v=6c2fc01cdea6",
      "kind": "infographic",
      "alt": "Tissue biopsy complications: 22.8% supratentorial, 46.2% infratentorial, 85.7% spinal. None after CSF sampling.",
      "credit": "Summary slide, sources cited on the slide",
@@ -1409,7 +1409,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/003-csf-liquid-biopsy-glioma/09-impact.jpg",
+     "image": "https://dr-goldman.github.io/gallery/003-csf-liquid-biopsy-glioma/09-impact.jpg?v=462ca87cddb7",
      "kind": "infographic",
      "alt": "Treatment decisions in 49.4%; modeled liquid-biopsy-first strategy could have avoided morbidity in 60.0% of patients with complications and reduced diagnostic costs by 27.5%.",
      "credit": "Summary slide, sources cited on the slide",
@@ -1418,7 +1418,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/003-csf-liquid-biopsy-glioma/10-conclusion.jpg",
+     "image": "https://dr-goldman.github.io/gallery/003-csf-liquid-biopsy-glioma/10-conclusion.jpg?v=dc3cbd0472de",
      "kind": "infographic",
      "alt": "The authors' conclusion and full citation.",
      "credit": "Summary slide, sources cited on the slide",
@@ -1440,7 +1440,7 @@
     "title": "One Silver Stream",
     "represents": "Inside a child's profile, the brain's ventricles are shown in blue. A single silver stream runs from them through a brass valve: the shunt, whose valve design is what the authors compared.",
     "alt": "AI-generated oil-style image of a child's head in profile with bright blue ventricles and a silver stream running down through a brass valve.",
-    "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/002-gravitational-valves-children/01-art.jpg",
+    "image": "https://dr-goldman.github.io/gallery/002-gravitational-valves-children/01-art.jpg?v=6ccf4a2ebee2",
     "width": 1080,
     "height": 1350,
     "credit": "AI-generated art"
@@ -1457,7 +1457,7 @@
    "summary": "The authors set out to assess the safety and effectiveness of gravitational valves compared with other adjustable valves.\n\nThey retrospectively reviewed all children who consecutively received a programmable shunt with or without a gravitational unit (GU) from January 2017 to December 2024.\n\nGroup A: 57 children with a GU (mean age 4.5 years, mean follow-up 4.1 years)\nGroup B: 60 children with other programmable or fixed valves (6.2 years, mean follow-up 4.6 years)\n\nNo statistical differences between the groups in:\n- Demographics and types of hydrocephalus\n- Adjustment problems\n- Shunt malfunction: 14% vs 18%\n- Valve blockage: 5% vs 0\n\nSignificant differences:\n- Time to shunt malfunction: 21 vs 16 months\n- Additional surgeries: 3.5% vs 16.5%\n- Control of overdrainage: 95% vs 82%\n- Need for adjustments after MRI: 0 vs 11 children\n\nThe authors conclude that programmable valves are reliable and effective. Although burdened by a higher risk of blockage, valves with a GU offer a longer survival time, a higher control of overdrainage, and a lower risk of additional surgeries. The rate of shunt malfunction is not affected by the type of valve.",
    "slides": [
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/002-gravitational-valves-children/02-title.jpg",
+     "image": "https://dr-goldman.github.io/gallery/002-gravitational-valves-children/02-title.jpg?v=773fd9da1241",
      "kind": "title-page",
      "alt": "Title page of the paper in Pediatric Neurosurgery.",
      "credit": "© The Author(s) 2026. Published by S. Karger AG",
@@ -1466,7 +1466,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/002-gravitational-valves-children/03-gravitational-unit.jpg",
+     "image": "https://dr-goldman.github.io/gallery/002-gravitational-valves-children/03-gravitational-unit.jpg?v=f0f9580aea3e",
      "kind": "figure",
      "alt": "How a gravitational valve works: cross-section, lying position and upright position.",
      "credit": "Adapted from Poca MA, Gandara DF, Rosas K, et al. J Clin Med 2021;10(2):246",
@@ -1476,7 +1476,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@043df676a1df0af325d66855b26c7ffac91f32b7/queue/002-gravitational-valves-children/04-findings.jpg",
+     "image": "https://dr-goldman.github.io/gallery/002-gravitational-valves-children/04-findings.jpg?v=7d9ef98cbcad",
      "kind": "infographic",
      "alt": "Table of key findings, gravitational versus other valves: time to shunt malfunction 21 vs 16 months; additional surgeries 3.5% vs 16.5%; control of overdrainage 95% vs 82%; adjusted after MRI 0 vs 11 children; valve blockage 5% vs 0, not significant.",
      "credit": "Summary slide, sources cited on the slide",
