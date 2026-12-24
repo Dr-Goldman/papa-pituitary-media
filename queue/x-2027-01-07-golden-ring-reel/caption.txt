@@ -1,0 +1,24 @@
+Cover art: "The golden ring"
+The posterior fossa in cross-section, closing to a tight golden ring: the ring is foramen magnum stenosis, the factor most strongly associated with raised intracranial pressure, and the cerebellar tonsil pressed into it is tonsillar herniation.
+
+Origins of Raised Intracranial Pressure in FGFR2-Related Craniosynostoses. New in Neurosurgery.
+
+The authors write that raised intracranial pressure (ICP) is a major clinical concern in fibroblast growth factor receptor 2 (FGFR2)-related craniosynostoses, and that it is largely unknown how genetics, posterior fossa volume, foramen magnum stenosis, and jugular foramina stenosis contribute to its occurrence.
+
+Methods:
+- Patients with FGFR2-related craniosynostosis with available digital CT scans and MRI, treated between 2007 and 2019 at Hôpital Necker-Enfants Malades, and age-matched controls
+- 92 included: 48 with Crouzon/Pfeiffer syndrome, 8 with Apert syndrome, and 36 controls
+- Raised ICP defined by considering clinical symptoms, radiological signs, and papilledema
+- Posterior fossa volume, foramen magnum stenosis, and jugular foramina stenosis quantified after segmentation
+
+Results:
+- 77% of the patients had raised ICP, 14% obstructive hydrocephalus, 46% tonsillar herniation, and 7% cloverleaf skull
+- Raised ICP was most strongly associated with foramen magnum stenosis (P = .008)
+- Foramen magnum stenosis, jugular foramina stenosis on the left side, and small posterior fossa volume were associated with raised ICP and cysteine changes (P = .02) or Ala391Glu mutations (P = .017)
+
+The authors conclude that foramen magnum stenosis is strongly associated with raised ICP when added factors such as venous hypertension due to jugular foramina stenosis or craniocerebellar disproportion are present, and that cysteine changes and Ala391Glu mutations seem to constitute risk factors.
+
+Lif H, Benichi S, Levy R, et al. Neurosurgery. Published online December 17, 2026.
+DOI: https://doi.org/10.1227/neu.0000000000004312
+
+#Neurosurgery #Craniosynostosis #PediatricNeurosurgery #AiArt
