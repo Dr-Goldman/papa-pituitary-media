@@ -3,11 +3,11 @@
 Publish an approved Papa Pituitary carousel to Instagram.
 
 Run it from a post folder, e.g.
-    python3 papa_post.py ~/Downloads/papa-pituitary/gravitational-valves-children
+    python3 papa_post.py ~/papa-pituitary/gravitational-valves-children
 
 The folder must contain numbered slides (01-*.jpg, 02-*.jpg, ...) and caption.txt.
 
-Config lives in ~/Downloads/papa-pituitary/config.json:
+Config lives in ~/papa-pituitary/config.json:
     {
       "media_repo": "YOUR-GITHUB-USERNAME/papa-pituitary-media",
       "media_branch": "main",
@@ -15,7 +15,7 @@ Config lives in ~/Downloads/papa-pituitary/config.json:
       "ig_user_id": "17841451163805413"
     }
 
-The access token lives in ~/Downloads/papa-pituitary/token.txt and is never printed.
+The access token lives in ~/papa-pituitary/token.txt and is never printed.
 """
 
 import json
@@ -29,7 +29,7 @@ import urllib.parse
 import urllib.request
 
 HOME = os.path.expanduser("~")
-CONF_DIR = os.path.join(HOME, "Downloads", "papa-pituitary")
+CONF_DIR = os.path.join(HOME, "papa-pituitary")
 TOKEN_PATH = os.path.join(CONF_DIR, "token.txt")
 CONF_PATH = os.path.join(CONF_DIR, "config.json")
 CLONE_PATH = os.path.join(CONF_DIR, "media")

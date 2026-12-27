@@ -1,11 +1,12 @@
 #!/bin/bash
 # Installs the Papa Pituitary auto-poster on this Mac (Tue/Wed/Fri 12:00 local time).
 set -e
-D="$HOME/Downloads/papa-pituitary"
+D="$HOME/papa-pituitary"
 REPO="$D/media"
 mkdir -p "$D"
 if [ ! -d "$REPO/.git" ]; then git clone --depth 1 https://github.com/Dr-Goldman/papa-pituitary-media.git "$REPO"; else git -C "$REPO" fetch --depth 1 origin main && git -C "$REPO" reset --hard origin/main; fi
-cp "$REPO/tools/papa_post.py" "$REPO/tools/papa_scheduler.py" "$D/"
+cp "$REPO/tools/papa_post.py" "$REPO/tools/papa_scheduler.py" "$REPO/tools/papa_x.py" "$REPO/tools/x-login.command" "$D/"
+chmod +x "$D/x-login.command"
 PY=$(command -v python3)
 PLIST="$HOME/Library/LaunchAgents/com.papapituitary.scheduler.plist"
 mkdir -p "$HOME/Library/LaunchAgents"
