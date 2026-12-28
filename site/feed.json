@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-27T19:42:14Z",
+ "updatedAt": "2026-12-28T03:42:11Z",
  "instagram": "https://www.instagram.com/matthew__goldman_md/",
  "pieces": [
   {
@@ -350,7 +350,7 @@
    ],
    "art": {
     "title": "The golden ring",
-    "represents": "The posterior fossa in cross-section, closing to a tight golden ring: the ring is foramen magnum stenosis, the factor most strongly associated with raised intracranial pressure, and the cerebellar tonsil pressed into it is tonsillar herniation.",
+    "represents": "Anatomy art: @petermlawrence. See more on his page.\nThe posterior fossa in cross-section, closing to a tight golden ring: the ring is foramen magnum stenosis, the factor most strongly associated with raised intracranial pressure, and the cerebellar tonsil pressed into it is tonsillar herniation.",
     "alt": "AI-generated oil-style image of a side-view cross-section of the brainstem and cerebellum, with the skull base closing to a tight golden ring around the top of the blue spinal cord and a cerebellar tonsil pressed into the ring.",
     "image": "https://dr-goldman.github.io/gallery/012-fgfr2-craniosynostosis-icp/01-art.jpg?v=111b31ee865f",
     "width": 1080,
@@ -414,12 +414,12 @@
      "nonCommercial": false
     },
     {
-     "image": "https://dr-goldman.github.io/gallery/012-fgfr2-craniosynostosis-icp/07-anatomy.jpg?v=276caa6246c9",
+     "image": "https://dr-goldman.github.io/gallery/012-fgfr2-craniosynostosis-icp/07-anatomy.jpg?v=ad8a94b0ac44",
      "kind": "explainer",
-     "alt": "Anatomy drawing of the skull base from above, with the foramen magnum and jugular foramen tinted blue and labeled.",
-     "credit": "Gray H. Anatomy of the Human Body, 20th ed. (1918), Fig. 193. Drawing: Henry Vandyke Carter. Cropped; blue tint and labels added.",
-     "license": "Public domain",
-     "noEdits": false,
+     "alt": "Anatomy drawing by Peter M. Lawrence of the skull base from above with its arteries, the foramen magnum and jugular foramen labeled.",
+     "credit": "Art: Peter M. Lawrence, MS, CMI. Instagram @petermlawrence. Shared with the artist’s permission. Labels added, after Gray’s Anatomy (1918), Fig. 193.",
+     "license": null,
+     "noEdits": true,
      "nonCommercial": false
     },
     {
