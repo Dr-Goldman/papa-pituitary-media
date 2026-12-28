@@ -1,8 +1,122 @@
 {
  "version": 1,
- "updatedAt": "2026-12-28T03:43:39Z",
+ "updatedAt": "2026-12-28T19:42:44Z",
  "instagram": "https://www.instagram.com/matthew__goldman_md/",
  "pieces": [
+  {
+   "slug": "brain-shift-tractography-glioma",
+   "postedAt": null,
+   "instagramUrl": null,
+   "topics": [
+    "Neuro-oncology",
+    "Glioma",
+    "Imaging"
+   ],
+   "art": {
+    "title": "Through the Ring",
+    "represents": "The blue ring is the intraoperative MRI. On one side the silver fibers are the IFOF on pre-operative tractography, on the other the gold fibers are the IFOF during surgery, and the step where they meet is the fiber shift.",
+    "alt": "AI-generated oil-style image of a transparent glass brain in side view passing through an upright glowing blue ring, with a fan of silver fibers on the front side and a fan of golden fibers on the back side that meet at a step near the ring.",
+    "image": "https://dr-goldman.github.io/gallery/017-brain-shift-tractography-glioma/01-art.jpg?v=eb71611044bb",
+    "width": 1080,
+    "height": 1350,
+    "credit": "AI-generated art"
+   },
+   "paper": {
+    "title": "The influence of brain shift on ioMRI-based tractography for the corticospinal tract and the inferior fronto-occipital fasciculus in human gliomas",
+    "authors": "Dahn J, Gebert P, Moritz I, et al.",
+    "journal": "Acta Neurochirurgica",
+    "year": 2026,
+    "doi": "10.1007/s00701-026-07048-2",
+    "license": "CC BY 4.0",
+    "url": "https://doi.org/10.1007/s00701-026-07048-2"
+   },
+   "summary": "The authors investigated how brain shift after glioma resection influences the accuracy of pre-operative tractography of the corticospinal tract (CST) and inferior fronto-occipital fasciculus (IFOF).\n\nMethods:\n- 141 patients, microsurgical glioma resection, 03/2017 to 05/2020\n- Pre- and intraoperative DTI-based tractography, fused to measure absolute 3D shift\n\nResults:\n- Mean total shift: CST 5.9 mm (SD 2.9), IFOF 7 mm (SD 4.4)\n- On bivariate analysis, head position and temporal lobe location were associated with larger shift of both tracts\n- IFOF shift also correlated with tumor volume, resected volume and craniotomy size, and inversely with distance to the resection cavity (r = -0.430, p ≤ .001)\n- On multivariable analysis, neither head position nor lobe could predict CST shift (p = .130); for the IFOF, only distance remained significant (p = .017)\n\nThe authors conclude that multiple factors influence extent and direction of intraoperative fiber shifts, and that these need to be considered when performing microsurgical glioma resections.",
+   "slides": [
+    {
+     "image": "https://dr-goldman.github.io/gallery/017-brain-shift-tractography-glioma/02-title.jpg?v=1efbf615699f",
+     "kind": "title-page",
+     "alt": "Title page of the paper in Acta Neurochirurgica.",
+     "credit": "Dahn J, et al. Acta Neurochirurgica 168:273 (2026)",
+     "license": "CC BY 4.0",
+     "noEdits": true,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/017-brain-shift-tractography-glioma/03-background.jpg?v=3b4fad2d63f9",
+     "kind": "infographic",
+     "alt": "Background: brain shifts occur naturally during surgical resection of brain tumors and can lead to spatial inaccuracies. The rationale for updating fiber tractography intra-operatively remains unclear. The aim: to investigate the influence of brain shift on the accuracy of pre-operatively acquired tractography of two tracts, and the extent and direction of tract distortion.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/017-brain-shift-tractography-glioma/04-anatomy-tracts.jpg?v=9e2e00b2ec6e",
+     "kind": "explainer",
+     "alt": "Anatomy: the inferior fronto-occipital fasciculus (IFOF) in side view, dorsal component in red and ventral component in blue, with quoted definitions of the IFOF and the corticospinal tract (CST). Sources cited on the slide.",
+     "credit": "Giampiccolo D, et al. Brain 2025;148:1507-1525, Fig. 6. Cropped.",
+     "creditUrl": "https://doi.org/10.1093/brain/awaf055",
+     "license": "CC BY 4.0",
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/017-brain-shift-tractography-glioma/05-methods.jpg?v=0ec4445fe3ce",
+     "kind": "infographic",
+     "alt": "Methods: 141 patients who underwent microsurgical glioma resection between 03/2017 and 05/2020, with pre- and intraoperative DTI-based deterministic tractography of the CST and IFOF. Tumor location: frontal 66, temporal 52, parietal 20, occipital 3.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/017-brain-shift-tractography-glioma/06-key-finding.jpg?v=57ce0d275c5f",
+     "kind": "infographic",
+     "alt": "Key finding: mean total shift was 5.9 mm (SD 2.9 mm) for the corticospinal tract and 7 mm (SD 4.4 mm) for the inferior fronto-occipital fasciculus. Displacements of over 2 cm were recorded. One patient was excluded from the CST analysis; in six cases, the IFOF could not be visualized.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/017-brain-shift-tractography-glioma/07-figs1-2.jpg?v=2eb47d6d2b6b",
+     "kind": "figure",
+     "alt": "Figures 1 and 2 from the paper: the CST in one patient, pre- (pink) and intraoperative (green), and the IFOF in one patient, pre- (orange) and intraoperative (blue).",
+     "credit": "Figures 1 and 2, Dahn J, et al. Acta Neurochirurgica (2026)",
+     "creditUrl": "https://doi.org/10.1007/s00701-026-07048-2",
+     "license": "CC BY 4.0",
+     "noEdits": true,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/017-brain-shift-tractography-glioma/08-direction.jpg?v=1728a8e85e2d",
+     "kind": "infographic",
+     "alt": "Results, direction of shift. CST: medial 99 (71%), lateral 36 (26%), neither 5 (3%); posterior 85 (61%), anterior 49 (35%), neither 6 (4%). IFOF: medial 81 (60%), lateral 39 (29%), neither 15 (11%); inferior 78 (58%), superior 46 (34%), neither 11 (8%).",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/017-brain-shift-tractography-glioma/09-factors.jpg?v=f59cd0600e16",
+     "kind": "infographic",
+     "alt": "Results, bivariate analysis. Head position: CST p = .024, IFOF p ≤ .001. Temporal lobe location: CST p = .017, IFOF p = .006. Pre-operative tumor volume: CST p = .545 (not significant), IFOF r = 0.189, p = .028. Resected tumor volume: CST p = .721 (not significant), IFOF r = 0.211, p = .014. Craniotomy size: CST p = .658 (not significant), IFOF r = 0.194, p = .024 as in the full text; the abstract prints p = .24. Distance to resection cavity: CST p = .726 (not significant), IFOF r = -0.430, p ≤ .001. Multivariable analysis: for the CST, neither head position nor lobe could predict shift (p = .130); for the IFOF, the only factor remaining significant was the distance between shift and resection cavity (p = .017).",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/017-brain-shift-tractography-glioma/10-conclusion.jpg?v=549fefcf6cff",
+     "kind": "infographic",
+     "alt": "The authors' conclusion and full citation.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    }
+   ]
+  },
   {
    "slug": "op-tics-dbs-tourette",
    "postedAt": null,
