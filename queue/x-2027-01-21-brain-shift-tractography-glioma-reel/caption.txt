@@ -1,0 +1,23 @@
+Cover art: "Through the Ring"
+The blue ring is the intraoperative MRI. On one side the silver fibers are the IFOF on pre-operative tractography, on the other the gold fibers are the IFOF during surgery, and the step where they meet is the fiber shift.
+
+The influence of brain shift on ioMRI-based tractography for the corticospinal tract and the inferior fronto-occipital fasciculus in human gliomas. New in Acta Neurochirurgica.
+
+The authors investigated how brain shift after glioma resection influences the accuracy of pre-operative tractography of the corticospinal tract (CST) and inferior fronto-occipital fasciculus (IFOF).
+
+Methods:
+- 141 patients, microsurgical glioma resection, 03/2017 to 05/2020
+- Pre- and intraoperative DTI-based tractography, fused to measure absolute 3D shift
+
+Results:
+- Mean total shift: CST 5.9 mm (SD 2.9), IFOF 7 mm (SD 4.4)
+- On bivariate analysis, head position and temporal lobe location were associated with larger shift of both tracts
+- IFOF shift also correlated with tumor volume, resected volume and craniotomy size, and inversely with distance to the resection cavity (r = -0.430, p ≤ .001)
+- On multivariable analysis, neither head position nor lobe could predict CST shift (p = .130); for the IFOF, only distance remained significant (p = .017)
+
+The authors conclude that multiple factors influence extent and direction of intraoperative fiber shifts, and that these need to be considered when performing microsurgical glioma resections.
+
+Dahn J, Gebert P, Moritz I, et al. Acta Neurochir. 2026;168:273.
+DOI: https://doi.org/10.1007/s00701-026-07048-2
+
+#Neurosurgery #Glioma #Tractography #AiArt
