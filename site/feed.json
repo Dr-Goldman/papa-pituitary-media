@@ -1,8 +1,100 @@
 {
  "version": 1,
- "updatedAt": "2026-12-28T19:42:44Z",
+ "updatedAt": "2026-12-29T19:42:45Z",
  "instagram": "https://www.instagram.com/matthew__goldman_md/",
  "pieces": [
+  {
+   "slug": "nsaid-craniotomy-ich",
+   "postedAt": null,
+   "instagramUrl": null,
+   "topics": [
+    "Craniotomy"
+   ],
+   "art": {
+    "title": "The Moon and the Tide",
+    "represents": "The moon is a tablet, early NSAID use after craniotomy, shining on a brain of stone. The red sea is intracranial hemorrhage, and its tide staying low on the beach is no statistically significant increase.",
+    "alt": "AI-generated oil-style image of a stone brain in side view standing on a rocky beach at night, under a full moon that is a round white tablet with a score line, with a dark red sea lying low behind the sand.",
+    "image": "https://dr-goldman.github.io/gallery/020-nsaid-craniotomy-ich/01-art.jpg?v=830486fc6f7f",
+    "width": 1080,
+    "height": 1350,
+    "credit": "AI-generated art"
+   },
+   "paper": {
+    "title": "Association Between Early Postoperative Nonsteroidal Anti-inflammatory Drug Use and Intracranial Hemorrhage Rates Following Elective Craniotomy Procedures: A Multi-institutional Propensity Score Matched Study",
+    "authors": "Singla A, Zeng WL, Briggs RG, et al.",
+    "journal": "Neurosurgery",
+    "year": 2026,
+    "doi": "10.1227/neu.0000000000004329",
+    "license": null,
+    "url": "https://doi.org/10.1227/neu.0000000000004329"
+   },
+   "summary": "The authors write that NSAIDs offer effective, opioid-sparing analgesia but remain underused in neurosurgical practice due to concerns regarding postoperative intracranial hemorrhage (ICH). They aimed to evaluate the safety of early postoperative NSAID use following elective craniotomies.\n\nMethods:\n- Retrospective cohort from the TriNetX database: adults (≥18 years) who underwent elective craniotomy procedures between 2016 and 2026\n- NSAID administration within 0 to 7 days following surgery vs no NSAID exposure during postoperative days 0 to 7\n- 1:1 propensity score matching, 4130 patients in each cohort\n- Primary outcome: ICH within 30 days of surgery\n\nResults:\n- ICH: 3.90% with early NSAID use vs 3.35% with no NSAID use (RR 1.16, 95% CI 0.93-1.46; P = .187, not significant)\n- Ketorolac vs no NSAIDs: 2.96% vs 3.32% (RR 0.89, 95% CI 0.61-1.29; P = .539, not significant)\n- Ketorolac vs other NSAIDs: 2.63% vs 3.15% (RR 0.84, 95% CI 0.55-1.26; P = .392, not significant)\n- Reoperation for postoperative hemorrhage was rare, with insufficient event counts to generate reliable risk estimates\n\nThe authors conclude that early postoperative NSAID use following craniotomy was not associated with a statistically significant increase in 30-day ICH in this large multi-institutional database study, and that these findings may help inform postoperative analgesic decision-making in appropriately selected adult patients.",
+   "slides": [
+    {
+     "image": "https://dr-goldman.github.io/gallery/020-nsaid-craniotomy-ich/02-title.jpg?v=9b9879829a07",
+     "kind": "title-page",
+     "alt": "Title page of the paper in Neurosurgery.",
+     "credit": "© Congress of Neurological Surgeons 2026. All rights reserved.",
+     "license": null,
+     "noEdits": true,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/020-nsaid-craniotomy-ich/03-background.jpg?v=e36f48d96e55",
+     "kind": "infographic",
+     "alt": "Background: postoperative pain following routine craniotomies is often managed with opioids despite their adverse effects and contribution to long-term dependence. NSAIDs offer effective, opioid-sparing analgesia, but remain underused in neurosurgical practice due to concerns regarding postoperative intracranial hemorrhage (ICH). The aim: to evaluate the safety of early postoperative NSAID use following elective craniotomies in a large, multi-institutional retrospective cohort.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/020-nsaid-craniotomy-ich/04-explainer-terms.jpg?v=ef6a12bfe541",
+     "kind": "explainer",
+     "alt": "Two terms behind this study: TriNetX and propensity score. Definitions quoted, sources cited on the slide.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/020-nsaid-craniotomy-ich/05-methods.jpg?v=6fd1f608627d",
+     "kind": "infographic",
+     "alt": "Methods: two matched cohorts, 4130 patients each. Adults (≥18 years) who underwent elective craniotomy procedures between 2016 and 2026, identified in the TriNetX database. NSAID administration within 0 to 7 days following surgery vs no NSAID exposure during postoperative days 0 to 7, with 1:1 propensity score matching. Primary outcome: ICH within 30 days of surgery. Secondary outcome: ICH requiring reoperation.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/020-nsaid-craniotomy-ich/06-key-finding.jpg?v=32ab2c7a3d95",
+     "kind": "infographic",
+     "alt": "Key finding: no statistically significant increase in 30-day ICH. ICH within 30 days of surgery was 3.90% with early NSAID use vs 3.35% with no NSAID use (RR 1.16, 95% CI, 0.93–1.46; P = .187, not significant).",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/020-nsaid-craniotomy-ich/07-ketorolac.jpg?v=75684bec83d3",
+     "kind": "infographic",
+     "alt": "Results, relative risk of ICH. Ketorolac vs no NSAIDs: 2.96% vs 3.32%, RR 0.89 (95% CI, 0.61–1.29; P = .539, not significant). Ketorolac vs other NSAIDs: 2.63% vs 3.15%, RR 0.84 (95% CI, 0.55–1.26; P = .392, not significant). Reoperation for postoperative hemorrhage was rare, resulting in insufficient event counts to generate reliable risk estimates.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/020-nsaid-craniotomy-ich/08-conclusion.jpg?v=5799a2a844de",
+     "kind": "infographic",
+     "alt": "The authors' conclusion and full citation.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    }
+   ]
+  },
   {
    "slug": "brain-shift-tractography-glioma",
    "postedAt": null,
@@ -1021,8 +1113,8 @@
   },
   {
    "slug": "vp-shunt-2000g-cutoff",
-   "postedAt": null,
-   "instagramUrl": null,
+   "postedAt": "2026-12-29",
+   "instagramUrl": "https://www.instagram.com/p/DhirJRvoPgb/",
    "topics": [
     "Hydrocephalus",
     "Pediatric"
