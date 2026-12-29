@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-29T19:42:45Z",
+ "updatedAt": "2026-12-29T23:42:23Z",
  "instagram": "https://www.instagram.com/matthew__goldman_md/",
  "pieces": [
   {
@@ -88,6 +88,198 @@
      "image": "https://dr-goldman.github.io/gallery/020-nsaid-craniotomy-ich/08-conclusion.jpg?v=5799a2a844de",
      "kind": "infographic",
      "alt": "The authors' conclusion and full citation.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    }
+   ]
+  },
+  {
+   "slug": "quiz-first-shunt",
+   "postedAt": null,
+   "instagramUrl": null,
+   "topics": [
+    "History",
+    "Hydrocephalus"
+   ],
+   "art": {
+    "title": "The Stream Out of the Canyon",
+    "represents": "The turquoise lakes are the brain's ventricles. The stream leaving the brain stands for the first permanent shunt, which drained them into a low pressure compartment.",
+    "alt": "AI-generated oil-style image of a coronal slice of the brain as a red desert canyon, with its ventricles as turquoise lakes and one stream running out of the brain to a pool outside.",
+    "image": "https://dr-goldman.github.io/gallery/019-quiz-first-shunt/01-art.jpg?v=28b26e596a9a",
+    "width": 1080,
+    "height": 1350,
+    "credit": "AI-generated art"
+   },
+   "paper": {
+    "title": "The scientific history of hydrocephalus and its treatment",
+    "authors": "Aschoff A, Kremer P, Hashemi B, Kunze S",
+    "journal": "Neurosurgical Review",
+    "year": 1999,
+    "doi": "10.1007/s101430050035",
+    "license": null,
+    "url": "https://doi.org/10.1007/s101430050035"
+   },
+   "summary": "In 1893, Mikulicz performed the first permanent ventriculo-subarachnoid-subgaleal shunt. It was simultaneously a ventriculostomy and a drainage into an extrathecal low pressure compartment.\n\nBefore it:\n• 10th century: evacuation of superficial intracranial fluid in hydrocephalic children was first described in detail by Abulkassim Al Zahrawi\n• 1744: LeCat published findings on a ventricular puncture\n• 1881: Wernicke inaugurated sterile ventricular puncture and external CSF drainage\n• 1891: serial lumbar punctures (Quincke)\n\nAfter it:\n• 1898 to 1925: lumboperitoneal, ventriculoperitoneal, -venous, -pleural and -ureteral shunts were invented, but had a high failure rate, in most cases due to insufficient implant materials\n• 1908: ventriculostomy without implants (Anton)\n• 1949: Nulsen and Spitz implanted a shunt successfully into the caval vein with a ball valve\n• Around 1960: the combined invention of artificial valves and silicone led to a worldwide therapeutic breakthrough",
+   "slides": [
+    {
+     "image": "https://dr-goldman.github.io/gallery/019-quiz-first-shunt/02-title.jpg?v=aee01a0f1656",
+     "kind": "title-page",
+     "alt": "Title page of the paper in Neurosurgical Review.",
+     "credit": "© 1999 Springer-Verlag Heidelberg",
+     "license": null,
+     "noEdits": true,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/019-quiz-first-shunt/03-before.jpg?v=61beddcf2ab7",
+     "kind": "infographic",
+     "alt": "Hydrocephalus before the first permanent shunt: a timeline from antiquity through the 10th century, 1744 and 1881 to serial lumbar punctures (Quincke) in 1891.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/019-quiz-first-shunt/04-1893.jpg?v=0579b96356d7",
+     "kind": "infographic",
+     "alt": "1893, with a portrait of Mikulicz: the first permanent ventriculo-subarachnoid-subgaleal shunt.",
+     "credit": "Portrait: Bibliothèque interuniversitaire de santé (Paris), CIPA0511",
+     "license": "Licence Ouverte 1.0",
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/019-quiz-first-shunt/05-how.jpg?v=07c46912de3f",
+     "kind": "explainer",
+     "alt": "Mikulicz's 1893 shunt was simultaneously a ventriculostomy and a drainage into an extrathecal low pressure compartment. Below, a labeled anatomy drawing of the ventricles in lateral and anterior views.",
+     "credit": "Blausen.com staff. Medical gallery of Blausen Medical 2014. WikiJournal of Medicine 1(2):10",
+     "license": "CC BY 3.0",
+     "noEdits": false,
+     "nonCommercial": false,
+     "creditUrl": "https://doi.org/10.15347/wjm/2014.010"
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/019-quiz-first-shunt/06-theatre.jpg?v=1acb09cf5324",
+     "kind": "figure",
+     "alt": "Photograph of Mikulicz in the operating theatre at the University of Breslau, 1899. The photo is not of the shunt operation.",
+     "credit": "Photographer unknown, via Wikimedia Commons. In Hiki S, Hiki Y. Langenbeck's Archives of Surgery (2005), Fig. 1",
+     "license": "Public domain",
+     "noEdits": false,
+     "nonCommercial": false,
+     "creditUrl": "https://doi.org/10.1007/s00423-005-0550-y"
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/019-quiz-first-shunt/07-after.jpg?v=90ace3cbc257",
+     "kind": "infographic",
+     "alt": "After Mikulicz: a timeline from the new shunts of 1898 to 1925, through 1908, 1949 and 1955 to 1960, to the combined invention of artificial valves and silicone around 1960, which led to a worldwide therapeutic breakthrough.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    }
+   ]
+  },
+  {
+   "slug": "dandy-ventriculography-1918",
+   "postedAt": null,
+   "instagramUrl": null,
+   "topics": [
+    "History",
+    "Hydrocephalus",
+    "Imaging"
+   ],
+   "art": {
+    "title": "The Air Inside",
+    "represents": "The sky and clouds are air filling the lateral ventricle, the space Dandy made visible on X-ray. The blue brain around it stands for the brain tissue, blood and cerebrospinal fluid that X-rays passed through almost equally.",
+    "alt": "AI-generated oil-style image of a blue brain in side view against swirling dark blue, with its lateral ventricle open to a bright sky with white clouds.",
+    "image": "https://dr-goldman.github.io/gallery/018-dandy-ventriculography-1918/01-art.jpg?v=db54cdd2c0da",
+    "width": 1080,
+    "height": 1350,
+    "credit": "AI-generated art"
+   },
+   "paper": {
+    "title": "Ventriculography following the injection of air into the cerebral ventricles",
+    "authors": "Dandy WE",
+    "journal": "Annals of Surgery",
+    "year": 1918,
+    "doi": "10.1097/00000658-191807000-00002",
+    "license": "Public domain in the US",
+    "url": "https://doi.org/10.1097/00000658-191807000-00002"
+   },
+   "summary": "Walter E. Dandy wrote that in one hundred cases of brain tumor, the tumor cast a shadow on X-ray in only 6 per cent.\n\nSolutions and suspensions used in pyelography had been injected into the ventricles of dogs, \"but always with fatal results.\" So he turned to gas.\n\n🧠 The method: a small amount of fluid (20 c.c.) was aspirated and an equal quantity of air injected, repeated until all the fluid had been removed.\n\n📊 What he reported\n• Air injected at least twenty times, 40 to 300 c.c.\n• All in children, six months to twelve years of age\n• One reaction: a rise of temperature, nausea, vomiting and increased headache, quickly relieved after the air was released\n\n\"Invariably the lateral ventricle has been sharply outlined in the radiogram.\"\n\nDandy concluded that ventriculography \"is invaluable in internal hydrocephalus.\"\n\nA history of brain imaging (Kamal et al., Current Journal of Neurology, 2020) credits him as the first to perform ventriculography. It also quotes his caution that it was \"extremely dangerous if used inadvisably or incorrectly.\"",
+   "slides": [
+    {
+     "image": "https://dr-goldman.github.io/gallery/018-dandy-ventriculography-1918/02-title.jpg?v=c49698f240af",
+     "kind": "title-page",
+     "alt": "First page of the paper in Annals of Surgery, 1918.",
+     "credit": "Dandy WE. Annals of Surgery 68(1):5-11 (1918)",
+     "license": "Public domain in the US",
+     "noEdits": true,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/018-dandy-ventriculography-1918/03-problem.jpg?v=ca4e1eead0f3",
+     "kind": "infographic",
+     "alt": "The problem in 1918: in one hundred cases of brain tumor, “in only 6 per cent. of the cases did the tumor cast a shadow.” X-rays penetrate normal brain tissues, blood, cerebrospinal fluid and non-calcified tumor tissue “almost equally.”",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/018-dandy-ventriculography-1918/04-anatomy.jpg?v=a3e7964aa9f8",
+     "kind": "explainer",
+     "alt": "Anatomy drawing of the ventricles of the brain in lateral and anterior views, labeled, with a definition of hydrocephalus. Source cited on the slide.",
+     "credit": "Blausen.com staff. Medical gallery of Blausen Medical 2014. WikiJournal of Medicine 1(2):10",
+     "license": "CC BY 3.0",
+     "noEdits": false,
+     "nonCommercial": false,
+     "creditUrl": "https://doi.org/10.15347/wjm/2014.010"
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/018-dandy-ventriculography-1918/05-idea.jpg?v=319a6224a69a",
+     "kind": "infographic",
+     "alt": "The idea: solutions and suspensions used in pyelography were injected into the ventricles of dogs, “but always with fatal results.” Dandy: “it is but a step to the injection of gas into the cerebral ventricles.”",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/018-dandy-ventriculography-1918/06-method.jpg?v=54765b36b963",
+     "kind": "figure",
+     "alt": "The method, with Dandy's Figure 1: a small amount of fluid (20 c.c.) is aspirated and an equal quantity of air injected, repeated until all the fluid has been removed.",
+     "credit": "Figure 1, Dandy WE. Annals of Surgery (1918)",
+     "license": "Public domain in the US",
+     "noEdits": false,
+     "nonCommercial": false,
+     "creditUrl": "https://doi.org/10.1097/00000658-191807000-00002"
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/018-dandy-ventriculography-1918/07-fig8.jpg?v=ec5fdb942f6a",
+     "kind": "figure",
+     "alt": "Figure 8 from the paper: ventriculogram, lateral view, in a twelve-year-old patient with internal hydrocephalus. The light area inside the skull is the air in the ventricles.",
+     "credit": "Figure 8, upper picture, Dandy WE. Annals of Surgery (1918)",
+     "license": "Public domain in the US",
+     "noEdits": true,
+     "nonCommercial": false,
+     "creditUrl": "https://doi.org/10.1097/00000658-191807000-00002"
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/018-dandy-ventriculography-1918/08-results.jpg?v=f2289054bc27",
+     "kind": "infographic",
+     "alt": "Results: air was injected at least twenty times, 40 to 300 c.c., all in children six months to twelve years of age. One reaction: a rise of temperature, nausea, vomiting and increased headache, “quickly relieved after release of the air by a ventricular puncture.”",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/018-dandy-ventriculography-1918/09-conclusions.jpg?v=ceef168ad541",
+     "kind": "infographic",
+     "alt": "Dandy's conclusions, including that ventriculography “is invaluable in internal hydrocephalus,” and his caution that it was “extremely dangerous if used inadvisably or incorrectly,” quoted in Kamal H, et al. 2020.",
      "credit": "Summary slide, sources cited on the slide",
      "license": null,
      "noEdits": false,
