@@ -21,6 +21,10 @@ and doesn't count as the day's slot post. One JPEG = single-image post.
 Reels: a dated folder with "type": "reel" in post.json holds reel.mp4, an optional
 cover.jpg (9:16) and caption.txt instead of numbered slides.
 
+Collab posts: "collaborators": ["username", ...] (max 3) in any folder's post.json
+invites those accounts as co-authors when it posts. If Instagram refuses the
+invite, the post goes out without it.
+
 Pause all automatic posting: create ~/papa-pituitary/PAUSE
 Posted history: ~/papa-pituitary/posted.json   Log: scheduler.log
 
@@ -125,48 +129,91 @@ def check_account(conf, token):
     return name
 
 
-def publish(conf, token, urls, caption):
+def collaborators(name):
+    """Instagram usernames to invite as co-authors: "collaborators" in the folder's post.json (max 3)."""
+    try:
+        pj = os.path.join(pp.CLONE_PATH, "queue", name, "post.json")
+        raw = json.load(open(pj)).get("collaborators") or [] if os.path.exists(pj) else []
+        out = []
+        for u in raw:
+            u = str(u).strip().lstrip("@").lower()
+            if re.match(r"^[a-z0-9._]{1,30}$", u) and u != EXPECTED_USERNAME and u not in out:
+                out.append(u)
+        return out[:3]  # the API accepts at most 3 on creation
+    except Exception as e:
+        log("collab: could not read collaborators for %s (%s)" % (name, e))
+        return []
+
+
+def ready_container(conf, token, params, collabs, wait):
+    """Create a feed container and wait until it is ready, inviting collabs.
+
+    Nothing is public until media_publish, so if Instagram refuses the invite
+    (renamed account, collabs turned off...) it is safe to build the container
+    again without it: an invite problem must never cost the post its slot.
+    """
+    ig = str(conf["ig_user_id"])
+    if collabs:
+        try:
+            c = pp.graph(conf, token, "%s/media" % ig, dict(params, collaborators=json.dumps(collabs)), method="POST")
+            wait(c["id"])
+            log("collab: inviting %s" % ", ".join("@" + u for u in collabs))
+            return c["id"]
+        except (SystemExit, Exception) as e:
+            log("collab: invite refused for %s (%s); posting without it" % (", ".join(collabs), e))
+            notify("Collab invite failed; posting without it")
+    c = pp.graph(conf, token, "%s/media" % ig, params, method="POST")
+    wait(c["id"])
+    return c["id"]
+
+
+def permalink(conf, token, mid):
+    try:  # it is live now: a failed lookup must not make the next run post it again
+        return pp.graph(conf, token, mid, {"fields": "permalink"}).get("permalink", "")
+    except (SystemExit, Exception):
+        return ""
+
+
+def publish(conf, token, urls, caption, collabs=()):
     ig = str(conf["ig_user_id"])
     check_account(conf, token)
     if len(urls) == 1:  # single-image post (a carousel needs at least 2)
-        c = pp.graph(conf, token, "%s/media" % ig, {"image_url": urls[0], "caption": caption}, method="POST")
-        pp.wait_ready(conf, token, c["id"], "Image")
-        mid = pp.graph(conf, token, "%s/media_publish" % ig, {"creation_id": c["id"]}, method="POST")["id"]
-        return pp.graph(conf, token, mid, {"fields": "permalink"}).get("permalink", "")
+        cid = ready_container(conf, token, {"image_url": urls[0], "caption": caption}, collabs,
+                              lambda i: pp.wait_ready(conf, token, i, "Image"))
+        mid = pp.graph(conf, token, "%s/media_publish" % ig, {"creation_id": cid}, method="POST")["id"]
+        return permalink(conf, token, mid)
     kids = []
     for i, u in enumerate(urls, 1):
         r = pp.graph(conf, token, "%s/media" % ig, {"image_url": u, "is_carousel_item": "true"}, method="POST")
         pp.wait_ready(conf, token, r["id"], "Slide %d" % i)
         kids.append(r["id"])
-    parent = pp.graph(conf, token, "%s/media" % ig,
-                      {"media_type": "CAROUSEL", "children": ",".join(kids), "caption": caption}, method="POST")
-    pp.wait_ready(conf, token, parent["id"], "Carousel")
-    mid = pp.graph(conf, token, "%s/media_publish" % ig, {"creation_id": parent["id"]}, method="POST")["id"]
-    return pp.graph(conf, token, mid, {"fields": "permalink"}).get("permalink", "")
+    cid = ready_container(conf, token, {"media_type": "CAROUSEL", "children": ",".join(kids), "caption": caption},
+                          collabs, lambda i: pp.wait_ready(conf, token, i, "Carousel"))
+    mid = pp.graph(conf, token, "%s/media_publish" % ig, {"creation_id": cid}, method="POST")["id"]
+    return permalink(conf, token, mid)
 
 
-def publish_reel(conf, token, video_url, cover_url, caption):
+def publish_reel(conf, token, video_url, cover_url, caption, collabs=()):
     """Publish a Reel that also shows in the feed. Video processing can take minutes."""
     ig = str(conf["ig_user_id"])
     check_account(conf, token)
     params = {"media_type": "REELS", "video_url": video_url, "caption": caption, "share_to_feed": "true"}
     if cover_url:
         params["cover_url"] = cover_url
-    c = pp.graph(conf, token, "%s/media" % ig, params, method="POST")
-    for _ in range(60):
-        status = pp.graph(conf, token, c["id"], {"fields": "status_code"}).get("status_code")
-        if status == "FINISHED":
-            break
-        if status in ("ERROR", "EXPIRED"):
-            raise RuntimeError("Reel container ended as %s" % status)
-        time.sleep(10)
-    else:
+
+    def wait(cid):
+        for _ in range(60):
+            status = pp.graph(conf, token, cid, {"fields": "status_code"}).get("status_code")
+            if status == "FINISHED":
+                return
+            if status in ("ERROR", "EXPIRED"):
+                raise RuntimeError("Reel container ended as %s" % status)
+            time.sleep(10)
         raise RuntimeError("Reel never finished processing")
-    mid = pp.graph(conf, token, "%s/media_publish" % ig, {"creation_id": c["id"]}, method="POST")["id"]
-    try:  # it is live now: a failed permalink lookup must not make the next run post it again
-        return pp.graph(conf, token, mid, {"fields": "permalink"}).get("permalink", "")
-    except (SystemExit, Exception):
-        return ""
+
+    cid = ready_container(conf, token, params, collabs, wait)
+    mid = pp.graph(conf, token, "%s/media_publish" % ig, {"creation_id": cid}, method="POST")["id"]
+    return permalink(conf, token, mid)
 
 
 def x_post(conf, name):
@@ -307,9 +354,9 @@ def extra():
     check_urls(urls)
     try:
         if urls[0].split("?")[0].endswith(".mp4"):
-            link = publish_reel(conf, token, urls[0], urls[1] if len(urls) > 1 else None, caption)
+            link = publish_reel(conf, token, urls[0], urls[1] if len(urls) > 1 else None, caption, collaborators(name))
         else:
-            link = publish(conf, token, urls, caption)
+            link = publish(conf, token, urls, caption, collaborators(name))
     except (SystemExit, RuntimeError) as e:
         if isinstance(e, RuntimeError): log(str(e))
         log("FAILED dated post %s" % name); notify("Posting failed: %s" % name); return
@@ -349,13 +396,14 @@ def main():
     check_urls(urls)
     if mode == "--dry-run":
         log("account check: @%s" % check_account(conf, token))
-        log("dry run OK: next is %s, %d slides reachable" % (name, len(urls)))
+        log("dry run OK: next is %s, %d slides reachable, collab invites: %s"
+            % (name, len(urls), ", ".join("@" + u for u in collaborators(name)) or "none"))
         x_dry_run(conf, name); return
     if mode == "--now" and "--yes" not in sys.argv:
         if input("  Publish this now? [y/N] ").strip().lower() != "y":
             print("  Nothing posted."); return
     try:
-        link = publish(conf, token, urls, caption)
+        link = publish(conf, token, urls, caption, collaborators(name))
     except (SystemExit, RuntimeError) as e:
         if isinstance(e, RuntimeError): log(str(e))
         log("FAILED posting %s (see output above)" % name); notify("Posting failed: %s" % name); raise
