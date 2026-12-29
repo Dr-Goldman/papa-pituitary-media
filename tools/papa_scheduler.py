@@ -414,37 +414,64 @@ def stories():
     try:
         posted = load_posted()
         done = json.load(open(STORIES_POSTED)) if os.path.exists(STORIES_POSTED) else {}
-        todo = [n for n in sorted(posted) if n not in done]
+        todo = [n for n in sorted(posted) if n not in done or done[n].get("frame2") == "pending"]
         if not todo:
             return
         token, conf = pp.load_config()
         ig = str(conf["ig_user_id"])
         check_account(conf, token)
+
+        def img(fname):
+            return "https://raw.githubusercontent.com/%s/%s/stories/%s.jpg" % (
+                conf["media_repo"], conf["media_branch"], urllib.parse.quote(fname))
+
+        def share(url, label):
+            c = pp.graph(conf, token, "%s/media" % ig, {"media_type": "STORIES", "image_url": url}, method="POST")
+            pp.wait_ready(conf, token, c["id"], "Story %s" % label)
+            return pp.graph(conf, token, "%s/media_publish" % ig, {"creation_id": c["id"]}, method="POST")["id"]
+
+        def save():
+            json.dump(done, open(STORIES_POSTED, "w"), indent=2)
+
         shared = 0
         for name in todo:
             if shared >= STORIES_PER_RUN:
                 break
-            url = "https://raw.githubusercontent.com/%s/%s/stories/%s.jpg" % (
-                conf["media_repo"], conf["media_branch"], urllib.parse.quote(name))
-            try:
-                check_urls([url])
-            except Exception:
-                if name.startswith("x-"):  # art-only extras have no story image: don't retry them
-                    done[name] = {"date": time.strftime("%Y-%m-%d %H:%M"), "skipped": "no story image"}
-                    json.dump(done, open(STORIES_POSTED, "w"), indent=2)
-                else:
-                    log("story: no image yet for %s" % name)
-                continue
-            try:
-                c = pp.graph(conf, token, "%s/media" % ig, {"media_type": "STORIES", "image_url": url}, method="POST")
-                pp.wait_ready(conf, token, c["id"], "Story %s" % name)
-                sid = pp.graph(conf, token, "%s/media_publish" % ig, {"creation_id": c["id"]}, method="POST")["id"]
-            except (SystemExit, Exception) as e:
-                log("story: failed for %s (%s)" % (name, e))
-                break
-            done[name] = {"date": time.strftime("%Y-%m-%d %H:%M"), "story_id": sid}
-            json.dump(done, open(STORIES_POSTED, "w"), indent=2)
-            log("story: shared %s" % name); shared += 1
+            if name not in done:
+                url = img(name)
+                try:
+                    check_urls([url])
+                except Exception:
+                    if name.startswith("x-"):  # art-only extras have no story image: don't retry them
+                        done[name] = {"date": time.strftime("%Y-%m-%d %H:%M"), "skipped": "no story image"}
+                        save()
+                    else:
+                        log("story: no image yet for %s" % name)
+                    continue
+                # Optional second frame (e.g. a quiz answer): stories/<name>-2.jpg, shared right after.
+                try:
+                    check_urls([img(name + "-2")]); has2 = True
+                except Exception:
+                    has2 = False
+                try:
+                    sid = share(url, name)
+                except (SystemExit, Exception) as e:
+                    log("story: failed for %s (%s)" % (name, e))
+                    break
+                done[name] = {"date": time.strftime("%Y-%m-%d %H:%M"), "story_id": sid}
+                if has2:
+                    done[name]["frame2"] = "pending"
+                save()
+                log("story: shared %s" % name); shared += 1
+            if done[name].get("frame2") == "pending":
+                try:
+                    sid2 = share(img(name + "-2"), name + "-2")
+                except (SystemExit, Exception) as e:
+                    log("story: frame 2 failed for %s (%s); will retry frame 2 only" % (name, e))
+                    break
+                done[name]["frame2"] = sid2
+                save()
+                log("story: shared %s-2" % name)
         if shared:
             notify("Story shared: add it to the Research Art highlight")
     except (SystemExit, Exception) as e:
