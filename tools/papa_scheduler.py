@@ -153,15 +153,19 @@ def ready_container(conf, token, params, collabs, wait):
     again without it: an invite problem must never cost the post its slot.
     """
     ig = str(conf["ig_user_id"])
-    if collabs:
+    # One bad account refuses the whole list, so drop names from the end: list
+    # the author first in post.json and they are the last to lose the invite.
+    names = list(collabs)
+    while names:
         try:
-            c = pp.graph(conf, token, "%s/media" % ig, dict(params, collaborators=json.dumps(collabs)), method="POST")
+            c = pp.graph(conf, token, "%s/media" % ig, dict(params, collaborators=json.dumps(names)), method="POST")
             wait(c["id"])
-            log("collab: inviting %s" % ", ".join("@" + u for u in collabs))
+            log("collab: inviting %s" % ", ".join("@" + u for u in names))
             return c["id"]
         except (SystemExit, Exception) as e:
-            log("collab: invite refused for %s (%s); posting without it" % (", ".join(collabs), e))
-            notify("Collab invite failed; posting without it")
+            log("collab: invite refused for %s (%s)" % (", ".join(names), e))
+            names.pop()
+            notify("Collab invite failed; trying %s" % (", ".join(names) or "without it"))
     c = pp.graph(conf, token, "%s/media" % ig, params, method="POST")
     wait(c["id"])
     return c["id"]
