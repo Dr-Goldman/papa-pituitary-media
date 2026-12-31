@@ -2,11 +2,7 @@
   "post_on": "2027-01-25",
   "time": "12:00",
   "not_before": "2027-01-25",
-  "type": "reel",
+  "type": "story",
   "video_url": "https://cdn.jsdelivr.net/gh/Dr-Goldman/papa-pituitary-media@4c90db6e58ccd39a3ac549238b65a7bd812212fa/thinkers-avm-gkrs.mp4",
-  "video_bytes": 17193088,
-  "collaborators": [
-    "computational_neurosurgery",
-    "pittneurosurgery"
-  ]
+  "video_bytes": 17193088
 }
