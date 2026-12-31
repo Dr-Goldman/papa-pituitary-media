@@ -1,8 +1,340 @@
 {
  "version": 1,
- "updatedAt": "2026-12-30T19:42:24Z",
+ "updatedAt": "2026-12-31T19:43:56Z",
  "instagram": "https://www.instagram.com/matthew__goldman_md/",
  "pieces": [
+  {
+   "slug": "corticospinal-tract-dbs-motor-contractions",
+   "postedAt": null,
+   "instagramUrl": null,
+   "topics": [
+    "Functional",
+    "Deep brain stimulation"
+   ],
+   "art": {
+    "title": "The Lantern Keeper",
+    "represents": "The lantern is stimulation of the subthalamic nucleus, and the turquoise river beside it is the corticospinal tract. The keeper shades the river side: the model is meant to help avoid stimulation spreading into those motor fibers, which causes contractions.",
+    "alt": "AI-generated oil-style image of a coronal section of the brain and brainstem in dark green and gold at night, with a turquoise river running down each side and a tiny figure in a hat holding a glowing lantern beside one of them.",
+    "image": "https://dr-goldman.github.io/gallery/023-corticospinal-tract-dbs-motor-contractions/01-art.jpg?v=6202601a3bec",
+    "width": 1080,
+    "height": 1350,
+    "credit": "AI-generated art"
+   },
+   "paper": {
+    "title": "Biophysical modeling of corticospinal tract activation predicts motor contractions in subthalamic deep brain stimulation",
+    "authors": "Roediger J, Butenko K, Krämer AP, et al.",
+    "journal": "npj Digital Medicine",
+    "year": 2026,
+    "doi": "10.1038/s41746-026-03640-z",
+    "license": "CC BY 4.0",
+    "url": "https://doi.org/10.1038/s41746-026-03640-z"
+   },
+   "summary": "Stimulation-induced motor contractions are among the most common dose-limiting side effects in subthalamic nucleus deep brain stimulation (DBS) for Parkinson’s disease, yet no quantitative models exist to predict their occurrence from imaging data.\n\n🧠 The study: a single-center model combining pathway activation modeling of the corticospinal and corticobulbar tracts with a data-driven prediction framework. Cross-validated in 42 patients (352 intraoperative sites) and a postoperative sub-cohort of 11 (176 contacts).\n\n📊 Results\n• Among directional segments at the same electrode level, it identified the lowest contraction threshold with 86% accuracy and the highest with 66% (chance 44%; p ≤ 0.001)\n• It explained 32–38% of the variance in observed thresholds\n• Posterolateral segments of the internal capsule’s posterior limb carried the largest predictive weights\n\nThe authors conclude that the results support its potential value for side-effect avoidance in postoperative DBS programming. The framework is openly available as a research tool; multicenter validation will be necessary.",
+   "slides": [
+    {
+     "image": "https://dr-goldman.github.io/gallery/023-corticospinal-tract-dbs-motor-contractions/02-title.jpg?v=f0e6e01c25d3",
+     "kind": "title-page",
+     "alt": "Title page of the paper in npj Digital Medicine.",
+     "credit": "Roediger J, et al. npj Digital Medicine 9:1076 (2026)",
+     "license": "CC BY 4.0",
+     "noEdits": true,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/023-corticospinal-tract-dbs-motor-contractions/03-background.jpg?v=b9d1a9331d32",
+     "kind": "infographic",
+     "alt": "Background: stimulation-induced motor contractions are among the most common dose-limiting side effects in subthalamic nucleus deep brain stimulation (DBS) for Parkinson's disease. No quantitative models exist to predict their occurrence from imaging data. The authors combined pathway activation modeling of the corticospinal and corticobulbar tracts with a data-driven prediction framework.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/023-corticospinal-tract-dbs-motor-contractions/04-anatomy.jpg?v=7fa9fbffccb9",
+     "kind": "explainer",
+     "alt": "Anatomy: DBS electrodes beside the posterior limb of the internal capsule (PLIC), and an axial cross-section through the PLIC in ten segments next to the subthalamic nucleus (STN). Co-stimulation of the corticospinal and corticobulbar fiber tracts leads to tonic muscle contractions on the opposite side of the body.",
+     "credit": "Roediger J, et al. npj Digital Medicine (2026), Fig. 1a. Cropped.",
+     "license": "CC BY 4.0",
+     "noEdits": false,
+     "nonCommercial": false,
+     "creditUrl": "https://doi.org/10.1038/s41746-026-03640-z"
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/023-corticospinal-tract-dbs-motor-contractions/05-explainer-terms.jpg?v=4d147d765c76",
+     "kind": "explainer",
+     "alt": "Four terms to know: deep brain stimulation (DBS), corticospinal tract, motor contraction threshold and directional lead. Sources cited on the slide.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/023-corticospinal-tract-dbs-motor-contractions/06-model-methods.jpg?v=f2fdfd4d2f01",
+     "kind": "infographic",
+     "alt": "How the model works: an intraoperative cohort of 42 patients (352 stimulation sites), 11 of them in a postoperative sub-cohort (176 contacts). Three steps: simulate the share of fibers activated in each of ten PLIC segments, predict the probability of a motor contraction, and test with leave-one-patient-out cross-validation at a single center.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/023-corticospinal-tract-dbs-motor-contractions/07-fig1.jpg?v=2a22dbff5898",
+     "kind": "figure",
+     "alt": "Figure 1 from the paper: the modeling and prediction framework.",
+     "credit": "Figure 1, Roediger J, et al. npj Digital Medicine (2026)",
+     "license": "CC BY 4.0",
+     "noEdits": true,
+     "nonCommercial": false,
+     "creditUrl": "https://doi.org/10.1038/s41746-026-03640-z"
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/023-corticospinal-tract-dbs-motor-contractions/08-key-finding.jpg?v=845aee903d97",
+     "kind": "infographic",
+     "alt": "Key finding: among three segments on the same level, the lowest contraction threshold was correctly identified in 86% (chance 44%, p < 0.001) and the highest in 66% (chance 44%, p = 0.001). Among all eight contacts of a lead: lowest 55% (chance 18%, p < 0.001), highest 45% (chance 17%, p = 0.002). Two of eight comparisons were not significant: level with the lowest threshold (45%, chance 28%, p = 0.055) and highest-threshold contact among the six directional contacts (32%, chance 21%, p = 0.16). 22 leads in 11 patients.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/023-corticospinal-tract-dbs-motor-contractions/09-results-anatomy.jpg?v=d0ea71db0b61",
+     "kind": "infographic",
+     "alt": "Results: the model explained 31.6% (95% CI 20.3 to 42.7) of the variance in contraction thresholds at intraoperative sites and 38.3% (95% CI 9.3 to 60.7) at postoperative contacts. The posterolateral segments of the PLIC were most predictive, with model weights peaking at segments VIII and IX of ten. At the mean contraction threshold (3.3 mA), fiber recruitment peaked at 25% in segment II and declined to 1% in segment X. Treating the PLIC as one whole structure explained essentially none of the variance.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/023-corticospinal-tract-dbs-motor-contractions/10-conclusion.jpg?v=364d575fc57f",
+     "kind": "infographic",
+     "alt": "The authors' conclusion and full citation.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    }
+   ]
+  },
+  {
+   "slug": "penfield-boldrey-homunculus-1937",
+   "postedAt": null,
+   "instagramUrl": null,
+   "topics": [
+    "History",
+    "Functional"
+   ],
+   "art": {
+    "title": "Lights Along the Sulcus",
+    "represents": "The brain is dark except along the central sulcus. There the lights form a foot, a hand, a face and a tongue, the order from top to bottom in which the stimulation maps placed the body.",
+    "alt": "AI-generated oil-style image of a dark blue brain in side view on a near-black background, with golden lights along the central sulcus forming a foot, a hand, a face in profile and a mouth with its tongue out, from top to bottom.",
+    "image": "https://dr-goldman.github.io/gallery/022-penfield-boldrey-homunculus-1937/01-art.jpg?v=a63ef1bfb672",
+    "width": 1080,
+    "height": 1350,
+    "credit": "AI-generated art"
+   },
+   "paper": {
+    "title": "Somatic motor and sensory representation in the cerebral cortex of man as studied by electrical stimulation",
+    "authors": "Penfield W, Boldrey E",
+    "journal": "Brain",
+    "year": 1937,
+    "doi": "10.1093/brain/60.4.389",
+    "license": null,
+    "url": "https://doi.org/10.1093/brain/60.4.389"
+   },
+   "summary": "Wilder Penfield and Edwin Boldrey analysed the records of their patients, \"163 in all,\" in each of whom they had \"carried out electrical exploration of the cortex under local anæsthesia.\" Of the 163 operations, 126 \"proved to have records suitable for the present analysis.\"\n\n🧠 From two later histories of the paper\n• Stimulation served \"to delineate the appropriate area for subsequent surgical intervention\" (Schott, JNNP, 1993)\n• Awake patients reported the movements and touch sensations they felt (Catani, Brain, 2017)\n• 170 summary maps became one figure: the homunculus, or \"little man\" (Catani; Schott)\n• Lower limbs are generally located above the arm, hand and fingers, with face, mouth and tongue lower still (Catani)\n\n⚠️ What the figure hides (Catani)\n• The central sulcus \"was not a clear boundary between motor and somatosensory areas\"\n• Stimulation fields showed \"a clear degree of functional overlap\"\n\nPenfield and Jasper later wrote of homunculi: \"They are aids to memory, no more\" (quoted by Schott).\n\nCatani writes that the paper helped to establish direct cortical stimulation as an important method for functional mapping in neurosurgery.",
+   "slides": [
+    {
+     "image": "https://dr-goldman.github.io/gallery/022-penfield-boldrey-homunculus-1937/02-title.jpg?v=f93cd3fbd652",
+     "kind": "title-page",
+     "alt": "First page of the paper in Brain, 1937.",
+     "credit": "© Oxford University Press",
+     "license": null,
+     "noEdits": true,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/022-penfield-boldrey-homunculus-1937/03-study.jpg?v=d91d7be90059",
+     "kind": "infographic",
+     "alt": "The study: 163 patients, “upon each of whom we have carried out electrical exploration of the cortex under local anæsthesia.” Of the 163 operations with cortical stimulation, 126 “proved to have records suitable for the present analysis.” Below, a selection of the paper's topical headings.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/022-penfield-boldrey-homunculus-1937/04-method.jpg?v=4c6bf750bd03",
+     "kind": "infographic",
+     "alt": "How it was done, in four steps: stimulation before the surgery itself, awake patients' “verbal report of elicited movements and tactile sensation,” 170 summary maps, and one figure, a sensory and motor homunculus. Sources: Schott 1993 and Catani 2017.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/022-penfield-boldrey-homunculus-1937/05-anatomy.jpg?v=bb4ae1c7bd1d",
+     "kind": "explainer",
+     "alt": "Where the map sits: the central (Rolandic) sulcus, the precentral gyrus in front of it (motor cortex) and the postcentral gyrus behind it (somatosensory cortex). Lower limbs are generally located above the areas of the upper arm, hand and fingers, with the face, mouth and tongue lower still. Source: Catani 2017.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/022-penfield-boldrey-homunculus-1937/06-motor-maps.jpg?v=0b24793607b2",
+     "kind": "figure",
+     "alt": "Figure 2 from Catani 2017: the motor stimulations, redrawn from the 1937 data. Each colour is a body part; the panels show the area, the number of stimulations and the vertical length of each map along the central sulcus. The trunk had too few stimulations to measure.",
+     "credit": "Figure 2, Catani M. Brain 2017;140(11):3055-61",
+     "license": "CC BY 4.0",
+     "noEdits": true,
+     "nonCommercial": false,
+     "creditUrl": "https://doi.org/10.1093/brain/awx270"
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/022-penfield-boldrey-homunculus-1937/07-homunculus.jpg?v=67a8378a174f",
+     "kind": "figure",
+     "alt": "Figure 1 from Catani 2017: photographs of Wilder Penfield (left) and Edwin Boldrey (centre), and the homunculus from their 1937 paper (right).",
+     "credit": "Figure 1, Catani M. Brain 2017;140(11):3055-61",
+     "license": "CC BY 4.0",
+     "noEdits": true,
+     "nonCommercial": false,
+     "creditUrl": "https://doi.org/10.1093/brain/awx270"
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/022-penfield-boldrey-homunculus-1937/08-reading.jpg?v=671bdbc5f53b",
+     "kind": "infographic",
+     "alt": "Reading the figure: size was set by “the apparent perpendicular extent of representation of each part.” The cortex dedicated to a body part “is not proportional to its size but to the degree of innervation that the cortex receives from or sends to that body part.” The size of the tongue “was clearly exaggerated in the first homunculus.” Sources: Schott 1993 and Catani 2017.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/022-penfield-boldrey-homunculus-1937/09-caveats.jpg?v=594db533b4c5",
+     "kind": "infographic",
+     "alt": "What the figure hides: the central sulcus “was not a clear boundary between motor and somatosensory areas,” and the work showed “a clear degree of functional overlap between stimulation fields.” Penfield and Jasper, 1954, on later homunculi: “They are aids to memory, no more.” Sources: Catani 2017 and Schott 1993.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/022-penfield-boldrey-homunculus-1937/10-legacy.jpg?v=a86424a25d9b",
+     "kind": "infographic",
+     "alt": "What historians wrote about it: it helped to establish direct cortical stimulation “as an important method for functional mapping in neurosurgery” (Catani, 2017); “It was the first time pictorial means of illustrating cortical representation had been attempted” (Schott, 1993). With the full citation.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    }
+   ]
+  },
+  {
+   "slug": "endoscopic-photogrammetry-skull-base",
+   "postedAt": null,
+   "instagramUrl": null,
+   "topics": [
+    "Skull base",
+    "Imaging"
+   ],
+   "art": {
+    "title": "Surveying the Sella",
+    "represents": "The parasellar region, seen from the front, becomes a landscape: the pituitary is a pale lake between two crimson carotid arteries. The surveyors’ golden lines are the study’s measurements, taken directly on specimens and again on photogrammetric 3D models.",
+    "alt": "AI-generated oil-style image of the sella seen from the front as a rocky landscape at sunset: a pale oval lake between two curving red arteries, with six tiny surveyors stretching golden lines between golden markers.",
+    "image": "https://dr-goldman.github.io/gallery/021-endoscopic-photogrammetry-skull-base/01-art.jpg?v=b35bdfbba9d5",
+    "width": 1080,
+    "height": 1350,
+    "credit": "AI-generated art"
+   },
+   "paper": {
+    "title": "A Novel and Cost-Effective Technique for Quantitative Measurement of Endoscopic Photogrammetric Model",
+    "authors": "Piazza A, Bauman MMJ, Bellomo J, et al.",
+    "journal": "Operative Neurosurgery",
+    "year": 2026,
+    "doi": "10.1227/ons.0000000000001678",
+    "license": null,
+    "url": "https://doi.org/10.1227/ons.0000000000001678"
+   },
+   "summary": "Endoscopic endonasal approaches require precise evaluation of the area of exposure and the maneuverability each approach provides. Current methodologies primarily rely on CT scans and neuronavigation systems, which entail significant financial investment. The authors aimed to develop and validate a cost-effective alternative using an endoscopic photogrammetric model.\n\n🔬 The study\n• Six cadaveric specimens: photogrammetric measurements compared with direct measurements\n• Exposure area, angle of attack and surgical freedom then analyzed for 3 endoscopic approaches to the parasellar region: contralateral transmaxillary, single-nostril and double-nostril\n\n📊 The results\n• High level of concordance with direct cadaveric measurements: mean difference of 0.02 mm\n• Exposure area and maneuverability of the 3 approaches were congruent with existing literature derived using CT scans and neuronavigation systems\n\nThe authors conclude that performing direct measurements on 3D models might eliminate the necessity of expensive CT and neuronavigation systems for volumetric quantification.",
+   "slides": [
+    {
+     "image": "https://dr-goldman.github.io/gallery/021-endoscopic-photogrammetry-skull-base/02-title.jpg?v=c2aa44a5101e",
+     "kind": "title-page",
+     "alt": "Title page of the paper in Operative Neurosurgery.",
+     "credit": "© Congress of Neurological Surgeons 2025. All rights reserved.",
+     "license": null,
+     "noEdits": true,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/021-endoscopic-photogrammetry-skull-base/03-background.jpg?v=5ecdae962ffc",
+     "kind": "infographic",
+     "alt": "Background: endoscopic endonasal approaches require precise evaluation of the area of exposure and the maneuverability provided by each approach. Current methodologies primarily rely on CT scans and neuronavigation systems, which entail significant financial investment. The aim: to develop and validate an innovative, cost-effective methodology using an endoscopic photogrammetric model.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/021-endoscopic-photogrammetry-skull-base/04-explainer-terms.jpg?v=d6f5a54d1744",
+     "kind": "explainer",
+     "alt": "Two terms to know: photogrammetry and Bland-Altman analysis. Definitions quoted, sources cited on the slide.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/021-endoscopic-photogrammetry-skull-base/06-explainer-maneuverability.jpg?v=f50755a568c0",
+     "kind": "explainer",
+     "alt": "Two measures of maneuverability, angle of attack and surgical freedom, with a drawing from a different study (approaches to the foramen magnum) of a head in side view and the angles of attack from the front and the back.",
+     "credit": "Blue R, et al. Acta Neurochir (Wien) 2026;168, Fig. 3",
+     "license": "CC BY 4.0",
+     "noEdits": false,
+     "nonCommercial": false,
+     "creditUrl": "https://doi.org/10.1007/s00701-026-07039-3"
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/021-endoscopic-photogrammetry-skull-base/07-methods.jpg?v=4b94a325785e",
+     "kind": "infographic",
+     "alt": "Methods: 6 cadaveric specimens were used to compare endoscopic photogrammetric measurements with direct measurements. Exposure area, angle of attack and surgical freedom were then analyzed for three endoscopic approaches to the parasellar region: contralateral transmaxillary, single-nostril and double-nostril.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/021-endoscopic-photogrammetry-skull-base/08-key-finding.jpg?v=ad776dd435b6",
+     "kind": "infographic",
+     "alt": "Key finding: mean difference of 0.02 mm, photogrammetric vs direct measurements, a high level of concordance, as shown in the study's Bland-Altman plot.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/021-endoscopic-photogrammetry-skull-base/09-results.jpg?v=218dc7960a73",
+     "kind": "infographic",
+     "alt": "Results: the exposure area and maneuverability of the 3 endoscopic approaches, measured on endoscopic photogrammetric models, were congruent with existing literature derived using CT scans and neuronavigation systems.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/021-endoscopic-photogrammetry-skull-base/10-conclusion.jpg?v=00a19585b2ec",
+     "kind": "infographic",
+     "alt": "The authors' conclusion and full citation.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    }
+   ],
+   "leftOut": [
+    "05-anatomy-parasellar.jpg"
+   ]
+  },
   {
    "slug": "nsaid-craniotomy-ich",
    "postedAt": null,
