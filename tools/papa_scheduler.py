@@ -21,6 +21,9 @@ and doesn't count as the day's slot post. One JPEG = single-image post.
 Reels: a dated folder with "type": "reel" in post.json holds reel.mp4, an optional
 cover.jpg (9:16) and caption.txt instead of numbered slides.
 
+Video stories: video-stories/<name>/post.json {"post_on","time","type":"story","video_url",
+"video_bytes"} is shared as a STORY (never a feed post or Reel) at the extra run on that date.
+
 Collab posts: "collaborators": ["username", ...] (max 3) in any folder's post.json
 invites those accounts as co-authors when it posts. If Instagram refuses the
 invite, the post goes out without it.
@@ -351,6 +354,7 @@ def extra():
     token, conf = pp.load_config()
     posted = load_posted()
     pull(conf)
+    video_stories(conf, token)
     nxt = dated_post(conf, posted)
     if not nxt:
         return
@@ -528,6 +532,58 @@ def stories():
             notify("Story shared: add it to the Research Art highlight")
     except (SystemExit, Exception) as e:
         log("story: problem %s" % e)
+
+
+def video_stories(conf, token):
+    """Share a video as an Instagram STORY on its date (Dr Goldman, Dec 31: videos are stories only).
+
+    Folders live in the media repo's video-stories/<name>/ with post.json
+    {"post_on", "time", "type": "story", "video_url", "video_bytes"}. Shared at the
+    first extra run on post_on once "time" has passed, recorded in stories_posted.json
+    under the folder name. Never falls back to a feed post, a Reel or the cover image:
+    if the video link or the story fails, it is logged and retried at the next run
+    that same day. Never raises.
+    """
+    try:
+        vdir = os.path.join(pp.CLONE_PATH, "video-stories")
+        if not os.path.isdir(vdir):
+            return
+        today, now = time.strftime("%Y-%m-%d"), time.strftime("%H:%M")
+        done = json.load(open(STORIES_POSTED)) if os.path.exists(STORIES_POSTED) else {}
+        for name in sorted(os.listdir(vdir)):
+            pj = os.path.join(vdir, name, "post.json")
+            if name in done or not os.path.exists(pj):
+                continue
+            meta = json.load(open(pj))
+            if meta.get("type") != "story" or meta.get("post_on") != today or now < meta.get("time", "12:00"):
+                continue
+            url = pick_video_url([meta.get("video_url", "")], int(meta.get("video_bytes") or 0))
+            if not url:
+                log("video story %s: video link not usable; not posted" % name)
+                notify("Video story not posted: %s" % name); continue
+            ig = str(conf["ig_user_id"])
+            try:
+                check_account(conf, token)
+                c = pp.graph(conf, token, "%s/media" % ig, {"media_type": "STORIES", "video_url": url}, method="POST")
+                for _ in range(60):
+                    st = pp.graph(conf, token, c["id"], {"fields": "status_code"}).get("status_code")
+                    if st == "FINISHED":
+                        break
+                    if st in ("ERROR", "EXPIRED"):
+                        raise RuntimeError("video story container ended as %s" % st)
+                    time.sleep(10)
+                else:
+                    raise RuntimeError("video story never finished processing")
+                sid = pp.graph(conf, token, "%s/media_publish" % ig, {"creation_id": c["id"]}, method="POST")["id"]
+            except (SystemExit, Exception) as e:
+                log("video story %s: failed (%s); will retry at the next run today" % (name, e))
+                notify("Video story failed: %s" % name); continue
+            done = json.load(open(STORIES_POSTED)) if os.path.exists(STORIES_POSTED) else {}
+            done[name] = {"date": time.strftime("%Y-%m-%d %H:%M"), "story_id": sid, "kind": "video"}
+            json.dump(done, open(STORIES_POSTED, "w"), indent=2)
+            log("video story: shared %s" % name); notify("Video story shared: %s" % name)
+    except (SystemExit, Exception) as e:
+        log("video story: problem %s" % e)
 
 
 if __name__ == "__main__":
