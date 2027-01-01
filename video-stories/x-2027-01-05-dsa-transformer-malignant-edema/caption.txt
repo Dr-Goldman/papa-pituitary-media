@@ -1,0 +1,32 @@
+Cover art: "Two Panes of Glass"
+One pane holds the arterial phase of the angiogram, the other the capillary phase. The robot’s single beam crosses both, as the Transformer integrates the two to predict malignant cerebral edema.
+
+A multimodal transformer integrating arterial- and capillary-phase DSA for predicting malignant cerebral edema after mechanical thrombectomy
+New in European Journal of Radiology
+
+The authors developed and externally evaluated a multimodal Transformer that uses digital subtraction angiography (DSA), clinical variables and early postoperative CT findings to predict subsequent malignant cerebral edema (MCE), 24 hours after mechanical thrombectomy (MT).
+
+🧠 Methods
+• Retrospective, three centers
+• 469 MT-treated patients with anterior-circulation ischemic stroke, alive and MCE-free at 24 h
+• Training 257, internal validation 111, external test 101
+
+📊 Results
+• 80 patients (17.1%) developed subsequent MCE
+• External test: AUC 0.928 (95% CI 0.871-0.984), sensitivity 0.917, specificity 0.809
+• Higher AUC than the ACORNS grading scale (0.654; P < 0.001)
+• Not significantly different from conventional fusion (0.848; P = 0.115)
+• Onset-to-puncture time and baseline NIHSS were highlighted as key contributors
+
+The authors conclude that the Transformer “showed promise for identifying patients at high risk of subsequent MCE at the 24-hour postoperative reassessment.” Larger prospective studies are warranted.
+
+📄 Hu S, Wu R, Chen Y, et al. Eur J Radiol 2026;207:113440
+DOI: https://doi.org/10.1016/j.ejrad.2026.113440
+
+#AiArt #Stroke #Thrombectomy #Neuroradiology #DeepLearning
+---- X / Twitter ----
+
+A multimodal Transformer predicted malignant cerebral edema after thrombectomy: external-test AUC 0.928, vs 0.654 for ACORNS (P<0.001) and 0.848 for conventional fusion (not significant, P=0.115).
+
+Hu et al., Eur J Radiol 2026
+https://doi.org/10.1016/j.ejrad.2026.113440 #AiArt
