@@ -4,7 +4,7 @@ Papa Pituitary auto-poster. Runs on the Mac mini.
 
 Approved posts live in the public media repo under queue/<NNN-slug>/
 (numbered JPEG slides + caption.txt), pushed there by Claude after approval.
-At each slot (launchd: Tue/Wed/Fri 12:00 local) this script pulls the repo and
+At each slot (launchd: Tue/Wed/Fri 12:00 local, plus every day from the 12:10 extra job when DAILY) this script pulls the repo and
 publishes the oldest queued post that has not been posted yet. The mini needs
 no GitHub push access: slides are already public on raw.githubusercontent.com.
 
@@ -50,6 +50,7 @@ POSTED = os.path.join(pp.CONF_DIR, "posted.json")
 LOG = os.path.join(pp.CONF_DIR, "scheduler.log")
 PAUSE = os.path.join(pp.CONF_DIR, "PAUSE")
 X_POSTED = os.path.join(pp.CONF_DIR, "x_posted.json")
+DAILY = True  # regular slot every day (via the 12:10 extra job), not only Tue/Wed/Fri
 WINDOW = (11, 15)  # only auto-post between 11:00 and 14:59 local (covers a late wake)
 
 
@@ -590,7 +591,19 @@ if __name__ == "__main__":
     if "--ensure-agents" in sys.argv:
         ensure_extra_agent(); sys.exit(0)
     if "--extra" in sys.argv:
-        extra(); sys.exit(0)
+        extra()
+        # DAILY research posts (Dr Goldman, Jan 1 2027): the regular slot also runs from the
+        # 12:10 extra job, so every day gets one. On days the 12:00 job already posted, the
+        # "already posted today" guard skips it; skip_dates still holds history-post days.
+        if DAILY and datetime.datetime.now().hour == 12:
+            sys.argv.append("--scheduled")
+            try:
+                main()
+            except (SystemExit, Exception) as e:
+                log("daily slot (from extra run): %s" % e)
+            finally:
+                stories(); insights()
+        sys.exit(0)
     try:
         main()
     finally:
