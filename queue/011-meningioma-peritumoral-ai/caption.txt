@@ -20,7 +20,7 @@ The authors conclude that these findings support peritumoral MRI-based multimoda
 
 Ren L, Deng J, Wu T, et al. npj Digital Medicine 9, 1040 (2026). Open access (CC BY-NC-ND 4.0).
 DOI: https://doi.org/10.1038/s41746-026-03202-3
-Figure 1 unmodified. Explainer sources cited on slide 5.
+Figure 1 unmodified. Explainer sources cited on slide 6.
 
 #Neurosurgery #Meningioma #RadiationOncology #AiArt
 

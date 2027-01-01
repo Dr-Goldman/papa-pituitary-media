@@ -11,7 +11,7 @@ Methods:
 
 Results:
 - POD occurred in 22.3% (107/479) of the training cohort, 22.4% (36/161) of the internal test cohort and 24.8% (37/149) of the external validation cohort
-- Eleven preoperative factors were retained (listed on slide 6)
+- Eleven preoperative factors were retained (listed on slide 5)
 - The final stacking-based approach achieved an AUC of 0.835 (95% CI 0.760-0.902) in the internal test cohort and 0.821 (95% CI 0.738-0.892) in the external validation cohort
 - At the prespecified threshold of 0.158, sensitivity and specificity were 77.8% and 63.2% (internal test) and 83.8% and 67% (external validation)
 - Age and monocyte count contributed most strongly to individual risk estimates
@@ -20,7 +20,7 @@ The authors conclude that preoperative POD risk in patients with CSM can be stra
 
 Feng S, et al. JMIR Med Inform 2026;14:e93147. Open access (CC BY 4.0).
 DOI: https://doi.org/10.2196/93147
-Figures 1 and 6 unmodified. Explainer sources cited on slide 5.
+Figure 6 unmodified. Explainer sources on slides 5 and 7.
 
 #Neurosurgery #SpineSurgery #Delirium #AiArt
 

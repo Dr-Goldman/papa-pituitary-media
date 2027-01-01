@@ -21,7 +21,7 @@ The authors conclude that the approach enables more parsimonious predictive mode
 
 📄 Perez Claudio E, Horvat C, Taylor WM, et al. JMIR Med Inform 2026;14:e94523
 DOI: https://doi.org/10.2196/94523
-Figures 5 and 8: CC BY 4.0
+Figure 8: CC BY 4.0
 
 #AiArt #Neurosurgery #PICU #NeurocriticalCare #MachineLearning
 ---- X / Twitter ----
