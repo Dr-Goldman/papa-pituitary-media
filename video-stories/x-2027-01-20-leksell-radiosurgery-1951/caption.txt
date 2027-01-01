@@ -1,0 +1,38 @@
+Cover art: "The Scalpel at Rest"
+The unused scalpel stands for surgery without the knife. Above it, narrow beams pass through an unbroken glass skull and cross at one point deep in the brain, the principle of stereotactic radiosurgery.
+
+From the history of neurosurgery
+
+The stereotaxic method and radiosurgery of the brain
+Published in Acta Chirurgica Scandinavica, 1951
+
+Stereotactic radiosurgery "was first described by Leksell in Stockholm, Sweden in 1951" (Niranjan and Lunsford, Progress in Neurological Surgery, 2013).
+
+The 1951 paper has no public abstract, so this account comes from Lars Leksell himself, writing in 1983 (JNNP).
+
+🧠 The idea
+• His first stereotactic instrument put the target "in the centre of a semicircular arc"
+• That made it "easily adaptable for cross-firing of the target with narrow beams of radiation"
+• The first attempt was made in the early fifties, with X-rays
+• With a single heavy dose "it appeared possible to destroy any deep brain structure, without risk of bleeding or infection"
+
+A 2025 review adds that the initial device was "an orthovoltage X-ray tube affixed to Leksell's stereotactic frame" (Goulet et al., Current Oncology).
+
+📊 What followed (Leksell, 1983)
+• 1968: first stereotactic Gamma Unit, using Cobalt 60
+• 1968-1982: 762 patients, the largest group with arterio-venous malformations (204)
+
+Leksell called it "still surgery, albeit using another physical agent in place of the knife."
+
+📄 Leksell L. Acta Chir Scand 1951;102(4):316-9
+PubMed: https://pubmed.ncbi.nlm.nih.gov/14914373/
+Leksell 1983: doi.org/10.1136/jnnp.46.9.797
+Niranjan 2013: doi.org/10.1159/000341608
+Goulet 2025: doi.org/10.3390/curroncol32120656 (Fig. 1, CC BY 4.0)
+
+#AiArt #Neurosurgery #NeurosurgeryHistory #Radiosurgery #GammaKnife
+---- X / Twitter ----
+
+From the history of neurosurgery: stereotactic radiosurgery "was first described by Leksell in Stockholm, Sweden in 1951" (Niranjan and Lunsford, 2013). The first attempt used X-rays.
+
+https://pubmed.ncbi.nlm.nih.gov/14914373/ #AiArt
