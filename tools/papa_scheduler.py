@@ -51,6 +51,7 @@ LOG = os.path.join(pp.CONF_DIR, "scheduler.log")
 PAUSE = os.path.join(pp.CONF_DIR, "PAUSE")
 X_POSTED = os.path.join(pp.CONF_DIR, "x_posted.json")
 DAILY = True  # regular slot every day (via the 12:10 extra job), not only Tue/Wed/Fri
+# Second daily slot (Jan 1 2027): a dated folder with post.json time "17:00" posts at the 5 PM extra run.
 WINDOW = (11, 15)  # only auto-post between 11:00 and 14:59 local (covers a late wake)
 
 
@@ -373,6 +374,8 @@ def extra():
     posted[name] = {"date": time.strftime("%Y-%m-%d %H:%M"), "permalink": link, "kind": "dated"}
     json.dump(posted, open(POSTED, "w"), indent=2)
     log("posted dated %s %s" % (name, link)); notify("Posted: %s" % name)
+    if not name.startswith("x-"):  # a dated research post (e.g. the 5 PM second slot) gets its story now
+        stories()
 
 
 def main():
