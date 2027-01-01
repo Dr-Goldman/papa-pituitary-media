@@ -1,8 +1,1147 @@
 {
  "version": 1,
- "updatedAt": "2026-12-31T19:43:56Z",
+ "updatedAt": "2027-01-01T19:45:41Z",
  "instagram": "https://www.instagram.com/matthew__goldman_md/",
  "pieces": [
+  {
+   "slug": "focused-ultrasound-bbb-opening-ml-dmg",
+   "postedAt": null,
+   "instagramUrl": null,
+   "topics": [
+    "Glioma",
+    "Pediatric",
+    "Neuro-oncology",
+    "Artificial intelligence"
+   ],
+   "art": {
+    "title": "The Gate Opens",
+    "represents": "Inside a brain capillary, the ringing bubbles are microbubbles stirred by focused ultrasound. The gap in the wall is the blood-brain barrier opening, the gold is the drug passing through, and the white threads are the signals the model reads.",
+    "alt": "AI-generated oil-style image of the inside of a brain capillary with red blood cells and a cluster of clear bubbles ringed by fine waves, where a gap in the vessel wall lets golden particles pass out among pale branching cells, with thin white threads fanning across.",
+    "image": "https://dr-goldman.github.io/gallery/033-focused-ultrasound-bbb-opening-ml-dmg/01-art.jpg?v=f3889e8d4fcd",
+    "width": 1080,
+    "height": 1350,
+    "credit": "AI-generated art"
+   },
+   "paper": {
+    "title": "Development of Machine Learning Models Using Passive Acoustic Mapping and B-Mode Imaging to Assess and Predict Focused Ultrasound-Mediated Blood-Brain Barrier Opening in Pediatric Patients With Diffuse Midline Glioma",
+    "authors": "Tsitsos FN, Bae S, Jiménez-Gambín S, et al.",
+    "journal": "Advanced Science",
+    "year": 2026,
+    "doi": "10.1002/advs.79187",
+    "license": "CC BY 4.0",
+    "url": "https://doi.org/10.1002/advs.79187"
+   },
+   "summary": "Diffuse midline glioma is an aggressive pediatric brain cancer with no effective treatment, partly because the blood-brain barrier (BBB) limits drug delivery. Focused ultrasound can open the BBB, but confirming it relies on contrast-enhanced MRI, whose repeated use may cause toxicity.\n\n🧠 Methods\n• 27 sessions in pediatric patients, with panobinostat or etoposide\n• Ultrasound- and neuronavigation-derived metrics compared between successful and failed openings\n• Classifiers trained to predict success\n\n📊 Results\n• Cavitation was higher in successful sessions: harmonic 7.6x, ultraharmonic 17.7x, broadband 17.2x (p < 0.01)\n• Best model (5 inputs): 96% accuracy and AUC 0.99 for predicting successful opening (p < 0.001)\n• It was also correct on 4 unseen sessions, 2 from an Alzheimer's disease trial\n\nThe authors conclude that success can be predicted from ultrasound imaging alone, prior to MRI confirmation. They urge caution about large-scale generalizations until more data become available.",
+   "slides": [
+    {
+     "image": "https://dr-goldman.github.io/gallery/033-focused-ultrasound-bbb-opening-ml-dmg/02-title.jpg?v=5f044c13410b",
+     "kind": "title-page",
+     "alt": "Title page of the paper in Advanced Science.",
+     "credit": "Tsitsos FN, et al. Adv Sci 2026;e79187",
+     "license": "CC BY 4.0",
+     "noEdits": true,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/033-focused-ultrasound-bbb-opening-ml-dmg/03-background.jpg?v=ef1a434df051",
+     "kind": "infographic",
+     "alt": "Background: diffuse midline glioma (DMG) is an aggressive pediatric brain cancer with poor prognosis and no effective treatment, “partly because the blood-brain barrier (BBB) limits drug delivery.” Focused ultrasound can open the barrier non-invasively and increase local drug concentrations. Confirming that it opened relies on contrast-enhanced MRI, “whose repeated use may cause toxicity.” The question: can ultrasound data predict whether it opened, before the MRI?",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/033-focused-ultrasound-bbb-opening-ml-dmg/04-explainer.jpg?v=e72c8ded196a",
+     "kind": "explainer",
+     "alt": "How sound opens the barrier: microbubbles are injected, focused ultrasound makes them expand and contract, and the barrier opens for a time, so more drug can enter. Cavitation is the activity of the microbubbles; passive acoustic mapping (PAM) maps where it happens. Three MRI views show contrast enhancement after treatment in green to yellow.",
+     "credit": "Figure 1H, cropped. Tsitsos FN, et al. Adv Sci 2026;e79187",
+     "license": "CC BY 4.0",
+     "noEdits": false,
+     "nonCommercial": false,
+     "creditUrl": "https://doi.org/10.1002/advs.79187"
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/033-focused-ultrasound-bbb-opening-ml-dmg/05-methods.jpg?v=85ac2ab7d293",
+     "kind": "infographic",
+     "alt": "Methods: 27 treatment sessions with MRI confirmation in pediatric DMG patients. Two trials, each pairing focused ultrasound with a drug: panobinostat or etoposide. Three MRI views mark the selected target with a red dot in a representative case; each patient started with a single target spot in the cerebellum. Success meant BBB opening confirmed on contrast-enhanced T1-weighted MRI.",
+     "credit": "Figure 1D, cropped. Tsitsos FN, et al. Adv Sci 2026;e79187",
+     "license": "CC BY 4.0",
+     "noEdits": false,
+     "nonCommercial": false,
+     "creditUrl": "https://doi.org/10.1002/advs.79187"
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/033-focused-ultrasound-bbb-opening-ml-dmg/06-ai-inputs-and-outputs.jpg?v=e0fd89a79988",
+     "kind": "infographic",
+     "alt": "Inputs and outputs: 28 measurements tested from one treatment session, from microbubble maps, the ultrasound picture and simulations. Training data: sessions with a known MRI result, trained on 4 of 5 parts of the data and tested on the fifth, repeated 500 times. Output: the probability that the barrier opened, with 50% as the line between predicted failure and success.",
+     "credit": "Figure 1G, cropped. Tsitsos FN, et al. Adv Sci 2026;e79187",
+     "license": "CC BY 4.0",
+     "noEdits": false,
+     "nonCommercial": false,
+     "creditUrl": "https://doi.org/10.1002/advs.79187"
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/033-focused-ultrasound-bbb-opening-ml-dmg/07-ai-what-it-reads.jpg?v=bd8bc620891f",
+     "kind": "infographic",
+     "alt": "What the AI reads: a session as a row of numbers. 5 numbers feed the best model: PAM dose in focus, contact length, incidence angle, F-number and input pressure, each rescaled against the training data so that 0 is average. The example values are made up for illustration; they are not patient data and not from the paper.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/033-focused-ultrasound-bbb-opening-ml-dmg/08-ai-terms-at-a-glance.jpg?v=e434467ec30e",
+     "kind": "explainer",
+     "alt": "Four AI terms at a glance: logistic regression, 5-fold cross-validation, area under the ROC curve and permutation test. Sources cited on the slide.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/033-focused-ultrasound-bbb-opening-ml-dmg/09-key-finding.jpg?v=471353a6e40a",
+     "kind": "infographic",
+     "alt": "Key finding, predicting successful BBB opening, best model with 5 inputs, cross-validated predictions: 96% accuracy and an AUC of 0.99 (p < 0.001). AUC by number of inputs: 0.82 with 1, 0.91 with 2, 0.95 with 3, 0.96 with 4 and 0.99 with 5. Cavitation in successful vs failed sessions (p < 0.01): 7.6x higher harmonic, 17.7x ultraharmonic, 17.2x broadband. On four sessions the model had never seen it was correct in all four: two DMG sessions and two from an Alzheimer's disease trial.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/033-focused-ultrasound-bbb-opening-ml-dmg/10-conclusions-and-citation.jpg?v=d57df2f4b74d",
+     "kind": "infographic",
+     "alt": "The authors' conclusion, limits, disclosure and full citation.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    }
+   ]
+  },
+  {
+   "slug": "hematoma-expansion-radiomics",
+   "postedAt": null,
+   "instagramUrl": null,
+   "topics": [
+    "Vascular",
+    "Imaging",
+    "Artificial intelligence"
+   ],
+   "art": {
+    "title": "Reading the Shoreline",
+    "represents": "The crimson lake is the hematoma and the gold sand around it is the perihematomal region. The small robot is the machine-learning model, reading both for signs that the hemorrhage will expand.",
+    "alt": "AI-generated oil-style image of a brain in horizontal section as a pale island in a teal sea, with a crimson lake ringed by golden sand on one side and a small white robot sitting on its shore.",
+    "image": "https://dr-goldman.github.io/gallery/032-hematoma-expansion-radiomics/01-art.jpg?v=77a2777f0dc5",
+    "width": 1080,
+    "height": 1350,
+    "credit": "AI-generated art"
+   },
+   "paper": {
+    "title": "Machine learning-based hematoma and peri-hematoma radiomics for early prediction of hematoma expansion in spontaneous intracerebral hemorrhage: a dual-center comparative study",
+    "authors": "Kong L, Du F, Lu Z, et al.",
+    "journal": "Frontiers in Neurology",
+    "year": 2026,
+    "doi": "10.3389/fneur.2026.1989739",
+    "license": "CC BY 4.0",
+    "url": "https://doi.org/10.3389/fneur.2026.1989739"
+   },
+   "summary": "The authors tested radiomics from the hematoma and the region around it on non-contrast CT, and developed a machine-learning model for early hematoma expansion (HE).\n\n🧠 Methods\n• Retrospective, two centers, 540 patients with spontaneous ICH\n• Training 252, internal validation 108, external validation 180\n• HE: volume increase >6 mL and/or >33% on follow-up CT\n• Combined model: clinical and CT signs + hematoma + 6-mm perihematomal ring\n\n📊 Results\n• 170 of 540 patients (31.5%) developed HE\n• Combined model, external: AUC 0.906 (95% CI 0.856-0.956), sensitivity 78.43%, specificity 86.82%\n• Better than the clinical-radiological model (P < 0.001)\n• Not significantly better than hematoma (0.891; P = 0.459) or perihematomal (0.875; P = 0.204) radiomics alone\n\nThe authors conclude that “prospective multicenter validation and recalibration are required before clinical implementation.”",
+   "slides": [
+    {
+     "image": "https://dr-goldman.github.io/gallery/032-hematoma-expansion-radiomics/02-title.jpg?v=76c749949c36",
+     "kind": "title-page",
+     "alt": "Title page of the paper in Frontiers in Neurology.",
+     "credit": "Kong L, et al. Front Neurol 2026;17:1989739",
+     "license": "CC BY 4.0",
+     "noEdits": true,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/032-hematoma-expansion-radiomics/03-background-and-aim.jpg?v=ac9f1de793da",
+     "kind": "infographic",
+     "alt": "Background: early hematoma expansion (HE) is “a major determinant of poor outcome after spontaneous intracerebral hemorrhage (ICH), yet reliable non-invasive predictors remain limited.” Expansion was defined as hematoma volume up by more than 6 mL and/or more than 33% on the follow-up non-contrast CT. The aim: to test radiomics from the hematoma and the region around it, and develop a dual-center machine-learning model for early HE prediction.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/032-hematoma-expansion-radiomics/04-methods-and-cohort.jpg?v=166dd26be4a7",
+     "kind": "infographic",
+     "alt": "Methods: 540 patients with spontaneous ICH, August 2020 to December 2024. Training (Center 1) 252, internal validation (Center 1) 108, external validation (Center 2) 180. A baseline non-contrast CT within 6 hours of onset, and a follow-up CT within 24 hours after it. 170 of 540 patients (31.5%) expanded.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/032-hematoma-expansion-radiomics/05-ai-inputs-and-outputs.jpg?v=08a4e6fb31b3",
+     "kind": "infographic",
+     "alt": "Inputs and outputs: one non-contrast CT per patient, outlined by hand, plus 4 clinical and CT signs (Glasgow Coma Scale, blend sign, black hole sign, hematoma short-axis diameter). 107 features per region; 8 kept from the hematoma and 6 from the 6-mm ring. Training labels: 252 training patients. Output: the probability of early hematoma expansion for one patient, from the baseline CT.",
+     "credit": "Figure 1, cropped. Kong L, et al. Front Neurol 2026;17:1989739",
+     "license": "CC BY 4.0",
+     "noEdits": false,
+     "nonCommercial": false,
+     "creditUrl": "https://doi.org/10.3389/fneur.2026.1989739"
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/032-hematoma-expansion-radiomics/06-ai-what-it-reads.jpg?v=05467890f7cd",
+     "kind": "infographic",
+     "alt": "What the AI reads: a patient as a row of numbers. 540 patients, one row each; 3 probabilities, one from each base model; 1 final answer from a logistic regression that weighs the three. Six of the inputs are shown with example values made up for illustration; they are not patient data and not from the paper.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/032-hematoma-expansion-radiomics/07-ai-terms-at-a-glance.jpg?v=06f9ea67417a",
+     "kind": "explainer",
+     "alt": "Four AI terms at a glance: radiomics, LASSO, stacking and ROC AUC. Sources cited on the slide.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/032-hematoma-expansion-radiomics/08-figure-1-cc-by-4-0.jpg?v=194d0728947a",
+     "kind": "figure",
+     "alt": "Figure 1 from the paper: the study flowchart. Three base models each gave a probability, from clinical signs, the hematoma and the ring around it; a fourth model combined those three probabilities into one.",
+     "credit": "Figure 1, Kong L, et al. Front Neurol 2026;17:1989739",
+     "license": "CC BY 4.0",
+     "noEdits": true,
+     "nonCommercial": false,
+     "creditUrl": "https://doi.org/10.3389/fneur.2026.1989739"
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/032-hematoma-expansion-radiomics/09-key-finding.jpg?v=edc01882202a",
+     "kind": "infographic",
+     "alt": "Key finding, AUC for predicting hematoma expansion, external cohort, 180 patients: combined model 0.906 (95% CI 0.856–0.956); hematoma radiomics alone 0.891 (vs combined: P = 0.459, not significant); ring around the hematoma alone 0.875 (vs combined: P = 0.204, not significant); clinical and CT signs alone 0.773 (vs combined: P < 0.001). Combined model: sensitivity 78.43%, specificity 86.82%. With 51 expansion events in this cohort, the authors call these findings preliminary.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/032-hematoma-expansion-radiomics/10-conclusions-and-citation.jpg?v=9d63aad37f8c",
+     "kind": "infographic",
+     "alt": "The authors' conclusion and full citation.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    }
+   ]
+  },
+  {
+   "slug": "ai-holographic-ultrasound-residual-tumor",
+   "postedAt": null,
+   "instagramUrl": null,
+   "topics": [
+    "Neuro-oncology",
+    "Imaging",
+    "Artificial intelligence"
+   ],
+   "art": {
+    "title": "Through the Headset",
+    "represents": "The glowing green fragment is the tumor remnant, shown as a hologram through the headset. The pointer touching it is the test: could surgeons find what was left behind?",
+    "alt": "AI-generated oil-style image of a surgeon in a teal cap, mask and dark headset touching a pointer to a glowing green fragment at the edge of a cavity in a brain, against an orange background.",
+    "image": "https://dr-goldman.github.io/gallery/031-ai-holographic-ultrasound-residual-tumor/01-art.jpg?v=e4d7d19ba35e",
+    "width": 1080,
+    "height": 1350,
+    "credit": "AI-generated art"
+   },
+   "paper": {
+    "title": "AI-assisted holographic visualization of intraoperative ultrasound for residual tumor localization: a neurosurgical phantom study",
+    "authors": "Eggermont SJE, Klein Gunnewiek K, de Groot NT, et al.",
+    "journal": "Frontiers in Oncology",
+    "year": 2026,
+    "doi": "10.3389/fonc.2026.1952349",
+    "license": "CC BY 4.0",
+    "url": "https://doi.org/10.3389/fonc.2026.1952349"
+   },
+   "summary": "The authors combined navigated intraoperative ultrasound, AI tumor segmentation and a hologram (Apple Vision Pro) to locate residual tumor. This was tested on a phantom, not on patients.\n\n🧠 Methods\n• 3D-printed phantom based on the MRI of a two-year-old with a large right parieto-occipital brain tumor\n• nnU-Net trained on 26 scans of the phantom, tested on 5\n• Six neurosurgeons and two residents each located the remnant and traced its border\n• Feasibility set in advance: median errors below 5 mm\n\n📊 Results\n• 98% (63/64) of localizations within 5 mm of the tumor surface, 72% (46/64) inside the tumor\n• Border tracing: median mean surface distance 2.58 mm\n• Median HD95 for the border 5.60 mm, slightly above 5 mm\n• AI segmentation: median Dice 0.91 on test scans, 0.75 for the full system against CT\n\nThe authors conclude that the framework met its feasibility criteria “in a clinically relevant phantom model.” The phantom could not fully replicate tissue deformation, blood or brain shift, and they say clinical validation remains necessary.",
+   "slides": [
+    {
+     "image": "https://dr-goldman.github.io/gallery/031-ai-holographic-ultrasound-residual-tumor/02-title.jpg?v=3f50041af791",
+     "kind": "title-page",
+     "alt": "Title page of the paper in Frontiers in Oncology.",
+     "credit": "Eggermont SJE, et al. Front Oncol 2026;16:1952349",
+     "license": "CC BY 4.0",
+     "noEdits": true,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/031-ai-holographic-ultrasound-residual-tumor/03-background-and-aim.jpg?v=965d8ea79d73",
+     "kind": "infographic",
+     "alt": "Background: the aim was to combine navigated intraoperative ultrasound, AI tumor outlining and a hologram to locate residual tumor. Tested on a phantom, not on patients: a 3D-printed, gelatin-filled skull based on the MRI of a two-year-old with a large right parieto-occipital brain tumor. Six neurosurgeons (median experience 12.5 years) and two neurosurgical residents tried it. The bar, set in advance: median errors below 5 mm for finding the remnant and for tracing its border.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/031-ai-holographic-ultrasound-residual-tumor/04-workflow-figure-2-cc-by-4-0.jpg?v=c77d3b06eaf0",
+     "kind": "figure",
+     "alt": "Figure 2 from the paper, from ultrasound to hologram: the phantom, tracked ultrasound, the 3D volume, the AI's outline in green, and the hologram with the pointer.",
+     "credit": "Figure 2, Eggermont SJE, et al. Front Oncol 2026;16:1952349",
+     "license": "CC BY 4.0",
+     "noEdits": true,
+     "nonCommercial": false,
+     "creditUrl": "https://doi.org/10.3389/fonc.2026.1952349"
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/031-ai-holographic-ultrasound-residual-tumor/05-ai-inputs-and-outputs.jpg?v=fab4df506e58",
+     "kind": "infographic",
+     "alt": "Inputs and outputs: a 3D ultrasound volume of the phantom, 31 repeated scans of the same phantom, 26 used for training and 5 for testing. Training labels: the remnant outlined by hand on the 26 training scans. Output: the AI's own outline and its 3D model. Median time for the AI to outline the remnant: 2:00 minutes.",
+     "credit": "Figure 2, cropped. Eggermont SJE, et al. Front Oncol 2026;16:1952349",
+     "license": "CC BY 4.0",
+     "noEdits": false,
+     "nonCommercial": false,
+     "creditUrl": "https://doi.org/10.3389/fonc.2026.1952349"
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/031-ai-holographic-ultrasound-residual-tumor/06-ai-what-it-reads.jpg?v=4c963c3c5d94",
+     "kind": "infographic",
+     "alt": "What the AI reads: an ultrasound as a grid of numbers, the brightness of each point from 0 to 255. A 3D volume is built from tracked ultrasound slices, with a 4 to 8 MHz probe, and read by the nnU-Net network. Brightness values were read from the published picture.",
+     "credit": "Figure 2B, cropped. Eggermont SJE, et al. Front Oncol 2026;16:1952349",
+     "license": "CC BY 4.0",
+     "noEdits": false,
+     "nonCommercial": false,
+     "creditUrl": "https://doi.org/10.3389/fonc.2026.1952349"
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/031-ai-holographic-ultrasound-residual-tumor/07-ai-terms-at-a-glance.jpg?v=2deb96d8135f",
+     "kind": "explainer",
+     "alt": "Four AI terms at a glance: segmentation, nnU-Net, Dice score (DSC) and surface distance. Sources cited on the slide.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/031-ai-holographic-ultrasound-residual-tumor/08-key-finding.jpg?v=24c0e8945f6b",
+     "kind": "infographic",
+     "alt": "Key finding: 63 of 64 tries landed within 5 mm of the remnant; 46 inside the tumor, 17 outside but within 5 mm, 1 beyond 5 mm. 98% within 5 mm of the tumor surface, 72% directly inside it; the one miss was 5.65 mm away. Tracing its border: median mean surface distance 2.58 mm; median HD95 5.60 mm, slightly above 5 mm. The AI's outline: median Dice 0.91 on the 5 test scans, and 0.75 for the whole system, checked against CT.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/031-ai-holographic-ultrasound-residual-tumor/09-figures-3-and-4-cc-by-4-0.jpg?v=a6da408d0415",
+     "kind": "figure",
+     "alt": "Figures 3 and 4 from the paper: for each of eight participants, the distance from the indicated tumor center to the tumor surface and the accuracy of tracing the border, with a dashed line at 5 mm; then 3D views of the phantom for Surgeon 4, with the true remnant in red and the 5 mm margin in yellow.",
+     "credit": "Figures 3 and 4, Eggermont SJE, et al. Front Oncol 2026;16:1952349",
+     "license": "CC BY 4.0",
+     "noEdits": true,
+     "nonCommercial": false,
+     "creditUrl": "https://doi.org/10.3389/fonc.2026.1952349"
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/031-ai-holographic-ultrasound-residual-tumor/10-conclusions-and-citation.jpg?v=742887b85abc",
+     "kind": "infographic",
+     "alt": "The authors' conclusion, limits and full citation.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    }
+   ]
+  },
+  {
+   "slug": "ai-smart-glioma-idh1-raman",
+   "postedAt": null,
+   "instagramUrl": null,
+   "topics": [
+    "Glioma",
+    "Neuro-oncology",
+    "Artificial intelligence"
+   ],
+   "art": {
+    "title": "The Prism",
+    "represents": "The laser meets the tumor and the light fans out into peaks. Those peaks are the Raman spectrum, which the AI reads to estimate (D)-2HG.",
+    "alt": "AI-generated oil-style image of a crystal brain seen from above, with a brass robotic arm aiming a red laser at a glowing red tumor and the light fanning out into a rainbow that ends in sharp colored peaks.",
+    "image": "https://dr-goldman.github.io/gallery/030-ai-smart-glioma-idh1-raman/01-art.jpg?v=23d192a2d2f6",
+    "width": 1080,
+    "height": 1350,
+    "credit": "AI-generated art"
+   },
+   "paper": {
+    "title": "An AI-integrated SERS system for intraoperative IDH1 genotyping and spatially resolved malignancy mapping in glioma",
+    "authors": "Chen Y, Gu G, Zhang X, et al.",
+    "journal": "Cell Reports Methods",
+    "year": 2026,
+    "doi": "10.1016/j.crmeth.2026.101702",
+    "license": null,
+    "url": "https://doi.org/10.1016/j.crmeth.2026.101702"
+   },
+   "summary": "The authors describe existing approaches to IDH1 genotyping and locating malignant foci as “time-consuming (hours–days)” and lacking spatial precision. Their system, AI-SMART, pairs surface-enhanced Raman scattering (SERS) with deep learning to measure (D)-2HG, a metabolite that accumulates in IDH1-mutant gliomas.\n\n🧠 Methods\n• 37 patients with adult-type diffuse glioma: 17 IDH1-mutant, 20 wildtype\n• 53 specimens, measured right after removal\n• Droplets about every 2 mm; rapid (~30 s) readings\n• Model trained and tested on 11,000 Raman spectra\n\n📊 Results\n• Sensitivity 88.2% (95% CI 63.6-98.5), specificity 100% (83.2-100)\n• AUC 0.9971 per patient, 0.9965 across all measurements\n• Mean (D)-2HG: 3.58 mM in mutant vs 0.39 mM in wildtype tumors\n• Higher local (D)-2HG went with higher nuclear density (r = 0.375); the authors call pooled effect sizes modest\n\nThe authors conclude that it offers “a clinically translatable platform for precision neurosurgical decision-making.” Limits they name: superficial sampling, IDH1 status inferred from (D)-2HG, and a relatively small training dataset.",
+   "slides": [
+    {
+     "image": "https://dr-goldman.github.io/gallery/030-ai-smart-glioma-idh1-raman/02-title.jpg?v=ccb2975bc419",
+     "kind": "title-page",
+     "alt": "Title page of the paper in Cell Reports Methods.",
+     "credit": "© 2026 The Author(s). Published by Elsevier Inc. All rights reserved.",
+     "license": null,
+     "noEdits": true,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/030-ai-smart-glioma-idh1-raman/03-background-and-aim.jpg?v=ba68ce5b685a",
+     "kind": "infographic",
+     "alt": "Background: existing ways to find IDH1 status and malignant areas are “time-consuming (hours–days) and lack spatial precision.” The idea is AI-SMART, a light-based chip plus deep learning, for rapid (about 30 seconds) readings. It looks for (D)-2-hydroxyglutarate, or (D)-2HG, a molecule that “accumulates to millimolar levels” in IDH1-mutant gliomas.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/030-ai-smart-glioma-idh1-raman/04-explainer-2hg-and-sers.jpg?v=4e5e9c8c6941",
+     "kind": "explainer",
+     "alt": "Two terms explained: how an IDH1 mutation makes 2HG, and surface-enhanced Raman scattering (SERS), “the enhancement of Raman scattering by molecules adsorbed on nanostructured metal surfaces.” Drawings are schematics. Sources cited on the slide.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/030-ai-smart-glioma-idh1-raman/05-methods-and-cohort.jpg?v=c45ccf99f749",
+     "kind": "infographic",
+     "alt": "Methods: 37 patients with adult-type diffuse glioma, enrolled prospectively, 53 tissue specimens; 17 IDH1-mutant and 20 IDH1-wildtype. A 2.0 µL droplet is placed on the tumor surface about every 2 mm, moved to the SERS chip, read as a light spectrum and turned by the AI into a (D)-2HG concentration; the values become a map of the specimen. Checked against standard genetic testing for IDH1.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/030-ai-smart-glioma-idh1-raman/06-ai-inputs-and-outputs.jpg?v=cec89b46a8f4",
+     "kind": "infographic",
+     "alt": "Inputs and outputs: one Raman spectrum per droplet goes in, with a rapid reading of about 30 s and about 2 mm between droplets. Training data: 11,000 spectra with known (D)-2HG concentration, split at random, 8 parts for training and 2 for testing. Output: a (D)-2HG concentration, spot by spot; mean 3.58 mM in IDH1-mutant and 0.39 mM in IDH1-wildtype. Spectra and dot maps are schematics, not patient data.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/030-ai-smart-glioma-idh1-raman/07-ai-what-it-reads.jpg?v=99523be191e2",
+     "kind": "infographic",
+     "alt": "What the AI reads: light as a row of numbers, 521 per spectrum, every value rescaled from 0 to 1. The row then becomes two pictures, a Gramian angular summation field and a recurrence plot, read by a ResNet-34 network. The spectrum, its numbers and both pictures are made up to show the idea.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/030-ai-smart-glioma-idh1-raman/08-ai-terms-at-a-glance.jpg?v=080a2c89ce59",
+     "kind": "explainer",
+     "alt": "Four AI terms at a glance: ResNet (residual network), image encoding, sensitivity and specificity (mutant: 15 of 17 found; wildtype: 20 of 20 correct) and area under the ROC curve. Sources cited on the slide.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/030-ai-smart-glioma-idh1-raman/09-key-finding.jpg?v=7f6d0e008506",
+     "kind": "infographic",
+     "alt": "Key finding, IDH1 mutation classification per patient, 37 patients: sensitivity 88.2% (95% CI 63.6–98.5%), specificity 100% (95% CI 83.2–100%). Area under the curve 0.9971 per patient (95% CI 0.9874–1.000) and 0.9965 across all measurements (0.9948–0.9981). Mean (D)-2HG 3.58 mM in mutant tumors, 0.39 mM in wildtype. Inside mutant tumors, spots with more (D)-2HG also had more crowded nuclei (r = 0.375); the authors call the pooled effect sizes “modest.” There was no significant correlation with Ki-67.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/030-ai-smart-glioma-idh1-raman/10-conclusions-and-citation.jpg?v=bce22f62b966",
+     "kind": "infographic",
+     "alt": "The authors' conclusion, limits and full citation.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    }
+   ]
+  },
+  {
+   "slug": "swedish-pediatric-cns-tumor-dataset",
+   "postedAt": null,
+   "instagramUrl": null,
+   "topics": [
+    "Pediatric",
+    "Neuro-oncology",
+    "Artificial intelligence"
+   ],
+   "art": {
+    "title": "The Playroom Brain",
+    "represents": "The playroom stands for the pediatric patients. Each pink or violet glass cube is a stained tissue image, and together they build one dataset. The robot is the artificial intelligence-based analysis it was curated to support.",
+    "alt": "AI-generated oil-style image of a brain seen from above, built from pink and violet glass cubes on a yellow playroom floor, with a small green robot adding a cube and toys around the edges.",
+    "image": "https://dr-goldman.github.io/gallery/029-swedish-pediatric-cns-tumor-dataset/01-art.jpg?v=4e62c6423116",
+    "width": 1080,
+    "height": 1350,
+    "credit": "AI-generated art"
+   },
+   "paper": {
+    "title": "A Multicenter Swedish Histopathology Image Dataset of Pediatric Central Nervous System Tumors",
+    "authors": "Nyman P, Tampu IE, Shamikh A, et al.",
+    "journal": "Scientific Data",
+    "year": 2026,
+    "doi": "10.1038/s41597-026-08748-1",
+    "license": "CC BY 4.0",
+    "url": "https://doi.org/10.1038/s41597-026-08748-1"
+   },
+   "summary": "The application of computational approaches to pediatric brain tumors remains limited, largely due to the lack of accessible and well-curated datasets. To address part of this gap, the authors provide whole slide images of H&E-stained tissue sections from pediatric central nervous system (CNS) samples.\n\n🧠 The cohort\n• Collected in Sweden between 2013 and 2023\n• Population-based and national, from all six pediatric oncology centers\n• 1366 whole slide images from 516 subjects (535 subject-diagnosis pair cases)\n\n📊 What it holds\n• 10 tumor categories, 26 tumor families and 39 tumor types\n• 499 subjects with a confirmed tumor diagnosis: 267 males, 232 females\n• 17 subjects with a non-tumor diagnosis\n• Diagnosis, age, sex and tumor location are included\n\nThe authors state the dataset “has been specifically curated to support artificial intelligence-based analyses, while also serving broader applications in pediatric cancer research.” They list the lack of integrated molecular annotations in the current release as a limitation.\n\nData are available under controlled access through the Swedish Childhood Tumor Biobank.",
+   "slides": [
+    {
+     "image": "https://dr-goldman.github.io/gallery/029-swedish-pediatric-cns-tumor-dataset/02-title.jpg?v=7f9a6541cb3c",
+     "kind": "title-page",
+     "alt": "Title page of the paper in Scientific Data.",
+     "credit": "Nyman P, et al. Sci Data 2026;13:1854",
+     "license": "CC BY 4.0",
+     "noEdits": true,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/029-swedish-pediatric-cns-tumor-dataset/03-background-the-missing-datas.jpg?v=16af7c1094ba",
+     "kind": "infographic",
+     "alt": "Background: computational approaches to pediatric brain tumors remain limited, largely due to the lack of accessible and well-curated datasets. The authors provide whole slide images of H&E-stained tissue sections from pediatric central nervous system (CNS) samples collected in Sweden between 2013 and 2023.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/029-swedish-pediatric-cns-tumor-dataset/04-methods-six-centers.jpg?v=866643779cd6",
+     "kind": "infographic",
+     "alt": "Methods: 1366 whole slide images from 516 subjects, collected 2013–2023 at all six pediatric oncology centers in Sweden. Images and subjects by center: Uppsala 381 and 122, Gothenburg 289 and 95, Stockholm 226 and 136, Umeå 179 and 37, Linköping 165 and 57, Lund 126 and 69. 1446 slides were collected; the final count follows diagnosis matching, image quality control, clinical information curation and verified CNS diagnosis.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/029-swedish-pediatric-cns-tumor-dataset/05-ai-inputs-and-outputs.jpg?v=dc3ce12c4882",
+     "kind": "infographic",
+     "alt": "Inputs and outputs: whole slide images of H&E-stained tissue, 1366 images from 516 subjects at 40× or 20× scanning magnification. Labels curated for each image: diagnosis, age, sex and tumor location. In the technical validation, deep learning models predicted tumor category, tumor family and tumor type.",
+     "credit": "Tissue pictures: details of Figure 1, Nyman P, et al. Sci Data 2026;13:1854",
+     "license": "CC BY 4.0",
+     "noEdits": false,
+     "nonCommercial": false,
+     "creditUrl": "https://doi.org/10.1038/s41597-026-08748-1"
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/029-swedish-pediatric-cns-tumor-dataset/06-ai-what-it-reads.jpg?v=615842daf7bc",
+     "kind": "infographic",
+     "alt": "What the AI reads: a tissue image as a grid of numbers, the red value of each point from 0 to 255. Purple dots are darker points, so their numbers are lower. Numbers were read from the published picture, for illustration.",
+     "credit": "Tissue picture: detail of Figure 1, reduced in size. Nyman P, et al. Sci Data 2026;13:1854",
+     "license": "CC BY 4.0",
+     "noEdits": false,
+     "nonCommercial": false,
+     "creditUrl": "https://doi.org/10.1038/s41597-026-08748-1"
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/029-swedish-pediatric-cns-tumor-dataset/07-explainer-four-terms.jpg?v=7964aa3717bc",
+     "kind": "explainer",
+     "alt": "Four terms at a glance: H&E stain, whole slide image, multiple instance learning and foundation model. Sources cited on the slide.",
+     "credit": "Tissue picture: detail of Figure 1, Nyman P, et al. Sci Data 2026;13:1854",
+     "license": "CC BY 4.0",
+     "noEdits": false,
+     "nonCommercial": false,
+     "creditUrl": "https://doi.org/10.1038/s41597-026-08748-1"
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/029-swedish-pediatric-cns-tumor-dataset/08-key-finding-what-the-dataset.jpg?v=ece94cfb23ba",
+     "kind": "infographic",
+     "alt": "What the dataset holds: 10 tumor categories, 26 tumor families and 39 tumor types. Tumor cases by category: gliomas, glioneuronal and neuronal 315; embryonal tumors 109; tumors of the sellar region 33; meningiomas 11; germ cell tumors 11; choroid plexus tumors 10; mesenchymal, non-meningothelial 9; embryonal tumors NOS 9; pineal tumors 5; cranial and paraspinal nerve tumors 2. 515 tumor cases in 499 subjects (267 males, 232 females); one could not be classified by WHO 2021. Another 20 cases were non-tumors. Most common type: pilocytic astrocytoma, 166 cases.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/029-swedish-pediatric-cns-tumor-dataset/09-figure-5-cc-by-4-0.jpg?v=cb6e36655928",
+     "kind": "figure",
+     "alt": "Figure 5 from the paper: hierarchical tumor classification distribution (subject count) in the final dataset, from the center outward by tumor category, family and type.",
+     "credit": "Figure 5, Nyman P, et al. Sci Data 2026;13:1854",
+     "license": "CC BY 4.0",
+     "noEdits": true,
+     "nonCommercial": false,
+     "creditUrl": "https://doi.org/10.1038/s41597-026-08748-1"
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/029-swedish-pediatric-cns-tumor-dataset/10-conclusions-and-citation.jpg?v=83f0f540f4ba",
+     "kind": "infographic",
+     "alt": "The authors' conclusion and full citation.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    }
+   ]
+  },
+  {
+   "slug": "automated-biopsy-trajectory-planning",
+   "postedAt": null,
+   "instagramUrl": null,
+   "topics": [
+    "Neuro-oncology",
+    "Imaging",
+    "Artificial intelligence"
+   ],
+   "art": {
+    "title": "The Right Keyhole",
+    "represents": "The keyholes in the glass skull stand for the candidate skull entry points covered by the exhaustive search. The golden key and its straight beam are the planned biopsy trajectory, ending at the glowing tumor.",
+    "alt": "AI-generated oil-style image of a skull in side view with a glass cranium dotted with golden keyholes, a golden key at the top sending a thin straight beam into a glowing orange tumor in the brain.",
+    "image": "https://dr-goldman.github.io/gallery/028-automated-biopsy-trajectory-planning/01-art.jpg?v=6660ab3eab33",
+    "width": 1080,
+    "height": 1350,
+    "credit": "AI-generated art"
+   },
+   "paper": {
+    "title": "Automated and Deterministic Trajectory Planning for Stereotactic Brain Biopsy Using Patient-Specific Anatomical Modeling and Exhaustive Discrete Search",
+    "authors": "Vayeghan MJ, Delfan N, Rizi SP, et al.",
+    "journal": "Annual International Conference of the IEEE Engineering in Medicine and Biology Society",
+    "year": 2026,
+    "doi": "10.1109/EMBC60369.2026.11837197",
+    "license": null,
+    "url": "https://doi.org/10.1109/EMBC60369.2026.11837197"
+   },
+   "summary": "The authors write that hemorrhagic complications occur in 0.7-5.2% of stereotactic brain biopsies, \"often due to suboptimal trajectory planning rather than intraoperative deviation.\" Manual planning takes 12-30 minutes and is operator-dependent.\n\n🧠 They developed a fully automated framework:\n• Deep learning segments the cerebral vasculature (DSC 86.09%) and tumor core (DSC 75.79%) from T1-weighted contrast-enhanced MRI\n• A geometric hairline constraint defines valid skull entry zones: 27,051 candidate points vs. 500-2,000 in manual regions of interest\n• A deterministic exhaustive search guarantees global-optimal trajectories\n\n📊 Validation in 137 consecutive patients\n• 5 mm probe envelope: planning success of 99.3% at the patient level and 98.5% at the tumor cluster level\n• Mean computation time: 10.54 seconds per patient, with five spatially diverse alternative trajectories\n• 6 mm envelope: patient-level success of 92.7%, with explicit failure flagging in the remaining cases\n\nQualitative review by independent neurosurgeons confirmed clinical feasibility. The authors conclude that the framework is positioned for prospective clinical validation.",
+   "slides": [
+    {
+     "image": "https://dr-goldman.github.io/gallery/028-automated-biopsy-trajectory-planning/02-title.jpg?v=124af45cffc7",
+     "kind": "title-page",
+     "alt": "Title page of the paper on IEEE Xplore.",
+     "credit": "Publisher: IEEE. Page shown as on IEEE Xplore.",
+     "license": null,
+     "noEdits": true,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/028-automated-biopsy-trajectory-planning/03-problem.jpg?v=430c653161a6",
+     "kind": "infographic",
+     "alt": "The problem: 0.7–5.2% of stereotactic brain biopsies have hemorrhagic complications, “often due to suboptimal trajectory planning rather than intraoperative deviation.” Manual planning is time-intensive (12–30 minutes) and operator-dependent. Existing automated methods rely on manual region-of-interest definition, or on stochastic optimization “lacking global optimality guarantees.”",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/028-automated-biopsy-trajectory-planning/04-explainer-biopsy.jpg?v=fe2bbedc0f10",
+     "kind": "explainer",
+     "alt": "What is a stereotactic brain biopsy? “A biopsy procedure that uses a computer and a 3-dimensional scanning device to find a tumor site and guide the removal of tissue for examination under a microscope.” An optimally safe trajectory requires attention to traversing the skull perpendicularly, minimizing trajectory length and avoiding critical neurovascular structures. Sources cited on the slide.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/028-automated-biopsy-trajectory-planning/05-ai-inputs.jpg?v=76478e113aea",
+     "kind": "infographic",
+     "alt": "Inputs and outputs: one contrast-enhanced T1 MRI per patient, 137 patients, 160 axial slices per scan, 256 × 256 pixels per slice. Training labels: vessels and tumor core outlined by hand by a neurosurgeon. Output: the AI's own outlines. The example brain is a public scan, not a study patient, and the colors are for illustration, not this model's results.",
+     "credit": "Example scan and tumor outline: Filimonova et al. 2026, OpenNeuro ds007045",
+     "license": "CC0",
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/028-automated-biopsy-trajectory-planning/06-ai-numbers.jpg?v=b8b5fbc154de",
+     "kind": "infographic",
+     "alt": "What the AI reads: a scan as a grid of numbers, the brightness of each point from 0 to 255. 137 patients, 160 slices of 256 × 256 pixels each, with the brightness of every scan set to the same range. The example brain is a public scan, not a study patient.",
+     "credit": "Example scan: Filimonova et al. 2026, OpenNeuro ds007045",
+     "license": "CC0",
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/028-automated-biopsy-trajectory-planning/07-ai-terms.jpg?v=b851a7832e17",
+     "kind": "explainer",
+     "alt": "Four AI terms at a glance: segmentation, U-Net, attention gate and Dice score (DSC). Dice score for vessels 86.09%, tumor core 75.79%. Sources cited on the slide.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/028-automated-biopsy-trajectory-planning/08-entry-points.jpg?v=1f7f01e8f700",
+     "kind": "infographic",
+     "alt": "Entry points: 27,051 candidate entry points, versus 500–2,000 in manual regions of interest. An original schematic with 41 example paths shows the chosen path to the tumor. Discarded: paths that meet a vessel or CSF space, are longer than 90 mm, or tilt more than 15° from perpendicular to the skull. The rest are ranked by clearance and length.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/028-automated-biopsy-trajectory-planning/09-results.jpg?v=9fde025fd49c",
+     "kind": "infographic",
+     "alt": "Results in 137 consecutive patients. Planning success with a 5 mm probe envelope: 99.3% of patients and 98.5% of tumor clusters. With a 6 mm probe envelope: 92.7% of patients, with “explicit failure flagging in the remaining cases.” Mean computation time with the 5 mm envelope: 10.54 s per patient, with “five spatially diverse alternative trajectories.” Qualitative review by independent neurosurgeons “confirmed clinical feasibility.”",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/028-automated-biopsy-trajectory-planning/10-conclusions.jpg?v=34c24d70892d",
+     "kind": "infographic",
+     "alt": "The authors' conclusion and full citation.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    }
+   ]
+  },
+  {
+   "slug": "leksell-radiosurgery-1951",
+   "postedAt": null,
+   "instagramUrl": null,
+   "topics": [
+    "History",
+    "Radiosurgery"
+   ],
+   "art": {
+    "title": "The Scalpel at Rest",
+    "represents": "The unused scalpel stands for surgery without the knife. Above it, narrow beams pass through an unbroken glass skull and cross at one point deep in the brain, the principle of stereotactic radiosurgery.",
+    "alt": "AI-generated oil-style image of a transparent glass skull with a brain in side view, narrow golden beams crossing at one bright point deep inside it, above a scalpel wrapped in small white flowers on dark blue cloth.",
+    "image": "https://dr-goldman.github.io/gallery/027-leksell-radiosurgery-1951/01-art.jpg?v=90970f7b227e",
+    "width": 1080,
+    "height": 1350,
+    "credit": "AI-generated art"
+   },
+   "paper": {
+    "title": "The stereotaxic method and radiosurgery of the brain",
+    "authors": "Leksell L",
+    "journal": "Acta Chirurgica Scandinavica",
+    "year": 1951,
+    "pmid": "14914373",
+    "license": null,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/14914373/"
+   },
+   "summary": "Stereotactic radiosurgery \"was first described by Leksell in Stockholm, Sweden in 1951\" (Niranjan and Lunsford, Progress in Neurological Surgery, 2013).\n\nThe 1951 paper has no public abstract, so this account comes from Lars Leksell himself, writing in 1983 (JNNP).\n\n🧠 The idea\n• His first stereotactic instrument put the target \"in the centre of a semicircular arc\"\n• That made it \"easily adaptable for cross-firing of the target with narrow beams of radiation\"\n• The first attempt was made in the early fifties, with X-rays\n• With a single heavy dose \"it appeared possible to destroy any deep brain structure, without risk of bleeding or infection\"\n\nA 2025 review adds that the initial device was \"an orthovoltage X-ray tube affixed to Leksell's stereotactic frame\" (Goulet et al., Current Oncology).\n\n📊 What followed (Leksell, 1983)\n• 1968: first stereotactic Gamma Unit, using Cobalt 60\n• 1968-1982: 762 patients, the largest group with arterio-venous malformations (204)\n\nLeksell called it \"still surgery, albeit using another physical agent in place of the knife.\"",
+   "slides": [
+    {
+     "image": "https://dr-goldman.github.io/gallery/027-leksell-radiosurgery-1951/02-title.jpg?v=7a5a7ca00e9d",
+     "kind": "title-page",
+     "alt": "PubMed record of the 1951 paper in Acta Chirurgica Scandinavica, which has no abstract available.",
+     "credit": "PubMed record 14914373, National Library of Medicine",
+     "license": null,
+     "noEdits": true,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/027-leksell-radiosurgery-1951/03-explainer.jpg?v=c44ca377dbf2",
+     "kind": "explainer",
+     "alt": "What is stereotactic radiosurgery? “A technique for the non-invasive destruction of intracranial tissues or lesions that may be inaccessible or unsuitable for open surgery.” Source cited on the slide: Leksell, 1983.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/027-leksell-radiosurgery-1951/04-principle.jpg?v=06b22010ab6e",
+     "kind": "explainer",
+     "alt": "The principle: a simple schematic of a semicircular arc with narrow beams meeting at a target in its center. “The principle of the instrument, with the target in the centre of a semicircular arc, made it easily adaptable for cross-firing of the target with narrow beams of radiation.” Not the original apparatus, not to scale.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/027-leksell-radiosurgery-1951/05-idea.jpg?v=d86eac0ca021",
+     "kind": "infographic",
+     "alt": "The idea: the first stereotactic instrument was designed for use with probes and electrodes. “The first attempt to supplant the electrodes with ionizing radiation was made in the early fifties, with X-rays.” The hope: “By the administration of a single heavy dose of radiation it appeared possible to destroy any deep brain structure, without risk of bleeding or infection.”",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/027-leksell-radiosurgery-1951/06-device.jpg?v=146747c8cc16",
+     "kind": "infographic",
+     "alt": "The device: “The initial device for stereotactic radiosurgery (SRS) was not a Gamma Knife but rather an orthovoltage X-ray tube affixed to Leksell's stereotactic frame.” “When the single X-ray or proton beam was used the target was cross-irradiated by adjusting the position of the patient's head.”",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/027-leksell-radiosurgery-1951/07-next.jpg?v=7e67f11088f0",
+     "kind": "infographic",
+     "alt": "What came next: X-rays in the early 1950s; ten years later, the first proton beam operation, in Uppsala; 1968, the first Gamma Unit, using Cobalt 60, at the Sophiahemmet Hospital; 1974, the second Gamma Unit, at the Karolinska Hospital in Stockholm.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/027-leksell-radiosurgery-1951/08-timeline.jpg?v=23bce36eeaaa",
+     "kind": "figure",
+     "alt": "Timeline from a 2025 review: the evolution of stereotactic apparatuses and radiosurgery platforms from 1873 onward, including Lars Leksell's first radiosurgical apparatus in 1951 and the first use of the GammaKnife prototype in 1968.",
+     "credit": "Figure 1, Goulet M, et al. Curr Oncol 2025;32(12):656",
+     "license": "CC BY 4.0",
+     "noEdits": true,
+     "nonCommercial": false,
+     "creditUrl": "https://doi.org/10.3390/curroncol32120656"
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/027-leksell-radiosurgery-1951/09-patients.jpg?v=e14284b45fae",
+     "kind": "infographic",
+     "alt": "762 patients treated, 1968–1982. The five largest groups in Leksell's table: arterio-venous malformation 204, Cushing's disease 95, acoustic tumour 94, intractable pain 83, trigeminal neuralgia 63. The other groups are not shown.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/027-leksell-radiosurgery-1951/10-conclusion.jpg?v=0cf7750a5589",
+     "kind": "infographic",
+     "alt": "What Leksell wrote three decades later: “Radiosurgery has established its efficacy and safety and offers an operative system which, combined with sophisticated modern diagnostic methods, makes the depths of the brain more accessible.” With the citation of the 1951 paper.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    }
+   ]
+  },
+  {
+   "slug": "dsa-transformer-malignant-edema",
+   "postedAt": null,
+   "instagramUrl": null,
+   "topics": [
+    "Vascular",
+    "Imaging",
+    "Artificial intelligence"
+   ],
+   "art": {
+    "title": "Two Panes of Glass",
+    "represents": "One pane holds the arterial phase of the angiogram, the other the capillary phase. The robot’s single beam crosses both, as the Transformer integrates the two to predict malignant cerebral edema.",
+    "alt": "AI-generated oil-style image of a white and blue robot, hand on chin, sending a thin turquoise beam through two standing glass panes, one showing a head in profile with branching black arteries and the other a dark haze of fine vessels.",
+    "image": "https://dr-goldman.github.io/gallery/026-dsa-transformer-malignant-edema/01-art.jpg?v=32b4c75053f8",
+    "width": 1080,
+    "height": 1350,
+    "credit": "AI-generated art"
+   },
+   "paper": {
+    "title": "A multimodal transformer integrating arterial- and capillary-phase DSA for predicting malignant cerebral edema after mechanical thrombectomy",
+    "authors": "Hu S, Wu R, Chen Y, et al.",
+    "journal": "European Journal of Radiology",
+    "year": 2026,
+    "doi": "10.1016/j.ejrad.2026.113440",
+    "license": null,
+    "url": "https://doi.org/10.1016/j.ejrad.2026.113440"
+   },
+   "summary": "The authors developed and externally evaluated a multimodal Transformer that uses digital subtraction angiography (DSA), clinical variables and early postoperative CT findings to predict subsequent malignant cerebral edema (MCE), 24 hours after mechanical thrombectomy (MT).\n\n🧠 Methods\n• Retrospective, three centers\n• 469 MT-treated patients with anterior-circulation ischemic stroke, alive and MCE-free at 24 h\n• Training 257, internal validation 111, external test 101\n\n📊 Results\n• 80 patients (17.1%) developed subsequent MCE\n• External test: AUC 0.928 (95% CI 0.871-0.984), sensitivity 0.917, specificity 0.809\n• Higher AUC than the ACORNS grading scale (0.654; P < 0.001)\n• Not significantly different from conventional fusion (0.848; P = 0.115)\n• Onset-to-puncture time and baseline NIHSS were highlighted as key contributors\n\nThe authors conclude that the Transformer “showed promise for identifying patients at high risk of subsequent MCE at the 24-hour postoperative reassessment.” Larger prospective studies are warranted.",
+   "slides": [
+    {
+     "image": "https://dr-goldman.github.io/gallery/026-dsa-transformer-malignant-edema/02-title.jpg?v=4b4fb953a40c",
+     "kind": "title-page",
+     "alt": "Title page of the paper in European Journal of Radiology.",
+     "credit": "© 2026 Elsevier B.V. All rights reserved.",
+     "license": null,
+     "noEdits": true,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/026-dsa-transformer-malignant-edema/03-background.jpg?v=01b75340c995",
+     "kind": "infographic",
+     "alt": "Background: “Malignant edema is brain edema formation that occurs in the setting of large territory infarction.” The aim: to develop and externally evaluate a multimodal Transformer that predicts subsequent malignant cerebral edema (MCE), reassessed 24 hours after mechanical thrombectomy (MT).",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/026-dsa-transformer-malignant-edema/04-methods.jpg?v=6d6fd6dde2dd",
+     "kind": "infographic",
+     "alt": "Methods: a retrospective study at three centers. 469 patients with anterior-circulation ischemic stroke, treated with MT, alive and MCE-free at 24 hours: training 257, internal validation 111, external test 101. 80 (17.1%) developed subsequent MCE.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/026-dsa-transformer-malignant-edema/05-ai-inputs.jpg?v=64594866759f",
+     "kind": "infographic",
+     "alt": "Inputs and outputs: arterial-phase DSA, capillary-phase DSA, clinical variables and early postoperative CT findings go in. Training data: 257 patients, then checked on 111 (internal validation) and 101 (external test). Output: the risk of subsequent malignant cerebral edema. Pictures are schematics, not patient images.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/026-dsa-transformer-malignant-edema/06-ai-numbers.jpg?v=8e4f92e7b04b",
+     "kind": "infographic",
+     "alt": "What the AI reads: an angiogram as a grid of numbers, the brightness of each point from 0 to 255. Low numbers are dark, vessels filled with contrast; high numbers are bright, the background. The example angiogram is from a different paper and does not show a study patient.",
+     "credit": "Elands S, et al. Front Neurol 2021;12:649079, Fig. 1D. Cropped.",
+     "license": "CC BY",
+     "noEdits": false,
+     "nonCommercial": false,
+     "creditUrl": "https://doi.org/10.3389/fneur.2021.649079"
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/026-dsa-transformer-malignant-edema/07-ai-terms.jpg?v=5f4f1dd816a3",
+     "kind": "explainer",
+     "alt": "Four terms at a glance: digital subtraction angiography, Transformer, ROC AUC and SHAP. Sources cited on the slide.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/026-dsa-transformer-malignant-edema/08-key-finding.jpg?v=c0fe813f0187",
+     "kind": "infographic",
+     "alt": "Key finding, AUC for predicting malignant cerebral edema, external test, 101 patients: Transformer 0.928 (95% CI 0.871–0.984), conventional fusion 0.848, ACORNS grading scale 0.654. Higher than ACORNS (P < 0.001). Not significantly different from conventional fusion (P = 0.115).",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/026-dsa-transformer-malignant-edema/09-results.jpg?v=5c285921fc63",
+     "kind": "infographic",
+     "alt": "Results on the external test: sensitivity 0.917 and specificity 0.809. Brier score 0.0625 for the Transformer, lower than 0.0836 for conventional fusion. Key contributors in the SHAP analysis: onset-to-puncture time and baseline National Institutes of Health Stroke Scale (NIHSS). Decision curve analysis suggested potential clinical net benefit.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/026-dsa-transformer-malignant-edema/10-conclusions.jpg?v=e0db3c41520d",
+     "kind": "infographic",
+     "alt": "The authors' conclusion and full citation.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    }
+   ]
+  },
+  {
+   "slug": "craniopharyngioma-hyponatremia-prediction",
+   "postedAt": null,
+   "instagramUrl": null,
+   "topics": [
+    "Skull base",
+    "Neuro-oncology",
+    "Artificial intelligence"
+   ],
+   "art": {
+    "title": "The Salt Tide",
+    "represents": "The brain is carved from salt, and the sea carrying it away is hyponatremia, a fall in serum sodium after surgery. The robot with its palm on the salt is the model that estimates the risk.",
+    "alt": "AI-generated oil-style image of a side-view section of a brain made of pink salt crystals, standing in and crumbling into a shallow turquoise sea, with a white robot in the water reaching its palm toward it.",
+    "image": "https://dr-goldman.github.io/gallery/025-craniopharyngioma-hyponatremia-prediction/01-art.jpg?v=cc63f87a64f6",
+    "width": 1080,
+    "height": 1350,
+    "credit": "AI-generated art"
+   },
+   "paper": {
+    "title": "Multimodal prediction of hyponatremia after craniopharyngioma surgery using MRI and clinical data",
+    "authors": "Zhang S, Chen Q, Zheng Z, et al.",
+    "journal": "Frontiers in Endocrinology",
+    "year": 2026,
+    "doi": "10.3389/fendo.2026.1975062",
+    "license": "CC BY 4.0",
+    "url": "https://doi.org/10.3389/fendo.2026.1975062"
+   },
+   "summary": "The authors built a multimodal model that combines preoperative MRI with preoperative and intraoperative clinical data to predict hyponatremia, defined as serum sodium <135 mmol/L within 2 weeks after surgery.\n\n🧠 Methods\n• Retrospective, 275 patients, two institutions (2018-2025)\n• Training 226, internal validation 49\n• Inputs: MRI, masks of the tumor and nearby structures, and 19 structured features\n\n📊 Results (validation)\n• Hyponatremia: 101 (44.7%) in training, 22 (44.9%) in validation\n• Overall: AUROC 0.832 (95% CI 0.700-0.938), average precision 0.809\n• Acute: AUROC 0.859 (0.656-0.988)\n• Moderate-to-severe: AUROC 0.867 (0.643-1.000)\n• Top-ranked features: body weight, maximal tumor diameter and sex\n\nThe authors report favorable performance overall, with exploratory value for the acute and moderate-to-severe subtypes. “Further external and prospective validation is required before clinical application.”",
+   "slides": [
+    {
+     "image": "https://dr-goldman.github.io/gallery/025-craniopharyngioma-hyponatremia-prediction/02-title.jpg?v=aede354cf25e",
+     "kind": "title-page",
+     "alt": "Title page of the paper in Frontiers in Endocrinology.",
+     "credit": "Zhang S, et al. Front Endocrinol 2026;17:1975062",
+     "license": "CC BY 4.0",
+     "noEdits": true,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/025-craniopharyngioma-hyponatremia-prediction/03-background.jpg?v=511bfbd6e2b1",
+     "kind": "infographic",
+     "alt": "Background and cohort: hyponatremia in this study is at least one serum sodium below 135 mmol/L within 2 weeks after surgery. 275 patients, two institutions, retrospective, surgery January 2018 to December 2025. Postoperative hyponatremia in 101 of 226 (44.7%) in training and 22 of 49 (44.9%) in internal validation. The validation group came from a random split, so this is internal, not external, validation.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/025-craniopharyngioma-hyponatremia-prediction/04-anatomy.jpg?v=f13c6c3956a9",
+     "kind": "explainer",
+     "alt": "Where the tumor sits: a sagittal brain MRI with colored labels for the tumor, pituitary, sphenoid sinus, brain, suprasellar cistern and ventricle. Craniopharyngioma “commonly involves the sellar and suprasellar regions.”",
+     "credit": "Figure 1, Zhang S, et al. Front Endocrinol 2026;17:1975062",
+     "license": "CC BY 4.0",
+     "noEdits": false,
+     "nonCommercial": false,
+     "creditUrl": "https://doi.org/10.3389/fendo.2026.1975062"
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/025-craniopharyngioma-hyponatremia-prediction/05-ai-inputs.jpg?v=adb5a8317793",
+     "kind": "infographic",
+     "alt": "Inputs and outputs: 1 preoperative MRI scan, 4 outlines (tumor, pituitary gland, sphenoid sinus, suprasellar cistern) and 19 features go in. Training labels: 226 patients, 101 had hyponatremia and 125 did not. Output: the probability of postoperative hyponatremia for one patient.",
+     "credit": "Figure 5, cropped. Zhang S, et al. Front Endocrinol 2026;17:1975062",
+     "license": "CC BY 4.0",
+     "noEdits": false,
+     "nonCommercial": false,
+     "creditUrl": "https://doi.org/10.3389/fendo.2026.1975062"
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/025-craniopharyngioma-hyponatremia-prediction/06-ai-numbers.jpg?v=303e620ef8b2",
+     "kind": "infographic",
+     "alt": "What the AI reads: an MRI scan as a grid of numbers, the brightness of each point from 0 to 255, next to 4 outlines stacked on the MRI and 19 clinical and MRI features. Numbers are read from the published picture.",
+     "credit": "Figure 5a. Zhang S, et al. Front Endocrinol 2026;17:1975062",
+     "license": "CC BY 4.0",
+     "noEdits": false,
+     "nonCommercial": false,
+     "creditUrl": "https://doi.org/10.3389/fendo.2026.1975062"
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/025-craniopharyngioma-hyponatremia-prediction/07-ai-terms.jpg?v=398d48be9463",
+     "kind": "explainer",
+     "alt": "Four AI terms at a glance: ResNet, ROC AUC (AUROC), Grad-CAM and SHAP. Sources cited on the slide.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/025-craniopharyngioma-hyponatremia-prediction/08-key-finding.jpg?v=e603712733a5",
+     "kind": "infographic",
+     "alt": "Key finding, AUROC for predicting postoperative hyponatremia, internal validation, 49 patients: any postoperative hyponatremia 0.832 (95% CI 0.700–0.938); acute, exploratory, 0.859 (95% CI 0.656–0.988); moderate-to-severe, exploratory, 0.867 (95% CI 0.643–1.000). At a threshold of 0.50 for any hyponatremia: accuracy 0.796, sensitivity 0.773, specificity 0.815.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/025-craniopharyngioma-hyponatremia-prediction/09-figures.jpg?v=4f7e605bbe10",
+     "kind": "figure",
+     "alt": "Figures 5 and 6 from the paper: the original MRI, the brain tissue mask and a Grad-CAM heatmap, then SHAP feature importance with weight, maximal tumor diameter and gender at the top.",
+     "credit": "Figures 5 and 6, Zhang S, et al. Front Endocrinol 2026;17:1975062",
+     "license": "CC BY 4.0",
+     "noEdits": true,
+     "nonCommercial": false,
+     "creditUrl": "https://doi.org/10.3389/fendo.2026.1975062"
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/025-craniopharyngioma-hyponatremia-prediction/10-conclusions.jpg?v=5ddbb0f4f100",
+     "kind": "infographic",
+     "alt": "The authors' conclusion and full citation.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    }
+   ]
+  },
+  {
+   "slug": "picu-acute-brain-dysfunction-csl",
+   "postedAt": null,
+   "instagramUrl": null,
+   "topics": [
+    "Pediatric",
+    "Artificial intelligence"
+   ],
+   "art": {
+    "title": "The Robot Gardener",
+    "represents": "The robot stands for the algorithms. The cut branches are the biomarkers left out, and the few white blossoms are the limited set kept to predict acquired acute brain dysfunction.",
+    "alt": "AI-generated oil-style image of a white robot on a wooden ladder trimming a large brain-shaped hedge with garden shears, with a few white blossoms on the hedge and cut branches on the ground.",
+    "image": "https://dr-goldman.github.io/gallery/024-picu-acute-brain-dysfunction-csl/01-art.jpg?v=227aa8f9e40e",
+    "width": 1080,
+    "height": 1350,
+    "credit": "AI-generated art"
+   },
+   "paper": {
+    "title": "Parsimonious Predictive Models of Acute Brain Dysfunction in the Pediatric Intensive Care Unit Using Expert Knowledge and Causal Structure Learning: Algorithm Development and Validation",
+    "authors": "Perez Claudio E, Horvat C, Taylor WM, et al.",
+    "journal": "JMIR Medical Informatics",
+    "year": 2026,
+    "doi": "10.2196/94523",
+    "license": "CC BY 4.0",
+    "url": "https://doi.org/10.2196/94523"
+   },
+   "summary": "Between 8.6% and 20.4% of children admitted to the pediatric intensive care unit (PICU) acquire secondary brain injuries or related morbidities. The authors explored whether clinician expertise plus causal structure learning could predict acquired acute brain dysfunction (ABD) with a limited set of biomarkers.\n\n🧠 Methods\n• 16,949 PICU encounters, UPMC Children’s Hospital (2010-2022)\n• 4 clinicians built a consensus graph of likely drivers\n• Two algorithms, GOLEM and PC-MB, enriched it\n• XGBoost models were judged mainly by area under the precision-recall curve (AUPRC)\n\n📊 Results\n• 14 biomarkers found in both the clinicians’ and PC-MB graphs: AUPRC 0.79 (95% CI 0.75-0.82)\n• Control model, 45 biomarkers: 0.81 (0.78-0.84), a statistically significant difference\n• Vital signs, laboratory results and age only: 0.77 (0.73-0.80) with 12 biomarkers vs 0.78 (0.75-0.82) with 28, not significantly different\n• The algorithms estimated 9 drivers that were not in the clinicians’ graph\n\nThe authors conclude that the approach enables more parsimonious predictive models for acquired ABD in the PICU. Generalizability “still needs to be validated in other institutions.”",
+   "slides": [
+    {
+     "image": "https://dr-goldman.github.io/gallery/024-picu-acute-brain-dysfunction-csl/02-title.jpg?v=f931f84d5cab",
+     "kind": "title-page",
+     "alt": "Title page of the paper in JMIR Medical Informatics.",
+     "credit": "Perez Claudio E, et al. JMIR Med Inform 2026;14:e94523",
+     "license": "CC BY 4.0",
+     "noEdits": true,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/024-picu-acute-brain-dysfunction-csl/03-background.jpg?v=08294c7ecee7",
+     "kind": "infographic",
+     "alt": "Background: 8.6–20.4% of children admitted to the pediatric intensive care unit (PICU) acquire secondary brain injuries or related morbidities. The question: can clinician expertise plus causal structure learning predict acquired acute brain dysfunction (ABD) with a limited set of biomarkers, “without substantial loss in performance”?",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/024-picu-acute-brain-dysfunction-csl/04-ai-inputs.jpg?v=5acc1f457194",
+     "kind": "infographic",
+     "alt": "Inputs and outputs: 45 biomarkers for each PICU encounter (19 laboratory results, 11 medications, 8 vital signs, 4 procedures, 2 bedside neurological assessments and age). Training data: 13,054 encounters, 2010–2019; tested on 3895 encounters, 2020–2022. Output: predicted acquired acute brain dysfunction, meaning a neurological imaging order, a behavioral health consultation or a new antidelirium medication.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/024-picu-acute-brain-dysfunction-csl/05-ai-numbers.jpg?v=c45183519561",
+     "kind": "infographic",
+     "alt": "What the AI reads: a patient as a row of numbers. 16,949 encounters, one row each, and 45 biomarkers, one column each. The example values are made up for illustration; they are not patient data and not from the paper.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/024-picu-acute-brain-dysfunction-csl/06-ai-terms.jpg?v=0dfdec057e11",
+     "kind": "explainer",
+     "alt": "Four AI terms at a glance: causal discovery, directed acyclic graph, precision-recall curve and XGBoost. Sources cited on the slide.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/024-picu-acute-brain-dysfunction-csl/07-model.jpg?v=ecebaf63e1b3",
+     "kind": "infographic",
+     "alt": "The model in three steps: 4 senior PICU clinicians drew which biomarkers they considered causes; two causal structure learning algorithms, GOLEM and PC-MB, started from the consensus graph; unions and intersections of the graphs chose the biomarkers for each XGBoost model. The control model used all 45. Below, Figure 8 from the paper: the model training pipeline for each experiment.",
+     "credit": "Figure 8, Perez Claudio E, et al. JMIR Med Inform 2026;14:e94523",
+     "license": "CC BY 4.0",
+     "noEdits": false,
+     "nonCommercial": false,
+     "creditUrl": "https://doi.org/10.2196/94523"
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/024-picu-acute-brain-dysfunction-csl/08-key-finding.jpg?v=1790bf5489dc",
+     "kind": "infographic",
+     "alt": "Key finding, AUPRC for predicting acquired acute brain dysfunction. All types of biomarker: 0.79 (95% CI 0.75–0.82) with 14 biomarkers vs 0.81 (95% CI 0.78–0.84) with 45 (control); the difference from control was statistically significant. Vital signs, laboratory results and age only: 0.77 (95% CI 0.73–0.80) with 12 biomarkers vs 0.78 (95% CI 0.75–0.82) with 28 (control), not significantly different.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/024-picu-acute-brain-dysfunction-csl/09-drivers.jpg?v=c4fccdb20579",
+     "kind": "infographic",
+     "alt": "Results: the algorithms estimated 9 biomarkers as drivers of acquired ABD that were not in the clinicians' graph: blood urea nitrogen, creatinine, dopamine, dobutamine, glucose, potassium, partial thromboplastin time, peripheral oxygen saturation and weight. Overlap with the clinicians' 16 biomarkers: 14 of 17 PC-MB biomarkers (82%) and 4 of 11 GOLEM biomarkers (36%). The authors say these findings “should be taken as preliminary hypotheses.”",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/024-picu-acute-brain-dysfunction-csl/10-conclusions.jpg?v=63dd73ea1386",
+     "kind": "infographic",
+     "alt": "The authors' conclusion and full citation.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    }
+   ]
+  },
   {
    "slug": "corticospinal-tract-dbs-motor-contractions",
    "postedAt": null,
@@ -60,32 +1199,33 @@
      "creditUrl": "https://doi.org/10.1038/s41746-026-03640-z"
     },
     {
-     "image": "https://dr-goldman.github.io/gallery/023-corticospinal-tract-dbs-motor-contractions/05-explainer-terms.jpg?v=4d147d765c76",
-     "kind": "explainer",
-     "alt": "Four terms to know: deep brain stimulation (DBS), corticospinal tract, motor contraction threshold and directional lead. Sources cited on the slide.",
-     "credit": "Summary slide, sources cited on the slide",
-     "license": null,
-     "noEdits": false,
-     "nonCommercial": false
-    },
-    {
-     "image": "https://dr-goldman.github.io/gallery/023-corticospinal-tract-dbs-motor-contractions/06-model-methods.jpg?v=f2fdfd4d2f01",
+     "image": "https://dr-goldman.github.io/gallery/023-corticospinal-tract-dbs-motor-contractions/05-ai-inputs.jpg?v=7d54dbdd3e52",
      "kind": "infographic",
-     "alt": "How the model works: an intraoperative cohort of 42 patients (352 stimulation sites), 11 of them in a postoperative sub-cohort (176 contacts). Three steps: simulate the share of fibers activated in each of ten PLIC segments, predict the probability of a motor contraction, and test with leave-one-patient-out cross-validation at a single center.",
-     "credit": "Summary slide, sources cited on the slide",
-     "license": null,
-     "noEdits": false,
-     "nonCommercial": false
-    },
-    {
-     "image": "https://dr-goldman.github.io/gallery/023-corticospinal-tract-dbs-motor-contractions/07-fig1.jpg?v=2a22dbff5898",
-     "kind": "figure",
-     "alt": "Figure 1 from the paper: the modeling and prediction framework.",
-     "credit": "Figure 1, Roediger J, et al. npj Digital Medicine (2026)",
+     "alt": "Inputs and outputs: one stimulation, described by electrode position, the % of fibers activated in each of 10 segments of the PLIC, and amplitude in 0.5-mA steps up to 7 mA. Training labels: 7261 observations, 3457 with a contraction present and 3804 absent, from 42 patients (352 sites), 11 of them tested again after surgery (176 contacts). Output: the probability of a motor contraction; the threshold is the amplitude where it reaches 50%. Each patient was predicted by a model trained on the others.",
+     "credit": "Roediger J, et al. npj Digital Medicine (2026), Fig. 1a. Cropped.",
      "license": "CC BY 4.0",
-     "noEdits": true,
+     "noEdits": false,
      "nonCommercial": false,
      "creditUrl": "https://doi.org/10.1038/s41746-026-03640-z"
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/023-corticospinal-tract-dbs-motor-contractions/06-ai-numbers.jpg?v=97be25a8e1a1",
+     "kind": "infographic",
+     "alt": "What the AI reads: a stimulation as a column of numbers, shown as a colored grid. 10 numbers for fiber activation (%), one per PLIC segment, plus the amplitude in mA; 7261 columns, one for each site at each tested amplitude. Rows below the grid show observed and predicted motor contractions.",
+     "credit": "Roediger J, et al. npj Digital Medicine (2026), Fig. 1b. Cropped.",
+     "license": "CC BY 4.0",
+     "noEdits": false,
+     "nonCommercial": false,
+     "creditUrl": "https://doi.org/10.1038/s41746-026-03640-z"
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/023-corticospinal-tract-dbs-motor-contractions/07-ai-terms.jpg?v=332aabd790ec",
+     "kind": "explainer",
+     "alt": "Four model terms at a glance: pathway activation modeling, contraction threshold, principal component analysis and mixed-effects model. Sources cited on the slide.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
     },
     {
      "image": "https://dr-goldman.github.io/gallery/023-corticospinal-tract-dbs-motor-contractions/08-key-finding.jpg?v=845aee903d97",
@@ -360,7 +1500,7 @@
     "license": null,
     "url": "https://doi.org/10.1227/neu.0000000000004329"
    },
-   "summary": "The authors write that NSAIDs offer effective, opioid-sparing analgesia but remain underused in neurosurgical practice due to concerns regarding postoperative intracranial hemorrhage (ICH). They aimed to evaluate the safety of early postoperative NSAID use following elective craniotomies.\n\nMethods:\n- Retrospective cohort from the TriNetX database: adults (≥18 years) who underwent elective craniotomy procedures between 2016 and 2026\n- NSAID administration within 0 to 7 days following surgery vs no NSAID exposure during postoperative days 0 to 7\n- 1:1 propensity score matching, 4130 patients in each cohort\n- Primary outcome: ICH within 30 days of surgery\n\nResults:\n- ICH: 3.90% with early NSAID use vs 3.35% with no NSAID use (RR 1.16, 95% CI 0.93-1.46; P = .187, not significant)\n- Ketorolac vs no NSAIDs: 2.96% vs 3.32% (RR 0.89, 95% CI 0.61-1.29; P = .539, not significant)\n- Ketorolac vs other NSAIDs: 2.63% vs 3.15% (RR 0.84, 95% CI 0.55-1.26; P = .392, not significant)\n- Reoperation for postoperative hemorrhage was rare, with insufficient event counts to generate reliable risk estimates\n\nThe authors conclude that early postoperative NSAID use following craniotomy was not associated with a statistically significant increase in 30-day ICH in this large multi-institutional database study, and that these findings may help inform postoperative analgesic decision-making in appropriately selected adult patients.",
+   "summary": "The authors write that NSAIDs offer effective, opioid-sparing analgesia but remain underused in neurosurgical practice due to concerns regarding postoperative intracranial hemorrhage (ICH). They aimed to evaluate the safety of early postoperative NSAID use following elective craniotomies.\n\nMethods:\n- Retrospective cohort from the TriNetX database: adults (≥18 years) who underwent elective craniotomy procedures between 2016 and 2026\n- NSAID administration within 0 to 7 days following surgery vs no NSAID exposure during postoperative days 0 to 7\n- 1:1 propensity score matching, 4130 patients in each cohort\n- Primary outcome: ICH within 30 days of surgery\n\nResults:\n- ICH: 3.90% with early NSAID use vs 3.35% with no NSAID use (RR 1.16, 95% CI 0.93-1.46; P = .187, not significant)\n- Ketorolac vs no NSAIDs: 2.96% vs 3.32% (RR 0.89, 95% CI 0.61-1.29; P = .539, not significant)\n- Ketorolac vs other NSAIDs: 2.63% vs 3.15% (RR 0.84, 95% CI 0.55-1.26; P = .392, not significant)\n- Reoperation for postoperative hemorrhage was rare, with insufficient event counts to generate reliable risk estimates\n\nThe authors conclude that early postoperative NSAID use following craniotomy was not associated with a statistically significant increase in 30-day ICH in this large multi-institutional database study.",
    "slides": [
     {
      "image": "https://dr-goldman.github.io/gallery/020-nsaid-craniotomy-ich/02-title.jpg?v=9b9879829a07",
@@ -1096,7 +2236,7 @@
     "license": null,
     "url": "https://doi.org/10.1227/neu.0000000000004312"
    },
-   "summary": "The authors write that raised intracranial pressure (ICP) is a major clinical concern in fibroblast growth factor receptor 2 (FGFR2)-related craniosynostoses, and that it is largely unknown how genetics, posterior fossa volume, foramen magnum stenosis, and jugular foramina stenosis contribute to its occurrence.\n\nMethods:\n- Patients with FGFR2-related craniosynostosis with available digital CT scans and MRI, treated between 2007 and 2019 at Hôpital Necker-Enfants Malades, and age-matched controls\n- 92 included: 48 with Crouzon/Pfeiffer syndrome, 8 with Apert syndrome, and 36 controls\n- Raised ICP defined by considering clinical symptoms, radiological signs, and papilledema\n- Posterior fossa volume, foramen magnum stenosis, and jugular foramina stenosis quantified after segmentation\n\nResults:\n- 77% of the patients had raised ICP, 14% obstructive hydrocephalus, 46% tonsillar herniation, and 7% cloverleaf skull\n- Raised ICP was most strongly associated with foramen magnum stenosis (P = .008)\n- Foramen magnum stenosis, jugular foramina stenosis on the left side, and small posterior fossa volume were associated with raised ICP and cysteine changes (P = .02) or Ala391Glu mutations (P = .017)\n\nThe authors conclude that foramen magnum stenosis is strongly associated with raised ICP when added factors such as venous hypertension due to jugular foramina stenosis or craniocerebellar disproportion are present, and that cysteine changes and Ala391Glu mutations seem to constitute risk factors.",
+   "summary": "The authors write that raised intracranial pressure (ICP) is a major clinical concern in fibroblast growth factor receptor 2 (FGFR2)-related craniosynostoses, and that it is largely unknown how genetics, posterior fossa volume, foramen magnum stenosis, and jugular foramina stenosis contribute to its occurrence.\n\nMethods:\n- Patients with FGFR2-related craniosynostosis with available digital CT scans and MRI, treated between 2007 and 2019 at Hôpital Necker-Enfants Malades, and age-matched controls\n- 92 included: 48 with Crouzon/Pfeiffer syndrome, 8 with Apert syndrome, and 36 controls\n- Raised ICP defined by considering clinical symptoms, radiological signs, and papilledema\n\nResults:\n- 77% of the patients had raised ICP, 14% obstructive hydrocephalus, 46% tonsillar herniation, and 7% cloverleaf skull\n- Raised ICP was most strongly associated with foramen magnum stenosis (P = .008)\n- Foramen magnum stenosis, jugular foramina stenosis on the left side, and small posterior fossa volume were associated with raised ICP and cysteine changes (P = .02) or Ala391Glu mutations (P = .017)\n\nThe authors conclude that foramen magnum stenosis is strongly associated with raised ICP when added factors such as venous hypertension due to jugular foramina stenosis or craniocerebellar disproportion are present, and that cysteine changes and Ala391Glu mutations seem to constitute risk factors.",
    "slides": [
     {
      "image": "https://dr-goldman.github.io/gallery/012-fgfr2-craniosynostosis-icp/02-title.jpg?v=c9a6f1a446a6",
@@ -1220,36 +2360,36 @@
      "nonCommercial": true
     },
     {
-     "image": "https://dr-goldman.github.io/gallery/011-meningioma-peritumoral-ai/03-background.jpg?v=1b464c5e6750",
+     "image": "https://dr-goldman.github.io/gallery/011-meningioma-peritumoral-ai/03-background.jpg?v=bff99c35abc5",
      "kind": "infographic",
-     "alt": "Background and aim: who will recur after radiotherapy?",
+     "alt": "Background and cohort: reliable preoperative risk stratification remains challenging for meningioma patients receiving adjuvant radiotherapy. 250 patients at 3 centers, 41 recurrences (16.4%), retrospective. WHO grade 1: 54, grade 2: 176, grade 3: 20. Recurrence by hospital: Huashan (training, internal validation) n = 197, 13.7%; Gamma (external test 1) n = 25, 12.0%; RenJi (external test 2) n = 28, 39.3%.",
      "credit": "Summary slide, sources cited on the slide",
      "license": null,
      "noEdits": false,
      "nonCommercial": false
     },
     {
-     "image": "https://dr-goldman.github.io/gallery/011-meningioma-peritumoral-ai/04-methods.jpg?v=8f14a77ef810",
+     "image": "https://dr-goldman.github.io/gallery/011-meningioma-peritumoral-ai/04-ai-inputs.jpg?v=2a869d01c4fe",
      "kind": "infographic",
-     "alt": "Methods: 250 patients at three neurosurgical centers; 41 recurrences, 16.4%.",
-     "credit": "Summary slide, sources cited on the slide",
-     "license": null,
+     "alt": "Inputs and outputs: 3 adjacent slices each from T1, T2 and contrast-enhanced T1 MRI, plus clinical data such as age, WHO grade, prior surgery and extent of resection. Three regions were compared, tumor only, tumor + 1 cm and tumor + 2 cm; the 1-cm margin generalized best and was kept. Training labels: recurred, or did not, judged on follow-up MRI. Output: the risk of recurrence at 3, 5 and 8 years, and a low-risk or high-risk group. The example brain is a public scan, not a study patient; outlines are drawn for illustration.",
+     "credit": "Example scan: Aerts & Marinazzo, OpenNeuro ds001226",
+     "license": "CC0",
      "noEdits": false,
      "nonCommercial": false
     },
     {
-     "image": "https://dr-goldman.github.io/gallery/011-meningioma-peritumoral-ai/05-explainer-terms.jpg?v=cb7762ea7c29",
+     "image": "https://dr-goldman.github.io/gallery/011-meningioma-peritumoral-ai/05-ai-numbers.jpg?v=ae7a589b53ae",
+     "kind": "infographic",
+     "alt": "What the AI reads: a scan as a grid of numbers, the brightness of each point from 0 to 255. 3 sequences, 3 slices each, and 2048 numbers, the deep learning features the network drew from each patient's MRI. The example brain is a public scan, not a study patient.",
+     "credit": "Example scan: Aerts & Marinazzo, OpenNeuro ds001226",
+     "license": "CC0",
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/011-meningioma-peritumoral-ai/06-ai-terms.jpg?v=9b1f4af43184",
      "kind": "explainer",
-     "alt": "Three terms used in this study: radiomics, ResNet and C-index. Sources cited on the slide.",
-     "credit": "Summary slide, sources cited on the slide",
-     "license": null,
-     "noEdits": false,
-     "nonCommercial": false
-    },
-    {
-     "image": "https://dr-goldman.github.io/gallery/011-meningioma-peritumoral-ai/06-model.jpg?v=08c4aad75ccd",
-     "kind": "infographic",
-     "alt": "The model: 2.5D input, three regions compared, three feature types, late fusion.",
+     "alt": "Four AI terms at a glance: radiomics, ResNet, late fusion and C-index. Sources cited on the slide.",
      "credit": "Summary slide, sources cited on the slide",
      "license": null,
      "noEdits": false,
@@ -1266,18 +2406,18 @@
      "nonCommercial": true
     },
     {
-     "image": "https://dr-goldman.github.io/gallery/011-meningioma-peritumoral-ai/08-key-finding.jpg?v=530ba0fa6558",
+     "image": "https://dr-goldman.github.io/gallery/011-meningioma-peritumoral-ai/08-key-finding.jpg?v=77b821c6999c",
      "kind": "infographic",
-     "alt": "Key finding: the 1-cm peritumoral region provided the most transferable imaging representation.",
+     "alt": "Key finding, ROC AUC for classifying meningioma recurrence after adjuvant radiotherapy: the 1-cm peritumoral region provided the most transferable imaging representation. Training, validation, test1 and test2: tumor only 0.848, 0.677, 0.692, 0.617; tumor + 1 cm 0.809, 0.729, 0.778, 0.733; tumor + 2 cm 0.769, 0.687, 0.629, 0.600. Test1 and test2 are the external cohorts.",
      "credit": "Summary slide, sources cited on the slide",
      "license": null,
      "noEdits": false,
      "nonCommercial": false
     },
     {
-     "image": "https://dr-goldman.github.io/gallery/011-meningioma-peritumoral-ai/09-results.jpg?v=437883bb13e7",
+     "image": "https://dr-goldman.github.io/gallery/011-meningioma-peritumoral-ai/09-results.jpg?v=a0271eebf9d2",
      "kind": "infographic",
-     "alt": "Results: the clinical plus deep learning model reached a mean C-index of 0.856 across cohorts. Risk groups did not reach significance in test1, P = 0.096.",
+     "alt": "Results, C-index for predicting meningioma recurrence after adjuvant radiotherapy: the clinical plus deep learning model (CL + DL) reached a mean C-index of 0.856 across the four cohorts, vs 0.796 clinical, 0.777 deep learning and 0.641 radiomics. Both signatures were independently associated with recurrence: clinical HR 1.923 (P = 0.002), DL HR 1.833 (P = 0.003). Risk groups separated in training, validation and test2; test1 did not reach significance (P = 0.096).",
      "credit": "Summary slide, sources cited on the slide",
      "license": null,
      "noEdits": false,
@@ -1320,7 +2460,7 @@
     "license": "CC BY 4.0",
     "url": "https://doi.org/10.2196/93147"
    },
-   "summary": "The authors aimed to identify routinely available preoperative factors associated with POD and to develop and externally validate a preoperative risk stratification approach for patients with cervical spondylotic myelopathy (CSM).\n\nMethods:\n- 789 surgically treated patients with CSM from 3 clinical centers: a retrospective cohort of 640 (training n=479, internal test n=161) and a prospective external cohort of 149\n- LASSO regression to identify the most informative factors\n\nResults:\n- POD occurred in 22.3% (107/479) of the training cohort, 22.4% (36/161) of the internal test cohort and 24.8% (37/149) of the external validation cohort\n- Eleven preoperative factors were retained (listed on slide 6)\n- The final stacking-based approach achieved an AUC of 0.835 (95% CI 0.760-0.902) in the internal test cohort and 0.821 (95% CI 0.738-0.892) in the external validation cohort\n- At the prespecified threshold of 0.158, sensitivity and specificity were 77.8% and 63.2% (internal test) and 83.8% and 67% (external validation)\n- Age and monocyte count contributed most strongly to individual risk estimates\n\nThe authors conclude that preoperative POD risk in patients with CSM can be stratified using a small set of routinely available clinical and laboratory factors, with consistent performance in independent internal and prospective external cohorts. Further validation in larger and geographically diverse populations is required before routine clinical use.",
+   "summary": "The authors aimed to develop and externally validate a preoperative risk stratification approach for patients with cervical spondylotic myelopathy (CSM).\n\nMethods:\n- 789 surgically treated patients with CSM from 3 clinical centers: a retrospective cohort of 640 (training n=479, internal test n=161) and a prospective external cohort of 149\n\nResults:\n- POD occurred in 22.3% (107/479) of the training cohort, 22.4% (36/161) of the internal test cohort and 24.8% (37/149) of the external validation cohort\n- Eleven preoperative factors were retained (listed on slide 5)\n- The final stacking-based approach achieved an AUC of 0.835 (95% CI 0.760-0.902) in the internal test cohort and 0.821 (95% CI 0.738-0.892) in the external validation cohort\n- At the prespecified threshold of 0.158, sensitivity and specificity were 77.8% and 63.2% (internal test) and 83.8% and 67% (external validation)\n- Age and monocyte count contributed most strongly to individual risk estimates\n\nThe authors conclude that preoperative POD risk in patients with CSM can be stratified using a small set of routinely available clinical and laboratory factors, with consistent performance in independent internal and prospective external cohorts. Further validation in larger and geographically diverse populations is required before routine clinical use.",
    "slides": [
     {
      "image": "https://dr-goldman.github.io/gallery/010-csm-delirium-risk/02-title.jpg?v=95554c1a9c7e",
@@ -1350,37 +2490,36 @@
      "nonCommercial": false
     },
     {
-     "image": "https://dr-goldman.github.io/gallery/010-csm-delirium-risk/05-explainer-terms.jpg?v=7db5abedf4fe",
+     "image": "https://dr-goldman.github.io/gallery/010-csm-delirium-risk/05-ai-inputs.jpg?v=9f09be30955d",
+     "kind": "infographic",
+     "alt": "Inputs and outputs: 30 preoperative variables for each patient, 11 kept by LASSO regression and used by the model: ESR, CRP, monocytes, total bilirubin, direct bilirubin, AST, cervical spine instability, diabetes, age, sex and BMI. Training labels: 479 patients, 107 had postoperative delirium and 372 did not. Output: the estimated risk of postoperative delirium, before surgery, for one patient.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/010-csm-delirium-risk/06-ai-numbers.jpg?v=02775357cbc3",
+     "kind": "infographic",
+     "alt": "What the AI reads: a patient as a row of numbers, 11 for every patient, 7 of them shown. The values are the representative high-risk patient in the paper's Figure 6C; the model's output for this patient, who developed delirium, was 0.91.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/010-csm-delirium-risk/07-ai-terms.jpg?v=66164da914f1",
      "kind": "explainer",
-     "alt": "Three terms used in this study: 3D-CAM, ROC AUC and SHAP. Sources cited on the slide.",
+     "alt": "Four AI terms at a glance: LASSO, stacking ensemble, ROC AUC and SHAP. Sources cited on the slide.",
      "credit": "Summary slide, sources cited on the slide",
      "license": null,
      "noEdits": false,
      "nonCommercial": false
     },
     {
-     "image": "https://dr-goldman.github.io/gallery/010-csm-delirium-risk/06-model.jpg?v=7c433fb37ca9",
+     "image": "https://dr-goldman.github.io/gallery/010-csm-delirium-risk/08-key-finding.jpg?v=a5db2a69aad0",
      "kind": "infographic",
-     "alt": "The model: eleven preoperative predictors, twelve algorithms compared, stacking ensemble selected.",
-     "credit": "Summary slide, sources cited on the slide",
-     "license": null,
-     "noEdits": false,
-     "nonCommercial": false
-    },
-    {
-     "image": "https://dr-goldman.github.io/gallery/010-csm-delirium-risk/07-fig1.jpg?v=a16ce64b8b3e",
-     "kind": "figure",
-     "alt": "Figure 1 from the paper: study flowchart.",
-     "credit": "Figure 1, Feng S, et al. JMIR Med Inform 2026;14:e93147",
-     "creditUrl": "https://doi.org/10.2196/93147",
-     "license": "CC BY 4.0",
-     "noEdits": true,
-     "nonCommercial": false
-    },
-    {
-     "image": "https://dr-goldman.github.io/gallery/010-csm-delirium-risk/08-key-finding.jpg?v=3e09348241c4",
-     "kind": "infographic",
-     "alt": "Key finding: ROC AUC 0.821 in the external validation cohort and 0.835 in the internal test cohort.",
+     "alt": "Key finding, ROC AUC for postoperative delirium (POD) risk after cervical spine surgery for cervical spondylotic myelopathy: 0.821 (95% CI 0.738–0.892) in the external validation cohort (n=149) and 0.835 in the internal test cohort. At the prespecified operating threshold of 0.158: sensitivity 83.8% external and 77.8% internal; specificity 67% external and 63.2% internal. The authors note that the stacking model's advantage over several simpler models was modest.",
      "credit": "Summary slide, sources cited on the slide",
      "license": null,
      "noEdits": false,
@@ -1397,7 +2536,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://dr-goldman.github.io/gallery/010-csm-delirium-risk/10-conclusion.jpg?v=a271ff9c8874",
+     "image": "https://dr-goldman.github.io/gallery/010-csm-delirium-risk/10-conclusion.jpg?v=e34365522d9c",
      "kind": "infographic",
      "alt": "The authors' conclusion and full citation.",
      "credit": "Summary slide, sources cited on the slide",
@@ -1409,8 +2548,8 @@
   },
   {
    "slug": "scc-dbs-depression",
-   "postedAt": null,
-   "instagramUrl": null,
+   "postedAt": "2027-01-01",
+   "instagramUrl": "https://www.instagram.com/p/DhqZg6zGof8/",
    "topics": [
     "Functional",
     "Deep brain stimulation"
@@ -1434,7 +2573,7 @@
     "correctionUrl": "https://doi.org/10.1016/j.brs.2026.103136",
     "url": "https://doi.org/10.1016/j.brs.2025.08.017"
    },
-   "summary": "Deep brain stimulation (DBS) of the subcallosal cingulate (SCC) has been investigated clinically for treatment-resistant depression (TRD). The initial BROADEN study was halted after an interim futility analysis, but long-term follow-up data from this and other cohorts demonstrated sustained improvement in depressive symptoms.\n\nMethods:\n- Data from 5 studies, including BROADEN, used to evaluate long-term safety and effectiveness\n- Measures: percent change in MADRS and HDRS-17, response, partial response and remission rates\n\nResults:\n- 172 subjects implanted in 5 studies across 5 countries; average age 47.9 years, 88% had received electroconvulsive therapy\n- Average MADRS reduction was 43% at 12 months and 53% at 24 months post-device activation\n- Response rates of 46% and 55%, and partial response rates of 13.3% and 15.5%, respectively\n- Observed case and sensitivity analyses for both MADRS and HDRS-17 showed a significant reduction in depressive symptoms at each follow-up visit\n- Safety data from four studies included 151 implanted subjects with 523 patient-years; incidence of suicide was 0.55 per 100 patient-years\n\nThe authors conclude that active SCC DBS shows continuous and sustained improvement in depressive symptomatology from the first year onward. While several limitations may impact the validity of these findings, SCC DBS has the possibility to provide a safe and durable treatment for TRD.",
+   "summary": "Deep brain stimulation (DBS) of the subcallosal cingulate (SCC) has been investigated clinically for treatment-resistant depression (TRD). The initial BROADEN study was halted after an interim futility analysis, but long-term follow-up data from this and other cohorts demonstrated sustained improvement in depressive symptoms.\n\nMethods:\n- Measures: percent change in MADRS and HDRS-17, response, partial response and remission rates\n\nResults:\n- 172 subjects implanted in 5 studies across 5 countries; average age 47.9 years, 88% had received electroconvulsive therapy\n- Average MADRS reduction was 43% at 12 months and 53% at 24 months post-device activation\n- Response rates of 46% and 55%, and partial response rates of 13.3% and 15.5%, respectively\n- Observed case and sensitivity analyses for both MADRS and HDRS-17 showed a significant reduction in depressive symptoms at each follow-up visit\n- Safety data from four studies included 151 implanted subjects with 523 patient-years; incidence of suicide was 0.55 per 100 patient-years\n\nThe authors conclude that active SCC DBS shows continuous and sustained improvement in depressive symptomatology from the first year onward. While several limitations may impact the validity of these findings, SCC DBS has the possibility to provide a safe and durable treatment for TRD.",
    "slides": [
     {
      "image": "https://dr-goldman.github.io/gallery/009-scc-dbs-depression/02-title.jpg?v=60699db7c430",
