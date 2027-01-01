@@ -1,0 +1,33 @@
+Cover art: "The Gate Opens"
+Inside a brain capillary, the ringing bubbles are microbubbles stirred by focused ultrasound. The gap in the wall is the blood-brain barrier opening, the gold is the drug passing through, and the white threads are the signals the model reads.
+
+Development of Machine Learning Models Using Passive Acoustic Mapping and B-Mode Imaging to Assess and Predict Focused Ultrasound-Mediated Blood-Brain Barrier Opening in Pediatric Patients With Diffuse Midline Glioma
+New in Advanced Science
+First author: Fotios N. Tsitsos, Columbia University, New York, USA
+
+Diffuse midline glioma is an aggressive pediatric brain cancer with no effective treatment, partly because the blood-brain barrier (BBB) limits drug delivery. Focused ultrasound can open the BBB, but confirming it relies on contrast-enhanced MRI, whose repeated use may cause toxicity.
+
+🧠 Methods
+• 27 sessions in pediatric patients, with panobinostat or etoposide
+• Ultrasound- and neuronavigation-derived metrics compared between successful and failed openings
+• Classifiers trained to predict success
+
+📊 Results
+• Cavitation was higher in successful sessions: harmonic 7.6x, ultraharmonic 17.7x, broadband 17.2x (p < 0.01)
+• Best model (5 inputs): 96% accuracy and AUC 0.99 for predicting successful opening (p < 0.001)
+• It was also correct on 4 unseen sessions, 2 from an Alzheimer's disease trial
+
+The authors conclude that success can be predicted from ultrasound imaging alone, prior to MRI confirmation. They urge caution about large-scale generalizations until more data become available.
+
+📄 Tsitsos FN, Bae S, Jiménez-Gambín S, et al. Adv Sci 2026;e79187
+DOI: https://doi.org/10.1002/advs.79187
+Figure 1 panels: CC BY 4.0, cropped
+
+#AiArt #DMG #FocusedUltrasound #Neurosurgery #MachineLearning
+---- X / Twitter ----
+
+Can ultrasound tell if the blood-brain barrier opened, before MRI? In 27 sessions in pediatric diffuse midline glioma, the best model predicted successful opening with 96% accuracy (AUC 0.99).
+
+Tsitsos et al., Advanced Science
+https://doi.org/10.1002/advs.79187
+#AiArt
