@@ -3,6 +3,7 @@ The parasellar region, seen from the front, becomes a landscape: the pituitary i
 
 A Novel and Cost-Effective Technique for Quantitative Measurement of Endoscopic Photogrammetric Model
 New in Operative Neurosurgery
+First author: Amedeo Piazza, Mayo Clinic, Rochester, Minnesota, USA
 
 Endoscopic endonasal approaches require precise evaluation of the area of exposure and the maneuverability each approach provides. Current methodologies primarily rely on CT scans and neuronavigation systems, which entail significant financial investment. The authors aimed to develop and validate a cost-effective alternative using an endoscopic photogrammetric model.
 

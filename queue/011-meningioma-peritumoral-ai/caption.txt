@@ -2,6 +2,7 @@ Cover art: "The Recurrence Clock"
 The rim of brain around a meningioma has become a golden clock dial, and a robotic fingertip reads it. The rim is the peritumoral MRI region the AI model analyzes, and the clock is the risk of recurrence after radiotherapy.
 
 Multimodal artificial intelligence integrating peritumoral MRI and clinical data stratifies meningioma recurrence risk after radiotherapy. Published in npj Digital Medicine.
+First author: Leihao Ren, Huashan Hospital, Fudan University, Shanghai, China
 
 This retrospective multicenter study developed and externally validated a multimodal AI model integrating peritumoral multiparametric MRI and clinicopathological data to predict post-radiotherapy recurrence.
 

@@ -3,6 +3,7 @@ One pane holds the arterial phase of the angiogram, the other the capillary phas
 
 A multimodal transformer integrating arterial- and capillary-phase DSA for predicting malignant cerebral edema after mechanical thrombectomy
 New in European Journal of Radiology
+First author: Sheng Hu, the Fourth Affiliated Hospital of School of Medicine, Zhejiang University, Yiwu, China
 
 The authors developed and externally evaluated a multimodal Transformer that uses digital subtraction angiography (DSA), clinical variables and early postoperative CT findings to predict subsequent malignant cerebral edema (MCE), 24 hours after mechanical thrombectomy (MT).
 

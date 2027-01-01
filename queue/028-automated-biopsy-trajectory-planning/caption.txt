@@ -3,6 +3,7 @@ The keyholes in the glass skull stand for the candidate skull entry points cover
 
 Automated and Deterministic Trajectory Planning for Stereotactic Brain Biopsy Using Patient-Specific Anatomical Modeling and Exhaustive Discrete Search
 New in the Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC 2026)
+First author: Mohammad Jafari Vayeghan, College of Engineering, University of Tehran, Tehran, Iran
 
 The authors write that hemorrhagic complications occur in 0.7-5.2% of stereotactic brain biopsies, "often due to suboptimal trajectory planning rather than intraoperative deviation." Manual planning takes 12-30 minutes and is operator-dependent.
 

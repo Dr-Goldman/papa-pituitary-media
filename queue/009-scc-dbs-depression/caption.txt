@@ -2,11 +2,11 @@ Cover art: "Lighthouse Mind"
 A midsagittal brain sends one beam of light from its frontal lobe to the horizon of a still sea, standing for subcallosal cingulate DBS and the sustained improvement in depressive symptoms the authors report.
 
 Revisiting subcallosal cingulate deep brain stimulation for depression: Long-term safety and effectiveness outcomes from a pooled analysis of 172 implanted patients. Published in Brain Stimulation.
+First author: Lyndahl M. Himes, Abbott Laboratories, USA
 
 Deep brain stimulation (DBS) of the subcallosal cingulate (SCC) has been investigated clinically for treatment-resistant depression (TRD). The initial BROADEN study was halted after an interim futility analysis, but long-term follow-up data from this and other cohorts demonstrated sustained improvement in depressive symptoms.
 
 Methods:
-- Data from 5 studies, including BROADEN, used to evaluate long-term safety and effectiveness
 - Measures: percent change in MADRS and HDRS-17, response, partial response and remission rates
 
 Results:

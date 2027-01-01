@@ -2,12 +2,12 @@ Cover art: "Cervical Lighthouse"
 A lighthouse built from a cervical spine shines into a brain-shaped storm at sea. The spine is surgery for cervical spondylotic myelopathy, the storm is postoperative delirium (POD), and the beam is the preoperative risk stratification the authors developed.
 
 Preoperative Risk Stratification for Postoperative Delirium After Cervical Spine Surgery in Patients With Cervical Spondylotic Myelopathy: Multicenter Real-World Study. New in JMIR Medical Informatics.
+First author: Sitan Feng, Affiliated Hospital of Youjiang Medical University for Nationalities, Baise, China
 
-The authors aimed to identify routinely available preoperative factors associated with POD and to develop and externally validate a preoperative risk stratification approach for patients with cervical spondylotic myelopathy (CSM).
+The authors aimed to develop and externally validate a preoperative risk stratification approach for patients with cervical spondylotic myelopathy (CSM).
 
 Methods:
 - 789 surgically treated patients with CSM from 3 clinical centers: a retrospective cohort of 640 (training n=479, internal test n=161) and a prospective external cohort of 149
-- LASSO regression to identify the most informative factors
 
 Results:
 - POD occurred in 22.3% (107/479) of the training cohort, 22.4% (36/161) of the internal test cohort and 24.8% (37/149) of the external validation cohort

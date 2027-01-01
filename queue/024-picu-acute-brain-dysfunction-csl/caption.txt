@@ -2,6 +2,7 @@ Cover art: "The Robot Gardener"
 The robot stands for the algorithms. The cut branches are the biomarkers left out, and the few white blossoms are the limited set kept to predict acquired acute brain dysfunction.
 
 Parsimonious Predictive Models of Acute Brain Dysfunction in the Pediatric Intensive Care Unit Using Expert Knowledge and Causal Structure Learning. New in JMIR Medical Informatics.
+First author: Eddie Perez Claudio, School of Medicine, University of Pittsburgh, Pittsburgh, USA
 
 Between 8.6% and 20.4% of children admitted to the pediatric intensive care unit (PICU) acquire secondary brain injuries or related morbidities. The authors explored whether clinician expertise plus causal structure learning could predict acquired acute brain dysfunction (ABD) with a limited set of biomarkers.
 

@@ -3,6 +3,7 @@ The lantern is stimulation of the subthalamic nucleus, and the turquoise river b
 
 Biophysical modeling of corticospinal tract activation predicts motor contractions in subthalamic deep brain stimulation
 New in npj Digital Medicine
+First author: Jan Roediger, Charité - Universitätsmedizin Berlin, Berlin, Germany
 
 Stimulation-induced motor contractions are among the most common dose-limiting side effects in subthalamic nucleus deep brain stimulation (DBS) for Parkinson’s disease, yet no quantitative models exist to predict their occurrence from imaging data.
 

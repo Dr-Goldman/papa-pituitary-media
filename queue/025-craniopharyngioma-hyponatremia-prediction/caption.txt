@@ -3,6 +3,7 @@ The brain is carved from salt, and the sea carrying it away is hyponatremia, a f
 
 Multimodal prediction of hyponatremia after craniopharyngioma surgery using MRI and clinical data
 New in Frontiers in Endocrinology
+First author: Shumei Zhang, The First Affiliated Hospital, Fujian Medical University, Fuzhou, China
 
 The authors built a multimodal model that combines preoperative MRI with preoperative and intraoperative clinical data to predict hyponatremia, defined as serum sodium <135 mmol/L within 2 weeks after surgery.
 

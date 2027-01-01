@@ -2,6 +2,7 @@ Cover art: "The Loom"
 Three spools feed one tapestry of the brain: the red, blue and violet threads are the lesion, DBS and TMS datasets, and the gold weave they form is the convergent memory network.
 
 A network target for verbal episodic memory dysfunction derived from brain lesions and stimulation sites. New in Nature Communications.
+First author: Calvin W. Howard, Mass General Brigham, Harvard Medical School, Boston, USA
 
 The authors note that therapeutic brain stimulation holds promise in treating episodic memory dysfunction, but recent trials have produced heterogenous results, and uncertainty in the neuroanatomical target may contribute.
 

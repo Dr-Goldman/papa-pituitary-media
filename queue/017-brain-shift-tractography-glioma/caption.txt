@@ -2,6 +2,7 @@ Cover art: "Through the Ring"
 The blue ring is the intraoperative MRI. On one side the silver fibers are the IFOF on pre-operative tractography, on the other the gold fibers are the IFOF during surgery, and the step where they meet is the fiber shift.
 
 The influence of brain shift on ioMRI-based tractography for the corticospinal tract and the inferior fronto-occipital fasciculus in human gliomas. New in Acta Neurochirurgica.
+First author: Johanna Dahn, Charité - Universitätsmedizin Berlin, Berlin, Germany
 
 The authors investigated how brain shift after glioma resection influences the accuracy of pre-operative tractography of the corticospinal tract (CST) and inferior fronto-occipital fasciculus (IFOF).
 
