@@ -17,7 +17,7 @@ The authors conclude that the results support its potential value for side-effec
 
 📄 Roediger J, et al. npj Digit Med 2026;9:1076
 DOI: https://doi.org/10.1038/s41746-026-03640-z
-Figure 1: CC BY 4.0 (cropped on the anatomy slide)
+Figure 1, cropped: CC BY 4.0
 
 #AiArt #DeepBrainStimulation #ParkinsonsDisease #Neurosurgery #Neurology
 
