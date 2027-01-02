@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2027-01-01T19:45:41Z",
+ "updatedAt": "2027-01-02T17:02:17Z",
  "instagram": "https://www.instagram.com/matthew__goldman_md/",
  "pieces": [
   {
@@ -604,7 +604,7 @@
     "license": null,
     "url": "https://doi.org/10.1109/EMBC60369.2026.11837197"
    },
-   "summary": "The authors write that hemorrhagic complications occur in 0.7-5.2% of stereotactic brain biopsies, \"often due to suboptimal trajectory planning rather than intraoperative deviation.\" Manual planning takes 12-30 minutes and is operator-dependent.\n\n🧠 They developed a fully automated framework:\n• Deep learning segments the cerebral vasculature (DSC 86.09%) and tumor core (DSC 75.79%) from T1-weighted contrast-enhanced MRI\n• A geometric hairline constraint defines valid skull entry zones: 27,051 candidate points vs. 500-2,000 in manual regions of interest\n• A deterministic exhaustive search guarantees global-optimal trajectories\n\n📊 Validation in 137 consecutive patients\n• 5 mm probe envelope: planning success of 99.3% at the patient level and 98.5% at the tumor cluster level\n• Mean computation time: 10.54 seconds per patient, with five spatially diverse alternative trajectories\n• 6 mm envelope: patient-level success of 92.7%, with explicit failure flagging in the remaining cases\n\nQualitative review by independent neurosurgeons confirmed clinical feasibility. The authors conclude that the framework is positioned for prospective clinical validation.",
+   "summary": "The authors write that hemorrhagic complications occur in 0.7-5.2% of stereotactic brain biopsies, \"often due to suboptimal trajectory planning rather than intraoperative deviation.\" Manual planning takes 12-30 minutes and is operator-dependent.\n\n🧠 Their automated, deterministic framework combines deep learning, patient-specific anatomical modeling and exhaustive discrete search:\n• Maps cerebral vessels (DSC 86.09%) and tumor core (DSC 75.79%) from contrast-enhanced T1 MRI\n• Evaluates an average of 27,051 candidate skull entry points per patient, vs. 500-2,000 in manual regions of interest\n• Balances path length against clearance from critical anatomy\n\n🔑 In one representative case, it evaluated 27,573 candidate entry points, identified 545 valid non-colliding trajectories and reported the five lowest-cost, spatially distinct options.\n\n📊 Retrospective evaluation, 137 consecutive patients\n• 5 mm probe envelope: at least one feasible trajectory in 99.3% of patients\n• 6 mm envelope: 92.7%, with infeasible cases explicitly flagged\n• Mean computation time: 10.54 seconds per patient\n\nQualitative review by independent neurosurgeons confirmed clinical feasibility. The authors position the framework for prospective clinical validation.",
    "slides": [
     {
      "image": "https://dr-goldman.github.io/gallery/028-automated-biopsy-trajectory-planning/02-title.jpg?v=124af45cffc7",
@@ -616,25 +616,16 @@
      "nonCommercial": false
     },
     {
-     "image": "https://dr-goldman.github.io/gallery/028-automated-biopsy-trajectory-planning/03-problem.jpg?v=430c653161a6",
+     "image": "https://dr-goldman.github.io/gallery/028-automated-biopsy-trajectory-planning/03-problem.jpg?v=1ef79de72d80",
      "kind": "infographic",
-     "alt": "The problem: 0.7–5.2% of stereotactic brain biopsies have hemorrhagic complications, “often due to suboptimal trajectory planning rather than intraoperative deviation.” Manual planning is time-intensive (12–30 minutes) and operator-dependent. Existing automated methods rely on manual region-of-interest definition, or on stochastic optimization “lacking global optimality guarantees.”",
+     "alt": "What a stereotactic biopsy is: “A biopsy procedure that uses a computer and a 3-dimensional scanning device to find a tumor site and guide the removal of tissue for examination under a microscope.” The problem: 0.7–5.2% of stereotactic brain biopsies have hemorrhagic complications, “often due to suboptimal trajectory planning rather than intraoperative deviation.” Manual planning is time-intensive (12–30 minutes) and operator-dependent. Existing automated methods rely on manual region-of-interest definition, or on stochastic optimization “lacking global optimality guarantees.”",
      "credit": "Summary slide, sources cited on the slide",
      "license": null,
      "noEdits": false,
      "nonCommercial": false
     },
     {
-     "image": "https://dr-goldman.github.io/gallery/028-automated-biopsy-trajectory-planning/04-explainer-biopsy.jpg?v=fe2bbedc0f10",
-     "kind": "explainer",
-     "alt": "What is a stereotactic brain biopsy? “A biopsy procedure that uses a computer and a 3-dimensional scanning device to find a tumor site and guide the removal of tissue for examination under a microscope.” An optimally safe trajectory requires attention to traversing the skull perpendicularly, minimizing trajectory length and avoiding critical neurovascular structures. Sources cited on the slide.",
-     "credit": "Summary slide, sources cited on the slide",
-     "license": null,
-     "noEdits": false,
-     "nonCommercial": false
-    },
-    {
-     "image": "https://dr-goldman.github.io/gallery/028-automated-biopsy-trajectory-planning/05-ai-inputs.jpg?v=76478e113aea",
+     "image": "https://dr-goldman.github.io/gallery/028-automated-biopsy-trajectory-planning/04-ai-inputs.jpg?v=76478e113aea",
      "kind": "infographic",
      "alt": "Inputs and outputs: one contrast-enhanced T1 MRI per patient, 137 patients, 160 axial slices per scan, 256 × 256 pixels per slice. Training labels: vessels and tumor core outlined by hand by a neurosurgeon. Output: the AI's own outlines. The example brain is a public scan, not a study patient, and the colors are for illustration, not this model's results.",
      "credit": "Example scan and tumor outline: Filimonova et al. 2026, OpenNeuro ds007045",
@@ -643,7 +634,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://dr-goldman.github.io/gallery/028-automated-biopsy-trajectory-planning/06-ai-numbers.jpg?v=b8b5fbc154de",
+     "image": "https://dr-goldman.github.io/gallery/028-automated-biopsy-trajectory-planning/05-ai-numbers.jpg?v=b8b5fbc154de",
      "kind": "infographic",
      "alt": "What the AI reads: a scan as a grid of numbers, the brightness of each point from 0 to 255. 137 patients, 160 slices of 256 × 256 pixels each, with the brightness of every scan set to the same range. The example brain is a public scan, not a study patient.",
      "credit": "Example scan: Filimonova et al. 2026, OpenNeuro ds007045",
@@ -652,7 +643,7 @@
      "nonCommercial": false
     },
     {
-     "image": "https://dr-goldman.github.io/gallery/028-automated-biopsy-trajectory-planning/07-ai-terms.jpg?v=b851a7832e17",
+     "image": "https://dr-goldman.github.io/gallery/028-automated-biopsy-trajectory-planning/06-ai-terms.jpg?v=b851a7832e17",
      "kind": "explainer",
      "alt": "Four AI terms at a glance: segmentation, U-Net, attention gate and Dice score (DSC). Dice score for vessels 86.09%, tumor core 75.79%. Sources cited on the slide.",
      "credit": "Summary slide, sources cited on the slide",
@@ -687,6 +678,9 @@
      "noEdits": false,
      "nonCommercial": false
     }
+   ],
+   "leftOut": [
+    "07-figure-path-planning.jpg"
    ]
   },
   {
