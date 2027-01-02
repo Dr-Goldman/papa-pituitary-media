@@ -1,8 +1,197 @@
 {
  "version": 1,
- "updatedAt": "2027-01-02T17:02:17Z",
+ "updatedAt": "2027-01-02T19:42:41Z",
  "instagram": "https://www.instagram.com/matthew__goldman_md/",
  "pieces": [
+  {
+   "slug": "neurosurgery-manned-spaceflight",
+   "postedAt": null,
+   "instagramUrl": null,
+   "topics": [
+    "Spaceflight"
+   ],
+   "art": {
+    "title": "Just Out of Reach",
+    "represents": "The hands are neurosurgery and the drifting brain is a crew member who needs it. The gap between them is what is not known: whether open or endoscopic approaches are feasible in space. Mars waits in the window.",
+    "alt": "AI-generated oil-style image of two gloved hands in green sleeves reaching up toward a brain floating in a spacecraft cabin, with Mars filling the round window behind it.",
+    "image": "https://dr-goldman.github.io/gallery/035-neurosurgery-manned-spaceflight/01-art.jpg?v=722734ba44b8",
+    "width": 1080,
+    "height": 1350,
+    "credit": "AI-generated art"
+   },
+   "paper": {
+    "title": "Neurosurgery and Manned Spaceflight",
+    "authors": "Panesar SS, Fernandez-Miranda JC, Kliot M, et al.",
+    "journal": "Neurosurgery",
+    "year": 2020,
+    "doi": "10.1093/neuros/nyy531",
+    "license": null,
+    "url": "https://doi.org/10.1093/neuros/nyy531"
+   },
+   "summary": "Publicized goals for spaceflight include manned trips to or colonization of Mars. This review looks at neurosurgical pathology, its diagnosis and its treatment in space.\n\n🚀 What crews will be exposed to\n• Microgravity, temperature extremes and radiation, all of which may adversely affect their physiology\n\n🧠 Known central nervous system changes in space\n• Rises in intracranial pressure, thought to occur due to body fluids shifting toward the head in microgravity\n• Spinal unloading, with potential degenerative changes to the vertebrae, discs and supportive musculature\n• \"These phenomena are poorly understood\"\n\n⚠️ Highest concern: trauma\n• It could seriously incapacitate crewmembers and compromise missions\n• The authors report no documented instances of CNS pathologies arising in space\n\nIf neurosurgery were needed in space, \"it is not known whether open or endoscopic approaches are feasible.\"\n\nThe authors conclude that prevention of trauma and CNS pathology should be emphasized, and that further research is required should exploratory or colonization missions be attempted.",
+   "slides": [
+    {
+     "image": "https://dr-goldman.github.io/gallery/035-neurosurgery-manned-spaceflight/02-title.jpg?v=0cf2fb9eabbe",
+     "kind": "title-page",
+     "alt": "Title page of the paper in Neurosurgery.",
+     "credit": "Copyright © 2018 by the Congress of Neurological Surgeons",
+     "license": null,
+     "noEdits": true,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/035-neurosurgery-manned-spaceflight/03-background.jpg?v=089658832b0d",
+     "kind": "infographic",
+     "alt": "Background: publicized goals include “manned trips to or colonization of Mars.” The missions will likely be of long duration, “exceeding existing records for human exposure to extra-terrestrial conditions.” Crews will be exposed to microgravity, temperature extremes and radiation. All of these “may adversely affect their physiology.”",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/035-neurosurgery-manned-spaceflight/04-explainer.jpg?v=215df0e21576",
+     "kind": "explainer",
+     "alt": "In microgravity, body fluid moves headward. Schematic, not measured data: two body outlines, on Earth and in microgravity, with darker blue for more fluid and an arrow pointing toward the head. Entry into microgravity causes “a net migration of fluid from the legs toward the upper body and head in a cephalic fluid shift.” Source cited on the slide.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/035-neurosurgery-manned-spaceflight/05-known-changes-in-space.jpg?v=e5f963e23dd6",
+     "kind": "infographic",
+     "alt": "Nervous system changes known to occur in space. Rises in intracranial pressure: thought to occur due to “cephalad re-distribution of body fluids secondary to microgravity exposure.” Spinal unloading: results in “potential degenerative changes to the bony vertebrae, intervertebral discs, and supportive musculature.” “These phenomena are poorly understood.”",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/035-neurosurgery-manned-spaceflight/06-highest-concern.jpg?v=893e8d541c6a",
+     "kind": "infographic",
+     "alt": "Trauma is “of highest concern due to its potential to seriously incapacitate crewmembers and compromise missions.” Traumatic pathology “may also be exacerbated in the setting of altered CNS physiology.” So far: “no documented instances of CNS pathologies arising in space.” Status as written by the authors in this review.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/035-neurosurgery-manned-spaceflight/09-the-open-question-and-conclusions.jpg?v=1290612edab5",
+     "kind": "infographic",
+     "alt": "The open question: “it is not known whether open or endoscopic approaches are feasible.” The authors conclude that “prevention of trauma and CNS pathology should be emphasized,” and that further research into neurosurgical pathology, its diagnosis, and treatment in space is required “should exploratory or colonization missions be attempted.”",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    }
+   ],
+   "leftOut": [
+    "07-paper-figure-1.jpg",
+    "08-paper-figure-2.jpg"
+   ]
+  },
+  {
+   "slug": "spaceflight-neurosurgery-review",
+   "postedAt": null,
+   "instagramUrl": null,
+   "topics": [
+    "Spaceflight",
+    "Spine"
+   ],
+   "art": {
+    "title": "One Small Step on the Cortex",
+    "represents": "The moonscape is the brain, with gyri for hills. The single line of footprints is a field the authors call \"extremely limited.\" The lone walker is the neurosurgeon, who they say should have a key role in its continued study.",
+    "alt": "AI-generated oil-style image of a lone astronaut walking across a gray, moon-like landscape shaped like the folds of a brain, leaving a single line of footprints, with Earth rising in a black sky.",
+    "image": "https://dr-goldman.github.io/gallery/034-spaceflight-neurosurgery-review/01-art.jpg?v=5a4c71798e21",
+    "width": 1080,
+    "height": 1350,
+    "credit": "AI-generated art"
+   },
+   "paper": {
+    "title": "Spaceflight and Neurosurgery: A Comprehensive Review of the Relevant Literature",
+    "authors": "Swinney CC, Allison Z",
+    "journal": "World Neurosurgery",
+    "year": 2018,
+    "doi": "10.1016/j.wneu.2017.10.062",
+    "license": null,
+    "url": "https://doi.org/10.1016/j.wneu.2017.10.062"
+   },
+   "summary": "Spaceflight and its gravitational fluctuations may impact various components of the central nervous system. The authors, Christian Swinney and Zain Allison (University of Texas Medical Branch, Galveston), describe the research on this topic as \"extremely limited.\"\n\n🧠 Methods\n• PubMed, EMBASE and Google Scholar searched, with no time constraints\n• Findings separated into 3 categories: intracranial pressure, the spine, and neurocognitive performance\n\n📊 Results: 27 studies with direct relevance\n• 17 related to changes in the spinal column\n• 7 related to intracranial pressure fluctuations, of which 3 provided quantifiable data\n• 3 related to neurocognitive change\n\nThe authors conclude that the microgravity environment of spaceflight impacts intracranial physiology, including changes in intracranial pressure, the spinal column and neurocognitive performance. They also write that the literature is limited and further study is needed, and that neurosurgeons should have a key role in it.",
+   "slides": [
+    {
+     "image": "https://dr-goldman.github.io/gallery/034-spaceflight-neurosurgery-review/02-title.jpg?v=0f92c37e0173",
+     "kind": "title-page",
+     "alt": "Title page of the paper in World Neurosurgery.",
+     "credit": "© 2017 Elsevier Inc. All rights reserved.",
+     "license": null,
+     "noEdits": true,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/034-spaceflight-neurosurgery-review/03-background.jpg?v=831397b9325d",
+     "kind": "infographic",
+     "alt": "Background: spaceflight and its gravitational fluctuations “may impact various components of the central nervous system.” The implications of altered astronaut performance on critical spaceflight missions are “potentially significant.” The authors describe the research as “extremely limited,” with no comprehensive review published. The aim: address that gap, and the role of the neurosurgeon in optimizing potential diagnostic and therapeutic modalities.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/034-spaceflight-neurosurgery-review/04-explainer.jpg?v=5b6784fbcca2",
+     "kind": "explainer",
+     "alt": "Three terms to know first: microgravity, intracranial pressure (ICP), and visual impairment and intracranial pressure (VIIP) syndrome, an earlier name for eye and vision findings in astronauts, changed to spaceflight associated neuro-ocular syndrome (SANS). Sources cited on the slide.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/034-spaceflight-neurosurgery-review/05-methods.jpg?v=f7b1379e71ce",
+     "kind": "infographic",
+     "alt": "Methods: PubMed, EMBASE and Google Scholar, with no time constraints, searched up to April 2017. Significant manuscripts on physiologic changes associated with spaceflight and microgravity were identified and reviewed. Manifestations were separated into 1 of 3 general categories: intracranial pressure, the spine and neurocognitive performance.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/034-spaceflight-neurosurgery-review/06-key-finding.jpg?v=3330a08b1755",
+     "kind": "infographic",
+     "alt": "Key finding: number of studies with direct relevance to the impact of microgravity and spaceflight on nervous system physiology, by category. Spinal column 17, intracranial pressure 7, neurocognitive change 3. Each block is one of the 27 studies.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/034-spaceflight-neurosurgery-review/07-intracranial-pressure.jpg?v=679750f82f18",
+     "kind": "infographic",
+     "alt": "Seven studies on pressure, three with numbers. Astronauts have reported “visual impairment consistent with intracranial hypertension, a condition referred to as visual impairment and ICP syndrome.” Other symptoms observed: headache, nausea, vomiting, vertigo and malaise. Of the 7 studies, 3 provided quantifiable data. Two of those 3 used a simulated microgravity environment. The authors write that spaceflight “may have a significant impact on intracranial physiology.”",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/034-spaceflight-neurosurgery-review/08-anatomy.jpg?v=bb2cb0728574",
+     "kind": "explainer",
+     "alt": "Anatomy drawing of the intervertebral disk: median sagittal section of two lumbar vertebræ and their ligaments, with the front of the body on the left. Not a figure from the reviewed paper.",
+     "credit": "Gray H. Anatomy of the Human Body, 1918, Fig. 301",
+     "license": "Public domain",
+     "noEdits": false,
+     "nonCommercial": false
+    },
+    {
+     "image": "https://dr-goldman.github.io/gallery/034-spaceflight-neurosurgery-review/09-authors-conclusion-and-full-citation.jpg?v=eae87cef5798",
+     "kind": "infographic",
+     "alt": "The authors conclude that the microgravity environment of spaceflight “impacts intracranial physiology,” including changes in intracranial pressure, the spinal column and neurocognitive performance. “The current body of literature is limited and further study is needed.” “Neurosurgeons should have a key role in the continued study of this important topic”.",
+     "credit": "Summary slide, sources cited on the slide",
+     "license": null,
+     "noEdits": false,
+     "nonCommercial": false
+    }
+   ]
+  },
   {
    "slug": "focused-ultrasound-bbb-opening-ml-dmg",
    "postedAt": null,
@@ -2430,8 +2619,8 @@
   },
   {
    "slug": "csm-delirium-risk",
-   "postedAt": null,
-   "instagramUrl": null,
+   "postedAt": "2027-01-02",
+   "instagramUrl": "https://www.instagram.com/p/Dhs_gJZm0f7/",
    "topics": [
     "Spine",
     "Artificial intelligence"
