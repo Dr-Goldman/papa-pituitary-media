@@ -23,7 +23,7 @@ Qualitative review by independent neurosurgeons confirmed clinical feasibility. 
 
 📄 Vayeghan MJ, et al. Annu Int Conf IEEE Eng Med Biol Soc 2026:3846-54
 DOI: https://doi.org/10.1109/EMBC60369.2026.11837197
-Definitions: NCI Dictionary; Marcus 2020; Ronneberger 2015; Oktay 2018; Zou 2004
+Definitions: NCI Dictionary; Ronneberger 2015; Oktay 2018; Zou 2004
 
 #AiArt #Neurosurgery #BrainBiopsy #BrainTumor #MedicalAI
 ---- X / Twitter ----
